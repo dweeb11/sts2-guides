@@ -1,0 +1,4111 @@
+{
+  "Abrasive": {
+    "id": "ABRASIVE",
+    "uri": "https://spire-codex.com/cards/abrasive",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/abrasive.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/abrasive.webp",
+    "color": "silent"
+  },
+  "Abundance": {
+    "id": "ABUNDANCE",
+    "uri": "https://spire-codex.com/cards/abundance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/abundance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/abundance.webp",
+    "color": "event"
+  },
+  "Accelerant": {
+    "id": "ACCELERANT",
+    "uri": "https://spire-codex.com/cards/accelerant",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/accelerant.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/accelerant.webp",
+    "color": "silent"
+  },
+  "Accuracy": {
+    "id": "ACCURACY",
+    "uri": "https://spire-codex.com/cards/accuracy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/accuracy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/accuracy.webp",
+    "color": "silent"
+  },
+  "Acrobatics": {
+    "id": "ACROBATICS",
+    "uri": "https://spire-codex.com/cards/acrobatics",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/acrobatics.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/acrobatics.webp",
+    "color": "silent"
+  },
+  "Adaptive Strike": {
+    "id": "ADAPTIVE_STRIKE",
+    "uri": "https://spire-codex.com/cards/adaptive-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/adaptive_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/adaptive_strike.webp",
+    "color": "defect"
+  },
+  "Adrenaline": {
+    "id": "ADRENALINE",
+    "uri": "https://spire-codex.com/cards/adrenaline",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/adrenaline.webp",
+    "color": "silent"
+  },
+  "Afterimage": {
+    "id": "AFTERIMAGE",
+    "uri": "https://spire-codex.com/cards/afterimage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/afterimage.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/afterimage.webp",
+    "color": "silent"
+  },
+  "Afterlife": {
+    "id": "AFTERLIFE",
+    "uri": "https://spire-codex.com/cards/afterlife",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/afterlife.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/afterlife.webp",
+    "color": "necrobinder"
+  },
+  "Aggression": {
+    "id": "AGGRESSION",
+    "uri": "https://spire-codex.com/cards/aggression",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/aggression.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/aggression.webp",
+    "color": "ironclad"
+  },
+  "Alchemize": {
+    "id": "ALCHEMIZE",
+    "uri": "https://spire-codex.com/cards/alchemize",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/alchemize.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/alchemize.webp",
+    "color": "colorless"
+  },
+  "Alignment": {
+    "id": "ALIGNMENT",
+    "uri": "https://spire-codex.com/cards/alignment",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/alignment.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/alignment.webp",
+    "color": "regent"
+  },
+  "All for One": {
+    "id": "ALL_FOR_ONE",
+    "uri": "https://spire-codex.com/cards/all-for-one",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/all_for_one.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/all_for_one.webp",
+    "color": "defect"
+  },
+  "Anger": {
+    "id": "ANGER",
+    "uri": "https://spire-codex.com/cards/anger",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/anger.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/anger.webp",
+    "color": "ironclad"
+  },
+  "Anointed": {
+    "id": "ANOINTED",
+    "uri": "https://spire-codex.com/cards/anointed",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/anointed.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/anointed.webp",
+    "color": "colorless"
+  },
+  "Anticipate": {
+    "id": "ANTICIPATE",
+    "uri": "https://spire-codex.com/cards/anticipate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/anticipate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/anticipate.webp",
+    "color": "silent"
+  },
+  "Apotheosis": {
+    "id": "APOTHEOSIS",
+    "uri": "https://spire-codex.com/cards/apotheosis",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/apotheosis.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/apotheosis.webp",
+    "color": "event"
+  },
+  "Apparition": {
+    "id": "APPARITION",
+    "uri": "https://spire-codex.com/cards/apparition",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/apparition.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/apparition.webp",
+    "color": "event"
+  },
+  "Armaments": {
+    "id": "ARMAMENTS",
+    "uri": "https://spire-codex.com/cards/armaments",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/armaments.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/armaments.webp",
+    "color": "ironclad"
+  },
+  "Arsenal": {
+    "id": "ARSENAL",
+    "uri": "https://spire-codex.com/cards/arsenal",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/arsenal.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/arsenal.webp",
+    "color": "regent"
+  },
+  "Ascender's Bane": {
+    "id": "ASCENDERS_BANE",
+    "uri": "https://spire-codex.com/cards/ascenders-bane",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ascenders_bane.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ascenders_bane.webp",
+    "color": "curse"
+  },
+  "Ashen Strike": {
+    "id": "ASHEN_STRIKE",
+    "uri": "https://spire-codex.com/cards/ashen-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ashen_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ashen_strike.webp",
+    "color": "ironclad"
+  },
+  "Assassinate": {
+    "id": "ASSASSINATE",
+    "uri": "https://spire-codex.com/cards/assassinate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/assassinate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/assassinate.webp",
+    "color": "silent"
+  },
+  "Astral Pulse": {
+    "id": "ASTRAL_PULSE",
+    "uri": "https://spire-codex.com/cards/astral-pulse",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/astral_pulse.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/astral_pulse.webp",
+    "color": "regent"
+  },
+  "Automation": {
+    "id": "AUTOMATION",
+    "uri": "https://spire-codex.com/cards/automation",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/automation.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/automation.webp",
+    "color": "colorless"
+  },
+  "BEGONE!": {
+    "id": "BEGONE",
+    "uri": "https://spire-codex.com/cards/begone",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/begone.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/begone.webp",
+    "color": "regent"
+  },
+  "Backflip": {
+    "id": "BACKFLIP",
+    "uri": "https://spire-codex.com/cards/backflip",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/backflip.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/backflip.webp",
+    "color": "silent"
+  },
+  "Backstab": {
+    "id": "BACKSTAB",
+    "uri": "https://spire-codex.com/cards/backstab",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/backstab.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/backstab.webp",
+    "color": "silent"
+  },
+  "Bad Luck": {
+    "id": "BAD_LUCK",
+    "uri": "https://spire-codex.com/cards/bad-luck",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bad_luck.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bad_luck.webp",
+    "color": "curse"
+  },
+  "Ball Lightning": {
+    "id": "BALL_LIGHTNING",
+    "uri": "https://spire-codex.com/cards/ball-lightning",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ball_lightning.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ball_lightning.webp",
+    "color": "defect"
+  },
+  "Banshee's Cry": {
+    "id": "BANSHEES_CRY",
+    "uri": "https://spire-codex.com/cards/banshees-cry",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/banshees_cry.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/banshees_cry.webp",
+    "color": "necrobinder"
+  },
+  "Barrage": {
+    "id": "BARRAGE",
+    "uri": "https://spire-codex.com/cards/barrage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/barrage.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/barrage.webp",
+    "color": "defect"
+  },
+  "Barricade": {
+    "id": "BARRICADE",
+    "uri": "https://spire-codex.com/cards/barricade",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/barricade.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/barricade.webp",
+    "color": "ironclad"
+  },
+  "Bash": {
+    "id": "BASH",
+    "uri": "https://spire-codex.com/cards/bash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bash.webp",
+    "color": "ironclad"
+  },
+  "Battle Trance": {
+    "id": "BATTLE_TRANCE",
+    "uri": "https://spire-codex.com/cards/battle-trance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/battle_trance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/battle_trance.webp",
+    "color": "ironclad"
+  },
+  "Beacon of Hope": {
+    "id": "BEACON_OF_HOPE",
+    "uri": "https://spire-codex.com/cards/beacon-of-hope",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/beacon_of_hope.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/beacon_of_hope.webp",
+    "color": "colorless"
+  },
+  "Beam Cell": {
+    "id": "BEAM_CELL",
+    "uri": "https://spire-codex.com/cards/beam-cell",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/beam_cell.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/beam_cell.webp",
+    "color": "defect"
+  },
+  "Beat Down": {
+    "id": "BEAT_DOWN",
+    "uri": "https://spire-codex.com/cards/beat-down",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/beat_down.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/beat_down.webp",
+    "color": "colorless"
+  },
+  "Beat into Shape": {
+    "id": "BEAT_INTO_SHAPE",
+    "uri": "https://spire-codex.com/cards/beat-into-shape",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/beat_into_shape.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/beat_into_shape.webp",
+    "color": "regent"
+  },
+  "Beckon": {
+    "id": "BECKON",
+    "uri": "https://spire-codex.com/cards/beckon",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/beckon.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/beckon.webp",
+    "color": "status"
+  },
+  "Believe in You": {
+    "id": "BELIEVE_IN_YOU",
+    "uri": "https://spire-codex.com/cards/believe-in-you",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/believe_in_you.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/believe_in_you.webp",
+    "color": "colorless"
+  },
+  "Biased Cognition": {
+    "id": "BIASED_COGNITION",
+    "uri": "https://spire-codex.com/cards/biased-cognition",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/biased_cognition.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/biased_cognition.webp",
+    "color": "defect"
+  },
+  "Big Bang": {
+    "id": "BIG_BANG",
+    "uri": "https://spire-codex.com/cards/big-bang",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/big_bang.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/big_bang.webp",
+    "color": "regent"
+  },
+  "Black Hole": {
+    "id": "BLACK_HOLE",
+    "uri": "https://spire-codex.com/cards/black-hole",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/black_hole.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/black_hole.webp",
+    "color": "regent"
+  },
+  "Blade Dance": {
+    "id": "BLADE_DANCE",
+    "uri": "https://spire-codex.com/cards/blade-dance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/blade_dance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/blade_dance.webp",
+    "color": "silent"
+  },
+  "Blade Symphony": {
+    "id": "BLADE_SYMPHONY",
+    "uri": "https://spire-codex.com/cards/blade-symphony",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/blade_symphony.webp",
+    "color": "silent"
+  },
+  "Blade of Ink": {
+    "id": "BLADE_OF_INK",
+    "uri": "https://spire-codex.com/cards/blade-of-ink",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/blade_of_ink.webp",
+    "color": "silent"
+  },
+  "Blaze": {
+    "id": "BLAZE",
+    "uri": "https://spire-codex.com/cards/blaze",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/blaze.webp",
+    "thumb": null,
+    "color": "ironclad"
+  },
+  "Blight Strike": {
+    "id": "BLIGHT_STRIKE",
+    "uri": "https://spire-codex.com/cards/blight-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/blight_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/blight_strike.webp",
+    "color": "necrobinder"
+  },
+  "Blood Wall": {
+    "id": "BLOOD_WALL",
+    "uri": "https://spire-codex.com/cards/blood-wall",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/blood_wall.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/blood_wall.webp",
+    "color": "ironclad"
+  },
+  "Bloodletting": {
+    "id": "BLOODLETTING",
+    "uri": "https://spire-codex.com/cards/bloodletting",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bloodletting.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bloodletting.webp",
+    "color": "ironclad"
+  },
+  "Bludgeon": {
+    "id": "BLUDGEON",
+    "uri": "https://spire-codex.com/cards/bludgeon",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bludgeon.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bludgeon.webp",
+    "color": "ironclad"
+  },
+  "Blur": {
+    "id": "BLUR",
+    "uri": "https://spire-codex.com/cards/blur",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/blur.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/blur.webp",
+    "color": "silent"
+  },
+  "Body Slam": {
+    "id": "BODY_SLAM",
+    "uri": "https://spire-codex.com/cards/body-slam",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/body_slam.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/body_slam.webp",
+    "color": "ironclad"
+  },
+  "Bodyguard": {
+    "id": "BODYGUARD",
+    "uri": "https://spire-codex.com/cards/bodyguard",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bodyguard.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bodyguard.webp",
+    "color": "necrobinder"
+  },
+  "Bolas": {
+    "id": "BOLAS",
+    "uri": "https://spire-codex.com/cards/bolas",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bolas.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bolas.webp",
+    "color": "colorless"
+  },
+  "Bombardment": {
+    "id": "BOMBARDMENT",
+    "uri": "https://spire-codex.com/cards/bombardment",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bombardment.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bombardment.webp",
+    "color": "regent"
+  },
+  "Bone Shards": {
+    "id": "BONE_SHARDS",
+    "uri": "https://spire-codex.com/cards/bone-shards",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bone_shards.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bone_shards.webp",
+    "color": "necrobinder"
+  },
+  "Boost Away": {
+    "id": "BOOST_AWAY",
+    "uri": "https://spire-codex.com/cards/boost-away",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/boost_away.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/boost_away.webp",
+    "color": "defect"
+  },
+  "Boot Sequence": {
+    "id": "BOOT_SEQUENCE",
+    "uri": "https://spire-codex.com/cards/boot-sequence",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/boot_sequence.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/boot_sequence.webp",
+    "color": "defect"
+  },
+  "Borrowed Time": {
+    "id": "BORROWED_TIME",
+    "uri": "https://spire-codex.com/cards/borrowed-time",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/borrowed_time.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/borrowed_time.webp",
+    "color": "necrobinder"
+  },
+  "Bouncing Flask": {
+    "id": "BOUNCING_FLASK",
+    "uri": "https://spire-codex.com/cards/bouncing-flask",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bouncing_flask.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bouncing_flask.webp",
+    "color": "silent"
+  },
+  "Brand": {
+    "id": "BRAND",
+    "uri": "https://spire-codex.com/cards/brand",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/brand.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/brand.webp",
+    "color": "ironclad"
+  },
+  "Break": {
+    "id": "BREAK",
+    "uri": "https://spire-codex.com/cards/break",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/break.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/break.webp",
+    "color": "ironclad"
+  },
+  "Breakthrough": {
+    "id": "BREAKTHROUGH",
+    "uri": "https://spire-codex.com/cards/breakthrough",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/breakthrough.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/breakthrough.webp",
+    "color": "ironclad"
+  },
+  "Brightest Flame": {
+    "id": "BRIGHTEST_FLAME",
+    "uri": "https://spire-codex.com/cards/brightest-flame",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/brightest_flame.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/brightest_flame.webp",
+    "color": "event"
+  },
+  "Bubble Bubble": {
+    "id": "BUBBLE_BUBBLE",
+    "uri": "https://spire-codex.com/cards/bubble-bubble",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bubble_bubble.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bubble_bubble.webp",
+    "color": "silent"
+  },
+  "Buffer": {
+    "id": "BUFFER",
+    "uri": "https://spire-codex.com/cards/buffer",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/buffer.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/buffer.webp",
+    "color": "defect"
+  },
+  "Bulk Up": {
+    "id": "BULK_UP",
+    "uri": "https://spire-codex.com/cards/bulk-up",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bulk_up.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bulk_up.webp",
+    "color": "defect"
+  },
+  "Bullet Time": {
+    "id": "BULLET_TIME",
+    "uri": "https://spire-codex.com/cards/bullet-time",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bullet_time.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bullet_time.webp",
+    "color": "silent"
+  },
+  "Bully": {
+    "id": "BULLY",
+    "uri": "https://spire-codex.com/cards/bully",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bully.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bully.webp",
+    "color": "ironclad"
+  },
+  "Bulwark": {
+    "id": "BULWARK",
+    "uri": "https://spire-codex.com/cards/bulwark",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bulwark.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bulwark.webp",
+    "color": "regent"
+  },
+  "Bundle of Joy": {
+    "id": "BUNDLE_OF_JOY",
+    "uri": "https://spire-codex.com/cards/bundle-of-joy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bundle_of_joy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bundle_of_joy.webp",
+    "color": "regent"
+  },
+  "Burn": {
+    "id": "BURN",
+    "uri": "https://spire-codex.com/cards/burn",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/burn.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/burn.webp",
+    "color": "status"
+  },
+  "Burning Pact": {
+    "id": "BURNING_PACT",
+    "uri": "https://spire-codex.com/cards/burning-pact",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/burning_pact.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/burning_pact.webp",
+    "color": "ironclad"
+  },
+  "Burst": {
+    "id": "BURST",
+    "uri": "https://spire-codex.com/cards/burst",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/burst.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/burst.webp",
+    "color": "silent"
+  },
+  "Bury": {
+    "id": "BURY",
+    "uri": "https://spire-codex.com/cards/bury",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/bury.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/bury.webp",
+    "color": "necrobinder"
+  },
+  "Byrd Swoop": {
+    "id": "BYRD_SWOOP",
+    "uri": "https://spire-codex.com/cards/byrd-swoop",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/byrd_swoop.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/byrd_swoop.webp",
+    "color": "event"
+  },
+  "Byrdonis Egg": {
+    "id": "BYRDONIS_EGG",
+    "uri": "https://spire-codex.com/cards/byrdonis-egg",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/byrdonis_egg.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/byrdonis_egg.webp",
+    "color": "quest"
+  },
+  "CHARGE!!": {
+    "id": "CHARGE",
+    "uri": "https://spire-codex.com/cards/charge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/charge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/charge.webp",
+    "color": "regent"
+  },
+  "Cacophony": {
+    "id": "CACOPHONY",
+    "uri": "https://spire-codex.com/cards/cacophony",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cacophony.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cacophony.webp",
+    "color": "necrobinder"
+  },
+  "Calamity": {
+    "id": "CALAMITY",
+    "uri": "https://spire-codex.com/cards/calamity",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/calamity.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/calamity.webp",
+    "color": "colorless"
+  },
+  "Calcify": {
+    "id": "CALCIFY",
+    "uri": "https://spire-codex.com/cards/calcify",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/calcify.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/calcify.webp",
+    "color": "necrobinder"
+  },
+  "Calculated Gamble": {
+    "id": "CALCULATED_GAMBLE",
+    "uri": "https://spire-codex.com/cards/calculated-gamble",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/calculated_gamble.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/calculated_gamble.webp",
+    "color": "silent"
+  },
+  "Call of the Void": {
+    "id": "CALL_OF_THE_VOID",
+    "uri": "https://spire-codex.com/cards/call-of-the-void",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/call_of_the_void.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/call_of_the_void.webp",
+    "color": "necrobinder"
+  },
+  "Caltrops": {
+    "id": "CALTROPS",
+    "uri": "https://spire-codex.com/cards/caltrops",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/caltrops.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/caltrops.webp",
+    "color": "event"
+  },
+  "Capacitor": {
+    "id": "CAPACITOR",
+    "uri": "https://spire-codex.com/cards/capacitor",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/capacitor.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/capacitor.webp",
+    "color": "defect"
+  },
+  "Capture Spirit": {
+    "id": "CAPTURE_SPIRIT",
+    "uri": "https://spire-codex.com/cards/capture-spirit",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/capture_spirit.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/capture_spirit.webp",
+    "color": "necrobinder"
+  },
+  "Cascade": {
+    "id": "CASCADE",
+    "uri": "https://spire-codex.com/cards/cascade",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cascade.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cascade.webp",
+    "color": "ironclad"
+  },
+  "Catastrophe": {
+    "id": "CATASTROPHE",
+    "uri": "https://spire-codex.com/cards/catastrophe",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/catastrophe.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/catastrophe.webp",
+    "color": "colorless"
+  },
+  "Celestial Might": {
+    "id": "CELESTIAL_MIGHT",
+    "uri": "https://spire-codex.com/cards/celestial-might",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/celestial_might.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/celestial_might.webp",
+    "color": "regent"
+  },
+  "Chaos": {
+    "id": "CHAOS",
+    "uri": "https://spire-codex.com/cards/chaos",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/chaos.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/chaos.webp",
+    "color": "defect"
+  },
+  "Charge Battery": {
+    "id": "CHARGE_BATTERY",
+    "uri": "https://spire-codex.com/cards/charge-battery",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/charge_battery.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/charge_battery.webp",
+    "color": "defect"
+  },
+  "Child of the Stars": {
+    "id": "CHILD_OF_THE_STARS",
+    "uri": "https://spire-codex.com/cards/child-of-the-stars",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/child_of_the_stars.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/child_of_the_stars.webp",
+    "color": "regent"
+  },
+  "Chill": {
+    "id": "CHILL",
+    "uri": "https://spire-codex.com/cards/chill",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/chill.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/chill.webp",
+    "color": "defect"
+  },
+  "Cinder": {
+    "id": "CINDER",
+    "uri": "https://spire-codex.com/cards/cinder",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cinder.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cinder.webp",
+    "color": "ironclad"
+  },
+  "Clash": {
+    "id": "CLASH",
+    "uri": "https://spire-codex.com/cards/clash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/clash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/clash.webp",
+    "color": "event"
+  },
+  "Claw": {
+    "id": "CLAW",
+    "uri": "https://spire-codex.com/cards/claw",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/claw.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/claw.webp",
+    "color": "defect"
+  },
+  "Cleanse": {
+    "id": "CLEANSE",
+    "uri": "https://spire-codex.com/cards/cleanse",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cleanse.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cleanse.webp",
+    "color": "necrobinder"
+  },
+  "Cloak and Dagger": {
+    "id": "CLOAK_AND_DAGGER",
+    "uri": "https://spire-codex.com/cards/cloak-and-dagger",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cloak_and_dagger.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cloak_and_dagger.webp",
+    "color": "silent"
+  },
+  "Cloak of Stars": {
+    "id": "CLOAK_OF_STARS",
+    "uri": "https://spire-codex.com/cards/cloak-of-stars",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cloak_of_stars.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cloak_of_stars.webp",
+    "color": "regent"
+  },
+  "Clumsy": {
+    "id": "CLUMSY",
+    "uri": "https://spire-codex.com/cards/clumsy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/clumsy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/clumsy.webp",
+    "color": "curse"
+  },
+  "Cold Snap": {
+    "id": "COLD_SNAP",
+    "uri": "https://spire-codex.com/cards/cold-snap",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cold_snap.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cold_snap.webp",
+    "color": "defect"
+  },
+  "Collision Course": {
+    "id": "COLLISION_COURSE",
+    "uri": "https://spire-codex.com/cards/collision-course",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/collision_course.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/collision_course.webp",
+    "color": "regent"
+  },
+  "Colossus": {
+    "id": "COLOSSUS",
+    "uri": "https://spire-codex.com/cards/colossus",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/colossus.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/colossus.webp",
+    "color": "ironclad"
+  },
+  "Comet": {
+    "id": "COMET",
+    "uri": "https://spire-codex.com/cards/comet",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/comet.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/comet.webp",
+    "color": "regent"
+  },
+  "Compact": {
+    "id": "COMPACT",
+    "uri": "https://spire-codex.com/cards/compact",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/compact.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/compact.webp",
+    "color": "defect"
+  },
+  "Compile Driver": {
+    "id": "COMPILE_DRIVER",
+    "uri": "https://spire-codex.com/cards/compile-driver",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/compile_driver.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/compile_driver.webp",
+    "color": "defect"
+  },
+  "Concoct": {
+    "id": "CONCOCT",
+    "uri": "https://spire-codex.com/cards/concoct",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/concoct.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/concoct.webp",
+    "color": "silent"
+  },
+  "Conflagration": {
+    "id": "CONFLAGRATION",
+    "uri": "https://spire-codex.com/cards/conflagration",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/conflagration.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/conflagration.webp",
+    "color": "ironclad"
+  },
+  "Conqueror": {
+    "id": "CONQUEROR",
+    "uri": "https://spire-codex.com/cards/conqueror",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/conqueror.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/conqueror.webp",
+    "color": "regent"
+  },
+  "Constellation": {
+    "id": "CONSTELLATION",
+    "uri": "https://spire-codex.com/cards/constellation",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/constellation.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/constellation.webp",
+    "color": "regent"
+  },
+  "Consuming Shadow": {
+    "id": "CONSUMING_SHADOW",
+    "uri": "https://spire-codex.com/cards/consuming-shadow",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/consuming_shadow.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/consuming_shadow.webp",
+    "color": "defect"
+  },
+  "Convergence": {
+    "id": "CONVERGENCE",
+    "uri": "https://spire-codex.com/cards/convergence",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/convergence.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/convergence.webp",
+    "color": "regent"
+  },
+  "Coolant": {
+    "id": "COOLANT",
+    "uri": "https://spire-codex.com/cards/coolant",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/coolant.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/coolant.webp",
+    "color": "defect"
+  },
+  "Coolheaded": {
+    "id": "COOLHEADED",
+    "uri": "https://spire-codex.com/cards/coolheaded",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/coolheaded.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/coolheaded.webp",
+    "color": "defect"
+  },
+  "Coordinate": {
+    "id": "COORDINATE",
+    "uri": "https://spire-codex.com/cards/coordinate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/coordinate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/coordinate.webp",
+    "color": "colorless"
+  },
+  "Corrosive Wave": {
+    "id": "CORROSIVE_WAVE",
+    "uri": "https://spire-codex.com/cards/corrosive-wave",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/corrosive_wave.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/corrosive_wave.webp",
+    "color": "silent"
+  },
+  "Corruption": {
+    "id": "CORRUPTION",
+    "uri": "https://spire-codex.com/cards/corruption",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/corruption.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/corruption.webp",
+    "color": "ironclad"
+  },
+  "Cosmic Indifference": {
+    "id": "COSMIC_INDIFFERENCE",
+    "uri": "https://spire-codex.com/cards/cosmic-indifference",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cosmic_indifference.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cosmic_indifference.webp",
+    "color": "regent"
+  },
+  "Countdown": {
+    "id": "COUNTDOWN",
+    "uri": "https://spire-codex.com/cards/countdown",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/countdown.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/countdown.webp",
+    "color": "necrobinder"
+  },
+  "Crash Landing": {
+    "id": "CRASH_LANDING",
+    "uri": "https://spire-codex.com/cards/crash-landing",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/crash_landing.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/crash_landing.webp",
+    "color": "regent"
+  },
+  "Creative AI": {
+    "id": "CREATIVE_AI",
+    "uri": "https://spire-codex.com/cards/creative-ai",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/creative_ai.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/creative_ai.webp",
+    "color": "defect"
+  },
+  "Crescent Spear": {
+    "id": "CRESCENT_SPEAR",
+    "uri": "https://spire-codex.com/cards/crescent-spear",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/crescent_spear.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/crescent_spear.webp",
+    "color": "regent"
+  },
+  "Crimson Mantle": {
+    "id": "CRIMSON_MANTLE",
+    "uri": "https://spire-codex.com/cards/crimson-mantle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/crimson_mantle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/crimson_mantle.webp",
+    "color": "ironclad"
+  },
+  "Cruelty": {
+    "id": "CRUELTY",
+    "uri": "https://spire-codex.com/cards/cruelty",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/cruelty.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/cruelty.webp",
+    "color": "ironclad"
+  },
+  "Crush Under": {
+    "id": "CRUSH_UNDER",
+    "uri": "https://spire-codex.com/cards/crush-under",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/crush_under.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/crush_under.webp",
+    "color": "regent"
+  },
+  "Curse of the Bell": {
+    "id": "CURSE_OF_THE_BELL",
+    "uri": "https://spire-codex.com/cards/curse-of-the-bell",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/curse_of_the_bell.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/curse_of_the_bell.webp",
+    "color": "curse"
+  },
+  "Dagger Spray": {
+    "id": "DAGGER_SPRAY",
+    "uri": "https://spire-codex.com/cards/dagger-spray",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dagger_spray.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dagger_spray.webp",
+    "color": "silent"
+  },
+  "Dagger Throw": {
+    "id": "DAGGER_THROW",
+    "uri": "https://spire-codex.com/cards/dagger-throw",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dagger_throw.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dagger_throw.webp",
+    "color": "silent"
+  },
+  "Danse Macabre": {
+    "id": "DANSE_MACABRE",
+    "uri": "https://spire-codex.com/cards/danse-macabre",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/danse_macabre.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/danse_macabre.webp",
+    "color": "necrobinder"
+  },
+  "Dark Embrace": {
+    "id": "DARK_EMBRACE",
+    "uri": "https://spire-codex.com/cards/dark-embrace",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dark_embrace.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dark_embrace.webp",
+    "color": "ironclad"
+  },
+  "Dark Shackles": {
+    "id": "DARK_SHACKLES",
+    "uri": "https://spire-codex.com/cards/dark-shackles",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dark_shackles.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dark_shackles.webp",
+    "color": "colorless"
+  },
+  "Darkness": {
+    "id": "DARKNESS",
+    "uri": "https://spire-codex.com/cards/darkness",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/darkness.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/darkness.webp",
+    "color": "defect"
+  },
+  "Dash": {
+    "id": "DASH",
+    "uri": "https://spire-codex.com/cards/dash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dash.webp",
+    "color": "silent"
+  },
+  "Dazed": {
+    "id": "DAZED",
+    "uri": "https://spire-codex.com/cards/dazed",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dazed.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dazed.webp",
+    "color": "status"
+  },
+  "Deadly Poison": {
+    "id": "DEADLY_POISON",
+    "uri": "https://spire-codex.com/cards/deadly-poison",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/deadly_poison.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/deadly_poison.webp",
+    "color": "silent"
+  },
+  "Death March": {
+    "id": "DEATH_MARCH",
+    "uri": "https://spire-codex.com/cards/death-march",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/death_march.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/death_march.webp",
+    "color": "necrobinder"
+  },
+  "Death's Door": {
+    "id": "DEATHS_DOOR",
+    "uri": "https://spire-codex.com/cards/deaths-door",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/deaths_door.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/deaths_door.webp",
+    "color": "necrobinder"
+  },
+  "Deathbringer": {
+    "id": "DEATHBRINGER",
+    "uri": "https://spire-codex.com/cards/deathbringer",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/deathbringer.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/deathbringer.webp",
+    "color": "necrobinder"
+  },
+  "Debilitate": {
+    "id": "DEBILITATE",
+    "uri": "https://spire-codex.com/cards/debilitate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/debilitate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/debilitate.webp",
+    "color": "necrobinder"
+  },
+  "Debris": {
+    "id": "DEBRIS",
+    "uri": "https://spire-codex.com/cards/debris",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/debris.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/debris.webp",
+    "color": "status"
+  },
+  "Debt": {
+    "id": "DEBT",
+    "uri": "https://spire-codex.com/cards/debt",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/debt.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/debt.webp",
+    "color": "curse"
+  },
+  "Decay": {
+    "id": "DECAY",
+    "uri": "https://spire-codex.com/cards/decay",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/decay.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/decay.webp",
+    "color": "curse"
+  },
+  "Decisions, Decisions": {
+    "id": "DECISIONS_DECISIONS",
+    "uri": "https://spire-codex.com/cards/decisions-decisions",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/decisions_decisions.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/decisions_decisions.webp",
+    "color": "regent"
+  },
+  "Defend": {
+    "id": "DEFEND_DEFECT",
+    "uri": "https://spire-codex.com/cards/defend-defect",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/defend_defect.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/defend_defect.webp",
+    "color": "defect"
+  },
+  "Defile": {
+    "id": "DEFILE",
+    "uri": "https://spire-codex.com/cards/defile",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/defile.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/defile.webp",
+    "color": "necrobinder"
+  },
+  "Deflect": {
+    "id": "DEFLECT",
+    "uri": "https://spire-codex.com/cards/deflect",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/deflect.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/deflect.webp",
+    "color": "silent"
+  },
+  "Defragment": {
+    "id": "DEFRAGMENT",
+    "uri": "https://spire-codex.com/cards/defragment",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/defragment.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/defragment.webp",
+    "color": "defect"
+  },
+  "Defy": {
+    "id": "DEFY",
+    "uri": "https://spire-codex.com/cards/defy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/defy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/defy.webp",
+    "color": "necrobinder"
+  },
+  "Delay": {
+    "id": "DELAY",
+    "uri": "https://spire-codex.com/cards/delay",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/delay.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/delay.webp",
+    "color": "necrobinder"
+  },
+  "Demesne": {
+    "id": "DEMESNE",
+    "uri": "https://spire-codex.com/cards/demesne",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/demesne.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/demesne.webp",
+    "color": "necrobinder"
+  },
+  "Demon Form": {
+    "id": "DEMON_FORM",
+    "uri": "https://spire-codex.com/cards/demon-form",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/demon_form.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/demon_form.webp",
+    "color": "ironclad"
+  },
+  "Demonic Shield": {
+    "id": "DEMONIC_SHIELD",
+    "uri": "https://spire-codex.com/cards/demonic-shield",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/demonic_shield.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/demonic_shield.webp",
+    "color": "ironclad"
+  },
+  "Devastate": {
+    "id": "DEVASTATE",
+    "uri": "https://spire-codex.com/cards/devastate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/devastate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/devastate.webp",
+    "color": "regent"
+  },
+  "Devour Life": {
+    "id": "DEVOUR_LIFE",
+    "uri": "https://spire-codex.com/cards/devour-life",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/devour_life.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/devour_life.webp",
+    "color": "necrobinder"
+  },
+  "Dirge": {
+    "id": "DIRGE",
+    "uri": "https://spire-codex.com/cards/dirge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dirge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dirge.webp",
+    "color": "necrobinder"
+  },
+  "Discovery": {
+    "id": "DISCOVERY",
+    "uri": "https://spire-codex.com/cards/discovery",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/discovery.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/discovery.webp",
+    "color": "colorless"
+  },
+  "Disintegration": {
+    "id": "DISINTEGRATION",
+    "uri": "https://spire-codex.com/cards/disintegration",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/disintegration.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/disintegration.webp",
+    "color": "token"
+  },
+  "Dismantle": {
+    "id": "DISMANTLE",
+    "uri": "https://spire-codex.com/cards/dismantle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dismantle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dismantle.webp",
+    "color": "ironclad"
+  },
+  "Distraction": {
+    "id": "DISTRACTION",
+    "uri": "https://spire-codex.com/cards/distraction",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/distraction.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/distraction.webp",
+    "color": "event"
+  },
+  "Dodge and Roll": {
+    "id": "DODGE_AND_ROLL",
+    "uri": "https://spire-codex.com/cards/dodge-and-roll",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dodge_and_roll.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dodge_and_roll.webp",
+    "color": "silent"
+  },
+  "Dominate": {
+    "id": "DOMINATE",
+    "uri": "https://spire-codex.com/cards/dominate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dominate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dominate.webp",
+    "color": "ironclad"
+  },
+  "Double Energy": {
+    "id": "DOUBLE_ENERGY",
+    "uri": "https://spire-codex.com/cards/double-energy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/double_energy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/double_energy.webp",
+    "color": "defect"
+  },
+  "Doubt": {
+    "id": "DOUBT",
+    "uri": "https://spire-codex.com/cards/doubt",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/doubt.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/doubt.webp",
+    "color": "curse"
+  },
+  "Dowsing": {
+    "id": "DOWSING",
+    "uri": "https://spire-codex.com/cards/dowsing",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dowsing.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dowsing.webp",
+    "color": "quest"
+  },
+  "Drain Power": {
+    "id": "DRAIN_POWER",
+    "uri": "https://spire-codex.com/cards/drain-power",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/drain_power.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/drain_power.webp",
+    "color": "necrobinder"
+  },
+  "Dramatic Entrance": {
+    "id": "DRAMATIC_ENTRANCE",
+    "uri": "https://spire-codex.com/cards/dramatic-entrance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dramatic_entrance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dramatic_entrance.webp",
+    "color": "colorless"
+  },
+  "Dredge": {
+    "id": "DREDGE",
+    "uri": "https://spire-codex.com/cards/dredge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dredge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dredge.webp",
+    "color": "necrobinder"
+  },
+  "Drum of Battle": {
+    "id": "DRUM_OF_BATTLE",
+    "uri": "https://spire-codex.com/cards/drum-of-battle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/drum_of_battle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/drum_of_battle.webp",
+    "color": "ironclad"
+  },
+  "Dual Wield": {
+    "id": "DUAL_WIELD",
+    "uri": "https://spire-codex.com/cards/dual-wield",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dual_wield.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dual_wield.webp",
+    "color": "event"
+  },
+  "Dualcast": {
+    "id": "DUALCAST",
+    "uri": "https://spire-codex.com/cards/dualcast",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dualcast.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dualcast.webp",
+    "color": "defect"
+  },
+  "Dying Star": {
+    "id": "DYING_STAR",
+    "uri": "https://spire-codex.com/cards/dying-star",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/dying_star.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/dying_star.webp",
+    "color": "regent"
+  },
+  "Echo Form": {
+    "id": "ECHO_FORM",
+    "uri": "https://spire-codex.com/cards/echo-form",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/echo_form.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/echo_form.webp",
+    "color": "defect"
+  },
+  "Echoing Slash": {
+    "id": "ECHOING_SLASH",
+    "uri": "https://spire-codex.com/cards/echoing-slash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/echoing_slash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/echoing_slash.webp",
+    "color": "silent"
+  },
+  "Eidolon": {
+    "id": "EIDOLON",
+    "uri": "https://spire-codex.com/cards/eidolon",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/eidolon.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/eidolon.webp",
+    "color": "necrobinder"
+  },
+  "End of Days": {
+    "id": "END_OF_DAYS",
+    "uri": "https://spire-codex.com/cards/end-of-days",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/end_of_days.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/end_of_days.webp",
+    "color": "necrobinder"
+  },
+  "Energy Surge": {
+    "id": "ENERGY_SURGE",
+    "uri": "https://spire-codex.com/cards/energy-surge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/energy_surge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/energy_surge.webp",
+    "color": "defect"
+  },
+  "Enfeebling Touch": {
+    "id": "ENFEEBLING_TOUCH",
+    "uri": "https://spire-codex.com/cards/enfeebling-touch",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/enfeebling_touch.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/enfeebling_touch.webp",
+    "color": "necrobinder"
+  },
+  "Enlightenment": {
+    "id": "ENLIGHTENMENT",
+    "uri": "https://spire-codex.com/cards/enlightenment",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/enlightenment.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/enlightenment.webp",
+    "color": "event"
+  },
+  "Enthralled": {
+    "id": "ENTHRALLED",
+    "uri": "https://spire-codex.com/cards/enthralled",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/enthralled.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/enthralled.webp",
+    "color": "curse"
+  },
+  "Entrench": {
+    "id": "ENTRENCH",
+    "uri": "https://spire-codex.com/cards/entrench",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/entrench.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/entrench.webp",
+    "color": "event"
+  },
+  "Entropy": {
+    "id": "ENTROPY",
+    "uri": "https://spire-codex.com/cards/entropy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/entropy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/entropy.webp",
+    "color": "colorless"
+  },
+  "Envenom": {
+    "id": "ENVENOM",
+    "uri": "https://spire-codex.com/cards/envenom",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/envenom.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/envenom.webp",
+    "color": "silent"
+  },
+  "Equilibrium": {
+    "id": "EQUILIBRIUM",
+    "uri": "https://spire-codex.com/cards/equilibrium",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/equilibrium.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/equilibrium.webp",
+    "color": "colorless"
+  },
+  "Eradicate": {
+    "id": "ERADICATE",
+    "uri": "https://spire-codex.com/cards/eradicate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/eradicate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/eradicate.webp",
+    "color": "necrobinder"
+  },
+  "Escape Plan": {
+    "id": "ESCAPE_PLAN",
+    "uri": "https://spire-codex.com/cards/escape-plan",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/escape_plan.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/escape_plan.webp",
+    "color": "silent"
+  },
+  "Eternal Armor": {
+    "id": "ETERNAL_ARMOR",
+    "uri": "https://spire-codex.com/cards/eternal-armor",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/eternal_armor.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/eternal_armor.webp",
+    "color": "colorless"
+  },
+  "Evil Eye": {
+    "id": "EVIL_EYE",
+    "uri": "https://spire-codex.com/cards/evil-eye",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/evil_eye.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/evil_eye.webp",
+    "color": "ironclad"
+  },
+  "Expect a Fight": {
+    "id": "EXPECT_A_FIGHT",
+    "uri": "https://spire-codex.com/cards/expect-a-fight",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/expect_a_fight.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/expect_a_fight.webp",
+    "color": "ironclad"
+  },
+  "Expertise": {
+    "id": "EXPERTISE",
+    "uri": "https://spire-codex.com/cards/expertise",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/expertise.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/expertise.webp",
+    "color": "silent"
+  },
+  "Expose": {
+    "id": "EXPOSE",
+    "uri": "https://spire-codex.com/cards/expose",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/expose.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/expose.webp",
+    "color": "silent"
+  },
+  "Exterminate": {
+    "id": "EXTERMINATE",
+    "uri": "https://spire-codex.com/cards/exterminate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/exterminate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/exterminate.webp",
+    "color": "event"
+  },
+  "FTL": {
+    "id": "FTL",
+    "uri": "https://spire-codex.com/cards/ftl",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ftl.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ftl.webp",
+    "color": "defect"
+  },
+  "Fade": {
+    "id": "FADE",
+    "uri": "https://spire-codex.com/cards/fade",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fade.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fade.webp",
+    "color": "silent"
+  },
+  "Falling Star": {
+    "id": "FALLING_STAR",
+    "uri": "https://spire-codex.com/cards/falling-star",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/falling_star.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/falling_star.webp",
+    "color": "regent"
+  },
+  "Fan of Knives": {
+    "id": "FAN_OF_KNIVES",
+    "uri": "https://spire-codex.com/cards/fan-of-knives",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fan_of_knives.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fan_of_knives.webp",
+    "color": "silent"
+  },
+  "Fasten": {
+    "id": "FASTEN",
+    "uri": "https://spire-codex.com/cards/fasten",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fasten.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fasten.webp",
+    "color": "colorless"
+  },
+  "Fear": {
+    "id": "FEAR",
+    "uri": "https://spire-codex.com/cards/fear",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fear.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fear.webp",
+    "color": "necrobinder"
+  },
+  "Feed": {
+    "id": "FEED",
+    "uri": "https://spire-codex.com/cards/feed",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/feed.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/feed.webp",
+    "color": "ironclad"
+  },
+  "Feeding Frenzy": {
+    "id": "FEEDING_FRENZY",
+    "uri": "https://spire-codex.com/cards/feeding-frenzy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/feeding_frenzy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/feeding_frenzy.webp",
+    "color": "event"
+  },
+  "Feel No Pain": {
+    "id": "FEEL_NO_PAIN",
+    "uri": "https://spire-codex.com/cards/feel-no-pain",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/feel_no_pain.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/feel_no_pain.webp",
+    "color": "ironclad"
+  },
+  "Feral": {
+    "id": "FERAL",
+    "uri": "https://spire-codex.com/cards/feral",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/feral.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/feral.webp",
+    "color": "defect"
+  },
+  "Fetch": {
+    "id": "FETCH",
+    "uri": "https://spire-codex.com/cards/fetch",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fetch.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fetch.webp",
+    "color": "necrobinder"
+  },
+  "Fiend Fire": {
+    "id": "FIEND_FIRE",
+    "uri": "https://spire-codex.com/cards/fiend-fire",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fiend_fire.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fiend_fire.webp",
+    "color": "ironclad"
+  },
+  "Fight Me!": {
+    "id": "FIGHT_ME",
+    "uri": "https://spire-codex.com/cards/fight-me",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fight_me.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fight_me.webp",
+    "color": "ironclad"
+  },
+  "Fight Through": {
+    "id": "FIGHT_THROUGH",
+    "uri": "https://spire-codex.com/cards/fight-through",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fight_through.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fight_through.webp",
+    "color": "defect"
+  },
+  "Finesse": {
+    "id": "FINESSE",
+    "uri": "https://spire-codex.com/cards/finesse",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/finesse.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/finesse.webp",
+    "color": "colorless"
+  },
+  "Finisher": {
+    "id": "FINISHER",
+    "uri": "https://spire-codex.com/cards/finisher",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/finisher.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/finisher.webp",
+    "color": "silent"
+  },
+  "Fisticuffs": {
+    "id": "FISTICUFFS",
+    "uri": "https://spire-codex.com/cards/fisticuffs",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fisticuffs.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fisticuffs.webp",
+    "color": "colorless"
+  },
+  "Flak Cannon": {
+    "id": "FLAK_CANNON",
+    "uri": "https://spire-codex.com/cards/flak-cannon",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/flak_cannon.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/flak_cannon.webp",
+    "color": "defect"
+  },
+  "Flame Barrier": {
+    "id": "FLAME_BARRIER",
+    "uri": "https://spire-codex.com/cards/flame-barrier",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/flame_barrier.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/flame_barrier.webp",
+    "color": "ironclad"
+  },
+  "Flanking": {
+    "id": "FLANKING",
+    "uri": "https://spire-codex.com/cards/flanking",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/flanking.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/flanking.webp",
+    "color": "silent"
+  },
+  "Flash of Steel": {
+    "id": "FLASH_OF_STEEL",
+    "uri": "https://spire-codex.com/cards/flash-of-steel",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/flash_of_steel.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/flash_of_steel.webp",
+    "color": "colorless"
+  },
+  "Flatten": {
+    "id": "FLATTEN",
+    "uri": "https://spire-codex.com/cards/flatten",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/flatten.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/flatten.webp",
+    "color": "necrobinder"
+  },
+  "Flechettes": {
+    "id": "FLECHETTES",
+    "uri": "https://spire-codex.com/cards/flechettes",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/flechettes.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/flechettes.webp",
+    "color": "silent"
+  },
+  "Flick-Flack": {
+    "id": "FLICK_FLACK",
+    "uri": "https://spire-codex.com/cards/flick-flack",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/flick_flack.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/flick_flack.webp",
+    "color": "silent"
+  },
+  "Focused Strike": {
+    "id": "FOCUSED_STRIKE",
+    "uri": "https://spire-codex.com/cards/focused-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/focused_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/focused_strike.webp",
+    "color": "defect"
+  },
+  "Folly": {
+    "id": "FOLLY",
+    "uri": "https://spire-codex.com/cards/folly",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/folly.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/folly.webp",
+    "color": "curse"
+  },
+  "Footwork": {
+    "id": "FOOTWORK",
+    "uri": "https://spire-codex.com/cards/footwork",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/footwork.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/footwork.webp",
+    "color": "silent"
+  },
+  "Forbidden Grimoire": {
+    "id": "FORBIDDEN_GRIMOIRE",
+    "uri": "https://spire-codex.com/cards/forbidden-grimoire",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/forbidden_grimoire.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/forbidden_grimoire.webp",
+    "color": "necrobinder"
+  },
+  "Foregone Conclusion": {
+    "id": "FOREGONE_CONCLUSION",
+    "uri": "https://spire-codex.com/cards/foregone-conclusion",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/foregone_conclusion.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/foregone_conclusion.webp",
+    "color": "regent"
+  },
+  "Forgotten Ritual": {
+    "id": "FORGOTTEN_RITUAL",
+    "uri": "https://spire-codex.com/cards/forgotten-ritual",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/forgotten_ritual.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/forgotten_ritual.webp",
+    "color": "ironclad"
+  },
+  "Frantic Escape": {
+    "id": "FRANTIC_ESCAPE",
+    "uri": "https://spire-codex.com/cards/frantic-escape",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/frantic_escape.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/frantic_escape.webp",
+    "color": "status"
+  },
+  "Friendship": {
+    "id": "FRIENDSHIP",
+    "uri": "https://spire-codex.com/cards/friendship",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/friendship.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/friendship.webp",
+    "color": "necrobinder"
+  },
+  "Fuel": {
+    "id": "FUEL",
+    "uri": "https://spire-codex.com/cards/fuel",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fuel.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fuel.webp",
+    "color": "token"
+  },
+  "Furnace": {
+    "id": "FURNACE",
+    "uri": "https://spire-codex.com/cards/furnace",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/furnace.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/furnace.webp",
+    "color": "regent"
+  },
+  "Fusion": {
+    "id": "FUSION",
+    "uri": "https://spire-codex.com/cards/fusion",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/fusion.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/fusion.webp",
+    "color": "defect"
+  },
+  "GUARDS!!!": {
+    "id": "GUARDS",
+    "uri": "https://spire-codex.com/cards/guards",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/guards.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/guards.webp",
+    "color": "regent"
+  },
+  "Gamma Blast": {
+    "id": "GAMMA_BLAST",
+    "uri": "https://spire-codex.com/cards/gamma-blast",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/gamma_blast.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/gamma_blast.webp",
+    "color": "regent"
+  },
+  "Gang Up": {
+    "id": "GANG_UP",
+    "uri": "https://spire-codex.com/cards/gang-up",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/gang_up.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/gang_up.webp",
+    "color": "colorless"
+  },
+  "Gather Light": {
+    "id": "GATHER_LIGHT",
+    "uri": "https://spire-codex.com/cards/gather-light",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/gather_light.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/gather_light.webp",
+    "color": "regent"
+  },
+  "Genesis": {
+    "id": "GENESIS",
+    "uri": "https://spire-codex.com/cards/genesis",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/genesis.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/genesis.webp",
+    "color": "regent"
+  },
+  "Genetic Algorithm": {
+    "id": "GENETIC_ALGORITHM",
+    "uri": "https://spire-codex.com/cards/genetic-algorithm",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/genetic_algorithm.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/genetic_algorithm.webp",
+    "color": "defect"
+  },
+  "Giant Rock": {
+    "id": "GIANT_ROCK",
+    "uri": "https://spire-codex.com/cards/giant-rock",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/giant_rock.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/giant_rock.webp",
+    "color": "token"
+  },
+  "Glacier": {
+    "id": "GLACIER",
+    "uri": "https://spire-codex.com/cards/glacier",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/glacier.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/glacier.webp",
+    "color": "defect"
+  },
+  "Glasswork": {
+    "id": "GLASSWORK",
+    "uri": "https://spire-codex.com/cards/glasswork",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/glasswork.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/glasswork.webp",
+    "color": "defect"
+  },
+  "Glimmer": {
+    "id": "GLIMMER",
+    "uri": "https://spire-codex.com/cards/glimmer",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/glimmer.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/glimmer.webp",
+    "color": "regent"
+  },
+  "Glimpse Beyond": {
+    "id": "GLIMPSE_BEYOND",
+    "uri": "https://spire-codex.com/cards/glimpse-beyond",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/glimpse_beyond.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/glimpse_beyond.webp",
+    "color": "necrobinder"
+  },
+  "Glitterstream": {
+    "id": "GLITTERSTREAM",
+    "uri": "https://spire-codex.com/cards/glitterstream",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/glitterstream.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/glitterstream.webp",
+    "color": "regent"
+  },
+  "Glow": {
+    "id": "GLOW",
+    "uri": "https://spire-codex.com/cards/glow",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/glow.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/glow.webp",
+    "color": "regent"
+  },
+  "Go for the Eyes": {
+    "id": "GO_FOR_THE_EYES",
+    "uri": "https://spire-codex.com/cards/go-for-the-eyes",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/go_for_the_eyes.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/go_for_the_eyes.webp",
+    "color": "defect"
+  },
+  "Gold Axe": {
+    "id": "GOLD_AXE",
+    "uri": "https://spire-codex.com/cards/gold-axe",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/gold_axe.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/gold_axe.webp",
+    "color": "colorless"
+  },
+  "Grand Finale": {
+    "id": "GRAND_FINALE",
+    "uri": "https://spire-codex.com/cards/grand-finale",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/grand_finale.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/grand_finale.webp",
+    "color": "silent"
+  },
+  "Grave Warden": {
+    "id": "GRAVE_WARDEN",
+    "uri": "https://spire-codex.com/cards/grave-warden",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/grave_warden.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/grave_warden.webp",
+    "color": "necrobinder"
+  },
+  "Graveblast": {
+    "id": "GRAVEBLAST",
+    "uri": "https://spire-codex.com/cards/graveblast",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/graveblast.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/graveblast.webp",
+    "color": "necrobinder"
+  },
+  "Greed": {
+    "id": "GREED",
+    "uri": "https://spire-codex.com/cards/greed",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/greed.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/greed.webp",
+    "color": "curse"
+  },
+  "Guiding Star": {
+    "id": "GUIDING_STAR",
+    "uri": "https://spire-codex.com/cards/guiding-star",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/guiding_star.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/guiding_star.webp",
+    "color": "regent"
+  },
+  "Guilty": {
+    "id": "GUILTY",
+    "uri": "https://spire-codex.com/cards/guilty",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/guilty.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/guilty.webp",
+    "color": "curse"
+  },
+  "Gunk Up": {
+    "id": "GUNK_UP",
+    "uri": "https://spire-codex.com/cards/gunk-up",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/gunk_up.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/gunk_up.webp",
+    "color": "defect"
+  },
+  "Hailstorm": {
+    "id": "HAILSTORM",
+    "uri": "https://spire-codex.com/cards/hailstorm",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hailstorm.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hailstorm.webp",
+    "color": "defect"
+  },
+  "Hammer Time": {
+    "id": "HAMMER_TIME",
+    "uri": "https://spire-codex.com/cards/hammer-time",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hammer_time.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hammer_time.webp",
+    "color": "regent"
+  },
+  "Hand Trick": {
+    "id": "HAND_TRICK",
+    "uri": "https://spire-codex.com/cards/hand-trick",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hand_trick.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hand_trick.webp",
+    "color": "silent"
+  },
+  "Hand of Greed": {
+    "id": "HAND_OF_GREED",
+    "uri": "https://spire-codex.com/cards/hand-of-greed",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hand_of_greed.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hand_of_greed.webp",
+    "color": "colorless"
+  },
+  "Hang": {
+    "id": "HANG",
+    "uri": "https://spire-codex.com/cards/hang",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hang.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hang.webp",
+    "color": "necrobinder"
+  },
+  "Haunt": {
+    "id": "HAUNT",
+    "uri": "https://spire-codex.com/cards/haunt",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/haunt.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/haunt.webp",
+    "color": "necrobinder"
+  },
+  "Havoc": {
+    "id": "HAVOC",
+    "uri": "https://spire-codex.com/cards/havoc",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/havoc.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/havoc.webp",
+    "color": "ironclad"
+  },
+  "Haze": {
+    "id": "HAZE",
+    "uri": "https://spire-codex.com/cards/haze",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/haze.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/haze.webp",
+    "color": "silent"
+  },
+  "Headbutt": {
+    "id": "HEADBUTT",
+    "uri": "https://spire-codex.com/cards/headbutt",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/headbutt.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/headbutt.webp",
+    "color": "ironclad"
+  },
+  "Heavenly Drill": {
+    "id": "HEAVENLY_DRILL",
+    "uri": "https://spire-codex.com/cards/heavenly-drill",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/heavenly_drill.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/heavenly_drill.webp",
+    "color": "regent"
+  },
+  "Hegemony": {
+    "id": "HEGEMONY",
+    "uri": "https://spire-codex.com/cards/hegemony",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hegemony.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hegemony.webp",
+    "color": "regent"
+  },
+  "Heirloom Hammer": {
+    "id": "HEIRLOOM_HAMMER",
+    "uri": "https://spire-codex.com/cards/heirloom-hammer",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/heirloom_hammer.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/heirloom_hammer.webp",
+    "color": "regent"
+  },
+  "Helix Drill": {
+    "id": "HELIX_DRILL",
+    "uri": "https://spire-codex.com/cards/helix-drill",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/helix_drill.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/helix_drill.webp",
+    "color": "defect"
+  },
+  "Hello World": {
+    "id": "HELLO_WORLD",
+    "uri": "https://spire-codex.com/cards/hello-world",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hello_world.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hello_world.webp",
+    "color": "event"
+  },
+  "Hellraiser": {
+    "id": "HELLRAISER",
+    "uri": "https://spire-codex.com/cards/hellraiser",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hellraiser.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hellraiser.webp",
+    "color": "ironclad"
+  },
+  "Hemokinesis": {
+    "id": "HEMOKINESIS",
+    "uri": "https://spire-codex.com/cards/hemokinesis",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hemokinesis.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hemokinesis.webp",
+    "color": "ironclad"
+  },
+  "Hibernate": {
+    "id": "HIBERNATE",
+    "uri": "https://spire-codex.com/cards/hibernate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hibernate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hibernate.webp",
+    "color": "defect"
+  },
+  "Hidden Cache": {
+    "id": "HIDDEN_CACHE",
+    "uri": "https://spire-codex.com/cards/hidden-cache",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hidden_cache.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hidden_cache.webp",
+    "color": "regent"
+  },
+  "Hidden Daggers": {
+    "id": "HIDDEN_DAGGERS",
+    "uri": "https://spire-codex.com/cards/hidden-daggers",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hidden_daggers.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hidden_daggers.webp",
+    "color": "silent"
+  },
+  "Hidden Gem": {
+    "id": "HIDDEN_GEM",
+    "uri": "https://spire-codex.com/cards/hidden-gem",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hidden_gem.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hidden_gem.webp",
+    "color": "colorless"
+  },
+  "High Five": {
+    "id": "HIGH_FIVE",
+    "uri": "https://spire-codex.com/cards/high-five",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/high_five.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/high_five.webp",
+    "color": "necrobinder"
+  },
+  "Hologram": {
+    "id": "HOLOGRAM",
+    "uri": "https://spire-codex.com/cards/hologram",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hologram.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hologram.webp",
+    "color": "defect"
+  },
+  "Hotfix": {
+    "id": "HOTFIX",
+    "uri": "https://spire-codex.com/cards/hotfix",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hotfix.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hotfix.webp",
+    "color": "defect"
+  },
+  "Howl from Beyond": {
+    "id": "HOWL_FROM_BEYOND",
+    "uri": "https://spire-codex.com/cards/howl-from-beyond",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/howl_from_beyond.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/howl_from_beyond.webp",
+    "color": "ironclad"
+  },
+  "Huddle Up": {
+    "id": "HUDDLE_UP",
+    "uri": "https://spire-codex.com/cards/huddle-up",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/huddle_up.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/huddle_up.webp",
+    "color": "colorless"
+  },
+  "Hyperbeam": {
+    "id": "HYPERBEAM",
+    "uri": "https://spire-codex.com/cards/hyperbeam",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/hyperbeam.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/hyperbeam.webp",
+    "color": "defect"
+  },
+  "I Am Invincible": {
+    "id": "I_AM_INVINCIBLE",
+    "uri": "https://spire-codex.com/cards/i-am-invincible",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/i_am_invincible.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/i_am_invincible.webp",
+    "color": "regent"
+  },
+  "Ice Lance": {
+    "id": "ICE_LANCE",
+    "uri": "https://spire-codex.com/cards/ice-lance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ice_lance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ice_lance.webp",
+    "color": "defect"
+  },
+  "Ignition": {
+    "id": "IGNITION",
+    "uri": "https://spire-codex.com/cards/ignition",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ignition.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ignition.webp",
+    "color": "defect"
+  },
+  "Imitation Learning": {
+    "id": "IMITATION_LEARNING",
+    "uri": "https://spire-codex.com/cards/imitation-learning",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/imitation_learning.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/imitation_learning.webp",
+    "color": "defect"
+  },
+  "Impatience": {
+    "id": "IMPATIENCE",
+    "uri": "https://spire-codex.com/cards/impatience",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/impatience.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/impatience.webp",
+    "color": "colorless"
+  },
+  "Impervious": {
+    "id": "IMPERVIOUS",
+    "uri": "https://spire-codex.com/cards/impervious",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/impervious.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/impervious.webp",
+    "color": "ironclad"
+  },
+  "Infection": {
+    "id": "INFECTION",
+    "uri": "https://spire-codex.com/cards/infection",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/infection.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/infection.webp",
+    "color": "status"
+  },
+  "Infernal Blade": {
+    "id": "INFERNAL_BLADE",
+    "uri": "https://spire-codex.com/cards/infernal-blade",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/infernal_blade.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/infernal_blade.webp",
+    "color": "ironclad"
+  },
+  "Inferno": {
+    "id": "INFERNO",
+    "uri": "https://spire-codex.com/cards/inferno",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/inferno.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/inferno.webp",
+    "color": "ironclad"
+  },
+  "Infinite Blades": {
+    "id": "INFINITE_BLADES",
+    "uri": "https://spire-codex.com/cards/infinite-blades",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/infinite_blades.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/infinite_blades.webp",
+    "color": "silent"
+  },
+  "Inflame": {
+    "id": "INFLAME",
+    "uri": "https://spire-codex.com/cards/inflame",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/inflame.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/inflame.webp",
+    "color": "ironclad"
+  },
+  "Injury": {
+    "id": "INJURY",
+    "uri": "https://spire-codex.com/cards/injury",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/injury.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/injury.webp",
+    "color": "curse"
+  },
+  "Intercept": {
+    "id": "INTERCEPT",
+    "uri": "https://spire-codex.com/cards/intercept",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/intercept.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/intercept.webp",
+    "color": "colorless"
+  },
+  "Invoke": {
+    "id": "INVOKE",
+    "uri": "https://spire-codex.com/cards/invoke",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/invoke.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/invoke.webp",
+    "color": "necrobinder"
+  },
+  "Iron Wave": {
+    "id": "IRON_WAVE",
+    "uri": "https://spire-codex.com/cards/iron-wave",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/iron_wave.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/iron_wave.webp",
+    "color": "ironclad"
+  },
+  "Iteration": {
+    "id": "ITERATION",
+    "uri": "https://spire-codex.com/cards/iteration",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/iteration.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/iteration.webp",
+    "color": "defect"
+  },
+  "Jack of All Trades": {
+    "id": "JACK_OF_ALL_TRADES",
+    "uri": "https://spire-codex.com/cards/jack-of-all-trades",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/jack_of_all_trades.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/jack_of_all_trades.webp",
+    "color": "colorless"
+  },
+  "Jackpot": {
+    "id": "JACKPOT",
+    "uri": "https://spire-codex.com/cards/jackpot",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/jackpot.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/jackpot.webp",
+    "color": "colorless"
+  },
+  "Juggernaut": {
+    "id": "JUGGERNAUT",
+    "uri": "https://spire-codex.com/cards/juggernaut",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/juggernaut.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/juggernaut.webp",
+    "color": "ironclad"
+  },
+  "Juggling": {
+    "id": "JUGGLING",
+    "uri": "https://spire-codex.com/cards/juggling",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/juggling.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/juggling.webp",
+    "color": "ironclad"
+  },
+  "Kingly Kick": {
+    "id": "KINGLY_KICK",
+    "uri": "https://spire-codex.com/cards/kingly-kick",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/kingly_kick.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/kingly_kick.webp",
+    "color": "regent"
+  },
+  "Kingly Punch": {
+    "id": "KINGLY_PUNCH",
+    "uri": "https://spire-codex.com/cards/kingly-punch",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/kingly_punch.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/kingly_punch.webp",
+    "color": "regent"
+  },
+  "Knife Trap": {
+    "id": "KNIFE_TRAP",
+    "uri": "https://spire-codex.com/cards/knife-trap",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/knife_trap.webp",
+    "color": "silent"
+  },
+  "Knockdown": {
+    "id": "KNOCKDOWN",
+    "uri": "https://spire-codex.com/cards/knockdown",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/knockdown.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/knockdown.webp",
+    "color": "colorless"
+  },
+  "Knockout Blow": {
+    "id": "KNOCKOUT_BLOW",
+    "uri": "https://spire-codex.com/cards/knockout-blow",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/knockout_blow.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/knockout_blow.webp",
+    "color": "regent"
+  },
+  "Know Thy Place": {
+    "id": "KNOW_THY_PLACE",
+    "uri": "https://spire-codex.com/cards/know-thy-place",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/know_thy_place.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/know_thy_place.webp",
+    "color": "regent"
+  },
+  "Lantern Key": {
+    "id": "LANTERN_KEY",
+    "uri": "https://spire-codex.com/cards/lantern-key",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/lantern_key.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/lantern_key.webp",
+    "color": "quest"
+  },
+  "Largesse": {
+    "id": "LARGESSE",
+    "uri": "https://spire-codex.com/cards/largesse",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/largesse.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/largesse.webp",
+    "color": "regent"
+  },
+  "Leading Strike": {
+    "id": "LEADING_STRIKE",
+    "uri": "https://spire-codex.com/cards/leading-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/leading_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/leading_strike.webp",
+    "color": "silent"
+  },
+  "Leap": {
+    "id": "LEAP",
+    "uri": "https://spire-codex.com/cards/leap",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/leap.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/leap.webp",
+    "color": "defect"
+  },
+  "Leg Sweep": {
+    "id": "LEG_SWEEP",
+    "uri": "https://spire-codex.com/cards/leg-sweep",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/leg_sweep.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/leg_sweep.webp",
+    "color": "silent"
+  },
+  "Legion of Bone": {
+    "id": "LEGION_OF_BONE",
+    "uri": "https://spire-codex.com/cards/legion-of-bone",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/legion_of_bone.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/legion_of_bone.webp",
+    "color": "necrobinder"
+  },
+  "Lethality": {
+    "id": "LETHALITY",
+    "uri": "https://spire-codex.com/cards/lethality",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/lethality.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/lethality.webp",
+    "color": "necrobinder"
+  },
+  "Lift": {
+    "id": "LIFT",
+    "uri": "https://spire-codex.com/cards/lift",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/lift.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/lift.webp",
+    "color": "colorless"
+  },
+  "Lightning Rod": {
+    "id": "LIGHTNING_ROD",
+    "uri": "https://spire-codex.com/cards/lightning-rod",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/lightning_rod.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/lightning_rod.webp",
+    "color": "defect"
+  },
+  "Loop": {
+    "id": "LOOP",
+    "uri": "https://spire-codex.com/cards/loop",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/loop.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/loop.webp",
+    "color": "defect"
+  },
+  "Luminesce": {
+    "id": "LUMINESCE",
+    "uri": "https://spire-codex.com/cards/luminesce",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/luminesce.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/luminesce.webp",
+    "color": "token"
+  },
+  "Lunar Blast": {
+    "id": "LUNAR_BLAST",
+    "uri": "https://spire-codex.com/cards/lunar-blast",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/lunar_blast.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/lunar_blast.webp",
+    "color": "regent"
+  },
+  "Machine Learning": {
+    "id": "MACHINE_LEARNING",
+    "uri": "https://spire-codex.com/cards/machine-learning",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/machine_learning.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/machine_learning.webp",
+    "color": "defect"
+  },
+  "Mad Science": {
+    "id": "MAD_SCIENCE",
+    "uri": "https://spire-codex.com/cards/mad-science",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/mad_science.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/mad_science_attack.webp",
+    "color": "event"
+  },
+  "Make It So": {
+    "id": "MAKE_IT_SO",
+    "uri": "https://spire-codex.com/cards/make-it-so",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/make_it_so.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/make_it_so.webp",
+    "color": "regent"
+  },
+  "Malaise": {
+    "id": "MALAISE",
+    "uri": "https://spire-codex.com/cards/malaise",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/malaise.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/malaise.webp",
+    "color": "silent"
+  },
+  "Mangle": {
+    "id": "MANGLE",
+    "uri": "https://spire-codex.com/cards/mangle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/mangle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/mangle.webp",
+    "color": "ironclad"
+  },
+  "Manifest Authority": {
+    "id": "MANIFEST_AUTHORITY",
+    "uri": "https://spire-codex.com/cards/manifest-authority",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/manifest_authority.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/manifest_authority.webp",
+    "color": "regent"
+  },
+  "Master Planner": {
+    "id": "MASTER_PLANNER",
+    "uri": "https://spire-codex.com/cards/master-planner",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/master_planner.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/master_planner.webp",
+    "color": "silent"
+  },
+  "Master of Strategy": {
+    "id": "MASTER_OF_STRATEGY",
+    "uri": "https://spire-codex.com/cards/master-of-strategy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/master_of_strategy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/master_of_strategy.webp",
+    "color": "colorless"
+  },
+  "Maul": {
+    "id": "MAUL",
+    "uri": "https://spire-codex.com/cards/maul",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/maul.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/maul.webp",
+    "color": "event"
+  },
+  "Mayhem": {
+    "id": "MAYHEM",
+    "uri": "https://spire-codex.com/cards/mayhem",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/mayhem.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/mayhem.webp",
+    "color": "colorless"
+  },
+  "Melancholy": {
+    "id": "MELANCHOLY",
+    "uri": "https://spire-codex.com/cards/melancholy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/melancholy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/melancholy.webp",
+    "color": "necrobinder"
+  },
+  "Memento Mori": {
+    "id": "MEMENTO_MORI",
+    "uri": "https://spire-codex.com/cards/memento-mori",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/memento_mori.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/memento_mori.webp",
+    "color": "silent"
+  },
+  "Metamorphosis": {
+    "id": "METAMORPHOSIS",
+    "uri": "https://spire-codex.com/cards/metamorphosis",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/metamorphosis.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/metamorphosis.webp",
+    "color": "event"
+  },
+  "Meteor Shower": {
+    "id": "METEOR_SHOWER",
+    "uri": "https://spire-codex.com/cards/meteor-shower",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/meteor_shower.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/meteor_shower.webp",
+    "color": "regent"
+  },
+  "Meteor Strike": {
+    "id": "METEOR_STRIKE",
+    "uri": "https://spire-codex.com/cards/meteor-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/meteor_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/meteor_strike.webp",
+    "color": "defect"
+  },
+  "Midnight": {
+    "id": "MIDNIGHT",
+    "uri": "https://spire-codex.com/cards/midnight",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/midnight.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/midnight.webp",
+    "color": "ironclad"
+  },
+  "Mimic": {
+    "id": "MIMIC",
+    "uri": "https://spire-codex.com/cards/mimic",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/mimic.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/mimic.webp",
+    "color": "colorless"
+  },
+  "Mind Blast": {
+    "id": "MIND_BLAST",
+    "uri": "https://spire-codex.com/cards/mind-blast",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/mind_blast.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/mind_blast.webp",
+    "color": "colorless"
+  },
+  "Mind Rot": {
+    "id": "MIND_ROT",
+    "uri": "https://spire-codex.com/cards/mind-rot",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/mind_rot.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/mind_rot.webp",
+    "color": "token"
+  },
+  "Minion Dive Bomb": {
+    "id": "MINION_DIVE_BOMB",
+    "uri": "https://spire-codex.com/cards/minion-dive-bomb",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/minion_dive_bomb.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/minion_dive_bomb.webp",
+    "color": "token"
+  },
+  "Minion Sacrifice": {
+    "id": "MINION_SACRIFICE",
+    "uri": "https://spire-codex.com/cards/minion-sacrifice",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/minion_sacrifice.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/minion_sacrifice.webp",
+    "color": "token"
+  },
+  "Minion Strike": {
+    "id": "MINION_STRIKE",
+    "uri": "https://spire-codex.com/cards/minion-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/minion_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/minion_strike.webp",
+    "color": "token"
+  },
+  "Mirage": {
+    "id": "MIRAGE",
+    "uri": "https://spire-codex.com/cards/mirage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/mirage.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/mirage.webp",
+    "color": "silent"
+  },
+  "Misery": {
+    "id": "MISERY",
+    "uri": "https://spire-codex.com/cards/misery",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/misery.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/misery.webp",
+    "color": "necrobinder"
+  },
+  "Modded": {
+    "id": "MODDED",
+    "uri": "https://spire-codex.com/cards/modded",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/modded.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/modded.webp",
+    "color": "defect"
+  },
+  "Molten Fist": {
+    "id": "MOLTEN_FIST",
+    "uri": "https://spire-codex.com/cards/molten-fist",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/molten_fist.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/molten_fist.webp",
+    "color": "ironclad"
+  },
+  "Momentum Strike": {
+    "id": "MOMENTUM_STRIKE",
+    "uri": "https://spire-codex.com/cards/momentum-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/momentum_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/momentum_strike.webp",
+    "color": "defect"
+  },
+  "Monarch's Gaze": {
+    "id": "MONARCHS_GAZE",
+    "uri": "https://spire-codex.com/cards/monarchs-gaze",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/monarchs_gaze.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/monarchs_gaze.webp",
+    "color": "regent"
+  },
+  "Monologue": {
+    "id": "MONOLOGUE",
+    "uri": "https://spire-codex.com/cards/monologue",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/monologue.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/monologue.webp",
+    "color": "regent"
+  },
+  "Multi-Cast": {
+    "id": "MULTI_CAST",
+    "uri": "https://spire-codex.com/cards/multi-cast",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/multi_cast.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/multi_cast.webp",
+    "color": "defect"
+  },
+  "Murder": {
+    "id": "MURDER",
+    "uri": "https://spire-codex.com/cards/murder",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/murder.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/murder.webp",
+    "color": "silent"
+  },
+  "Necro Mastery": {
+    "id": "NECRO_MASTERY",
+    "uri": "https://spire-codex.com/cards/necro-mastery",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/necro_mastery.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/necro_mastery.webp",
+    "color": "necrobinder"
+  },
+  "Negative Pulse": {
+    "id": "NEGATIVE_PULSE",
+    "uri": "https://spire-codex.com/cards/negative-pulse",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/negative_pulse.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/negative_pulse.webp",
+    "color": "necrobinder"
+  },
+  "Neow's Fury": {
+    "id": "NEOWS_FURY",
+    "uri": "https://spire-codex.com/cards/neows-fury",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/neows_fury.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/neows_fury.webp",
+    "color": "event"
+  },
+  "Neurosurge": {
+    "id": "NEUROSURGE",
+    "uri": "https://spire-codex.com/cards/neurosurge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/neurosurge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/neurosurge.webp",
+    "color": "necrobinder"
+  },
+  "Neutralize": {
+    "id": "NEUTRALIZE",
+    "uri": "https://spire-codex.com/cards/neutralize",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/neutralize.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/neutralize.webp",
+    "color": "silent"
+  },
+  "Neutron Aegis": {
+    "id": "NEUTRON_AEGIS",
+    "uri": "https://spire-codex.com/cards/neutron-aegis",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/neutron_aegis.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/neutron_aegis.webp",
+    "color": "regent"
+  },
+  "Nightmare": {
+    "id": "NIGHTMARE",
+    "uri": "https://spire-codex.com/cards/nightmare",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/nightmare.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/nightmare.webp",
+    "color": "silent"
+  },
+  "No Escape": {
+    "id": "NO_ESCAPE",
+    "uri": "https://spire-codex.com/cards/no-escape",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/no_escape.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/no_escape.webp",
+    "color": "necrobinder"
+  },
+  "Normality": {
+    "id": "NORMALITY",
+    "uri": "https://spire-codex.com/cards/normality",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/normality.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/normality.webp",
+    "color": "curse"
+  },
+  "Nostalgia": {
+    "id": "NOSTALGIA",
+    "uri": "https://spire-codex.com/cards/nostalgia",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/nostalgia.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/nostalgia.webp",
+    "color": "colorless"
+  },
+  "Not Yet": {
+    "id": "NOT_YET",
+    "uri": "https://spire-codex.com/cards/not-yet",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/not_yet.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/not_yet.webp",
+    "color": "ironclad"
+  },
+  "Noxious Fumes": {
+    "id": "NOXIOUS_FUMES",
+    "uri": "https://spire-codex.com/cards/noxious-fumes",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/noxious_fumes.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/noxious_fumes.webp",
+    "color": "silent"
+  },
+  "Null": {
+    "id": "NULL",
+    "uri": "https://spire-codex.com/cards/null",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/null.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/null.webp",
+    "color": "defect"
+  },
+  "Oblivion": {
+    "id": "OBLIVION",
+    "uri": "https://spire-codex.com/cards/oblivion",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/oblivion.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/oblivion.webp",
+    "color": "necrobinder"
+  },
+  "Offering": {
+    "id": "OFFERING",
+    "uri": "https://spire-codex.com/cards/offering",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/offering.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/offering.webp",
+    "color": "ironclad"
+  },
+  "Omnislice": {
+    "id": "OMNISLICE",
+    "uri": "https://spire-codex.com/cards/omnislice",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/omnislice.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/omnislice.webp",
+    "color": "colorless"
+  },
+  "One for All": {
+    "id": "ONE_FOR_ALL",
+    "uri": "https://spire-codex.com/cards/one-for-all",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/one_for_all.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/one_for_all.webp",
+    "color": "defect"
+  },
+  "One-Two Punch": {
+    "id": "ONE_TWO_PUNCH",
+    "uri": "https://spire-codex.com/cards/one-two-punch",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/one_two_punch.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/one_two_punch.webp",
+    "color": "ironclad"
+  },
+  "Orbit": {
+    "id": "ORBIT",
+    "uri": "https://spire-codex.com/cards/orbit",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/orbit.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/orbit.webp",
+    "color": "regent"
+  },
+  "Outbreak": {
+    "id": "OUTBREAK",
+    "uri": "https://spire-codex.com/cards/outbreak",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/outbreak.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/outbreak.webp",
+    "color": "silent"
+  },
+  "Outmaneuver": {
+    "id": "OUTMANEUVER",
+    "uri": "https://spire-codex.com/cards/outmaneuver",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/outmaneuver.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/outmaneuver.webp",
+    "color": "event"
+  },
+  "Outrage": {
+    "id": "OUTRAGE",
+    "uri": "https://spire-codex.com/cards/outrage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/outrage.webp",
+    "thumb": null,
+    "color": "ironclad"
+  },
+  "Overclock": {
+    "id": "OVERCLOCK",
+    "uri": "https://spire-codex.com/cards/overclock",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/overclock.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/overclock.webp",
+    "color": "defect"
+  },
+  "Pact's End": {
+    "id": "PACTS_END",
+    "uri": "https://spire-codex.com/cards/pacts-end",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pacts_end.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pacts_end.webp",
+    "color": "ironclad"
+  },
+  "Pagestorm": {
+    "id": "PAGESTORM",
+    "uri": "https://spire-codex.com/cards/pagestorm",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pagestorm.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pagestorm.webp",
+    "color": "necrobinder"
+  },
+  "Pale Blue Dot": {
+    "id": "PALE_BLUE_DOT",
+    "uri": "https://spire-codex.com/cards/pale-blue-dot",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pale_blue_dot.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pale_blue_dot.webp",
+    "color": "regent"
+  },
+  "Panache": {
+    "id": "PANACHE",
+    "uri": "https://spire-codex.com/cards/panache",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/panache.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/panache.webp",
+    "color": "colorless"
+  },
+  "Panic Button": {
+    "id": "PANIC_BUTTON",
+    "uri": "https://spire-codex.com/cards/panic-button",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/panic_button.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/panic_button.webp",
+    "color": "colorless"
+  },
+  "Parry": {
+    "id": "PARRY",
+    "uri": "https://spire-codex.com/cards/parry",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/parry.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/parry.webp",
+    "color": "regent"
+  },
+  "Parse": {
+    "id": "PARSE",
+    "uri": "https://spire-codex.com/cards/parse",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/parse.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/parse.webp",
+    "color": "necrobinder"
+  },
+  "Particle Wall": {
+    "id": "PARTICLE_WALL",
+    "uri": "https://spire-codex.com/cards/particle-wall",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/particle_wall.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/particle_wall.webp",
+    "color": "regent"
+  },
+  "Patter": {
+    "id": "PATTER",
+    "uri": "https://spire-codex.com/cards/patter",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/patter.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/patter.webp",
+    "color": "regent"
+  },
+  "Peck": {
+    "id": "PECK",
+    "uri": "https://spire-codex.com/cards/peck",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/peck.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/peck.webp",
+    "color": "event"
+  },
+  "Perfected Strike": {
+    "id": "PERFECTED_STRIKE",
+    "uri": "https://spire-codex.com/cards/perfected-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/perfected_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/perfected_strike.webp",
+    "color": "ironclad"
+  },
+  "Phantom Blades": {
+    "id": "PHANTOM_BLADES",
+    "uri": "https://spire-codex.com/cards/phantom-blades",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/phantom_blades.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/phantom_blades.webp",
+    "color": "silent"
+  },
+  "Photon Cut": {
+    "id": "PHOTON_CUT",
+    "uri": "https://spire-codex.com/cards/photon-cut",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/photon_cut.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/photon_cut.webp",
+    "color": "regent"
+  },
+  "Piercing Wail": {
+    "id": "PIERCING_WAIL",
+    "uri": "https://spire-codex.com/cards/piercing-wail",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/piercing_wail.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/piercing_wail.webp",
+    "color": "silent"
+  },
+  "Pillage": {
+    "id": "PILLAGE",
+    "uri": "https://spire-codex.com/cards/pillage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pillage.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pillage.webp",
+    "color": "ironclad"
+  },
+  "Pillar of Creation": {
+    "id": "PILLAR_OF_CREATION",
+    "uri": "https://spire-codex.com/cards/pillar-of-creation",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pillar_of_creation.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pillar_of_creation.webp",
+    "color": "regent"
+  },
+  "Pinpoint": {
+    "id": "PINPOINT",
+    "uri": "https://spire-codex.com/cards/pinpoint",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pinpoint.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pinpoint.webp",
+    "color": "silent"
+  },
+  "Plot": {
+    "id": "PLOT",
+    "uri": "https://spire-codex.com/cards/plot",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/plot.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/plot.webp",
+    "color": "regent"
+  },
+  "Poisoned Stab": {
+    "id": "POISONED_STAB",
+    "uri": "https://spire-codex.com/cards/poisoned-stab",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/poisoned_stab.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/poisoned_stab.webp",
+    "color": "silent"
+  },
+  "Poke": {
+    "id": "POKE",
+    "uri": "https://spire-codex.com/cards/poke",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/poke.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/poke.webp",
+    "color": "necrobinder"
+  },
+  "Pommel Strike": {
+    "id": "POMMEL_STRIKE",
+    "uri": "https://spire-codex.com/cards/pommel-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pommel_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pommel_strike.webp",
+    "color": "ironclad"
+  },
+  "Poor Sleep": {
+    "id": "POOR_SLEEP",
+    "uri": "https://spire-codex.com/cards/poor-sleep",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/poor_sleep.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/poor_sleep.webp",
+    "color": "curse"
+  },
+  "Pounce": {
+    "id": "POUNCE",
+    "uri": "https://spire-codex.com/cards/pounce",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pounce.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pounce.webp",
+    "color": "silent"
+  },
+  "Precise Cut": {
+    "id": "PRECISE_CUT",
+    "uri": "https://spire-codex.com/cards/precise-cut",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/precise_cut.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/precise_cut.webp",
+    "color": "silent"
+  },
+  "Predator": {
+    "id": "PREDATOR",
+    "uri": "https://spire-codex.com/cards/predator",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/predator.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/predator.webp",
+    "color": "silent"
+  },
+  "Prep Time": {
+    "id": "PREP_TIME",
+    "uri": "https://spire-codex.com/cards/prep-time",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/prep_time.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/prep_time.webp",
+    "color": "colorless"
+  },
+  "Prepared": {
+    "id": "PREPARED",
+    "uri": "https://spire-codex.com/cards/prepared",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/prepared.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/prepared.webp",
+    "color": "silent"
+  },
+  "Primal Force": {
+    "id": "PRIMAL_FORCE",
+    "uri": "https://spire-codex.com/cards/primal-force",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/primal_force.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/primal_force.webp",
+    "color": "ironclad"
+  },
+  "Production": {
+    "id": "PRODUCTION",
+    "uri": "https://spire-codex.com/cards/production",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/production.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/production.webp",
+    "color": "colorless"
+  },
+  "Prolong": {
+    "id": "PROLONG",
+    "uri": "https://spire-codex.com/cards/prolong",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/prolong.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/prolong.webp",
+    "color": "colorless"
+  },
+  "Prophesize": {
+    "id": "PROPHESIZE",
+    "uri": "https://spire-codex.com/cards/prophesize",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/prophesize.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/prophesize.webp",
+    "color": "regent"
+  },
+  "Protector": {
+    "id": "PROTECTOR",
+    "uri": "https://spire-codex.com/cards/protector",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/protector.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/protector.webp",
+    "color": "necrobinder"
+  },
+  "Prowess": {
+    "id": "PROWESS",
+    "uri": "https://spire-codex.com/cards/prowess",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/prowess.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/prowess.webp",
+    "color": "colorless"
+  },
+  "Pull Aggro": {
+    "id": "PULL_AGGRO",
+    "uri": "https://spire-codex.com/cards/pull-aggro",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pull_aggro.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pull_aggro.webp",
+    "color": "necrobinder"
+  },
+  "Pull from Below": {
+    "id": "PULL_FROM_BELOW",
+    "uri": "https://spire-codex.com/cards/pull-from-below",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pull_from_below.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pull_from_below.webp",
+    "color": "necrobinder"
+  },
+  "Purity": {
+    "id": "PURITY",
+    "uri": "https://spire-codex.com/cards/purity",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/purity.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/purity.webp",
+    "color": "colorless"
+  },
+  "Putrefy": {
+    "id": "PUTREFY",
+    "uri": "https://spire-codex.com/cards/putrefy",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/putrefy.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/putrefy.webp",
+    "color": "necrobinder"
+  },
+  "Pyre": {
+    "id": "PYRE",
+    "uri": "https://spire-codex.com/cards/pyre",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/pyre.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/pyre.webp",
+    "color": "ironclad"
+  },
+  "Quadcast": {
+    "id": "QUADCAST",
+    "uri": "https://spire-codex.com/cards/quadcast",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/quadcast.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/quadcast.webp",
+    "color": "defect"
+  },
+  "Quasar": {
+    "id": "QUASAR",
+    "uri": "https://spire-codex.com/cards/quasar",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/quasar.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/quasar.webp",
+    "color": "regent"
+  },
+  "Radiate": {
+    "id": "RADIATE",
+    "uri": "https://spire-codex.com/cards/radiate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/radiate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/radiate.webp",
+    "color": "regent"
+  },
+  "Rage": {
+    "id": "RAGE",
+    "uri": "https://spire-codex.com/cards/rage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rage.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rage.webp",
+    "color": "ironclad"
+  },
+  "Rainbow": {
+    "id": "RAINBOW",
+    "uri": "https://spire-codex.com/cards/rainbow",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rainbow.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rainbow.webp",
+    "color": "defect"
+  },
+  "Rally": {
+    "id": "RALLY",
+    "uri": "https://spire-codex.com/cards/rally",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rally.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rally.webp",
+    "color": "colorless"
+  },
+  "Rampage": {
+    "id": "RAMPAGE",
+    "uri": "https://spire-codex.com/cards/rampage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rampage.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rampage.webp",
+    "color": "ironclad"
+  },
+  "Rattle": {
+    "id": "RATTLE",
+    "uri": "https://spire-codex.com/cards/rattle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rattle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rattle.webp",
+    "color": "necrobinder"
+  },
+  "Reanimate": {
+    "id": "REANIMATE",
+    "uri": "https://spire-codex.com/cards/reanimate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/reanimate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/reanimate.webp",
+    "color": "necrobinder"
+  },
+  "Reap": {
+    "id": "REAP",
+    "uri": "https://spire-codex.com/cards/reap",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/reap.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/reap.webp",
+    "color": "necrobinder"
+  },
+  "Reaper Form": {
+    "id": "REAPER_FORM",
+    "uri": "https://spire-codex.com/cards/reaper-form",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/reaper_form.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/reaper_form.webp",
+    "color": "necrobinder"
+  },
+  "Reave": {
+    "id": "REAVE",
+    "uri": "https://spire-codex.com/cards/reave",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/reave.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/reave.webp",
+    "color": "necrobinder"
+  },
+  "Reboot": {
+    "id": "REBOOT",
+    "uri": "https://spire-codex.com/cards/reboot",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/reboot.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/reboot.webp",
+    "color": "defect"
+  },
+  "Rebound": {
+    "id": "REBOUND",
+    "uri": "https://spire-codex.com/cards/rebound",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rebound.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rebound.webp",
+    "color": "event"
+  },
+  "Refine Blade": {
+    "id": "REFINE_BLADE",
+    "uri": "https://spire-codex.com/cards/refine-blade",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/refine_blade.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/refine_blade.webp",
+    "color": "regent"
+  },
+  "Reflect": {
+    "id": "REFLECT",
+    "uri": "https://spire-codex.com/cards/reflect",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/reflect.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/reflect.webp",
+    "color": "regent"
+  },
+  "Reflex": {
+    "id": "REFLEX",
+    "uri": "https://spire-codex.com/cards/reflex",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/reflex.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/reflex.webp",
+    "color": "silent"
+  },
+  "Refract": {
+    "id": "REFRACT",
+    "uri": "https://spire-codex.com/cards/refract",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/refract.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/refract.webp",
+    "color": "defect"
+  },
+  "Regret": {
+    "id": "REGRET",
+    "uri": "https://spire-codex.com/cards/regret",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/regret.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/regret.webp",
+    "color": "curse"
+  },
+  "Relax": {
+    "id": "RELAX",
+    "uri": "https://spire-codex.com/cards/relax",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/relax.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/relax.webp",
+    "color": "event"
+  },
+  "Rend": {
+    "id": "REND",
+    "uri": "https://spire-codex.com/cards/rend",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rend.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rend.webp",
+    "color": "colorless"
+  },
+  "Resonance": {
+    "id": "RESONANCE",
+    "uri": "https://spire-codex.com/cards/resonance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/resonance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/resonance.webp",
+    "color": "regent"
+  },
+  "Restlessness": {
+    "id": "RESTLESSNESS",
+    "uri": "https://spire-codex.com/cards/restlessness",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/restlessness.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/restlessness.webp",
+    "color": "colorless"
+  },
+  "Ricochet": {
+    "id": "RICOCHET",
+    "uri": "https://spire-codex.com/cards/ricochet",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ricochet.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ricochet.webp",
+    "color": "silent"
+  },
+  "Right Hand Hand": {
+    "id": "RIGHT_HAND_HAND",
+    "uri": "https://spire-codex.com/cards/right-hand-hand",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/right_hand_hand.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/right_hand_hand.webp",
+    "color": "necrobinder"
+  },
+  "Rip and Tear": {
+    "id": "RIP_AND_TEAR",
+    "uri": "https://spire-codex.com/cards/rip-and-tear",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rip_and_tear.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rip_and_tear.webp",
+    "color": "event"
+  },
+  "Rocket Punch": {
+    "id": "ROCKET_PUNCH",
+    "uri": "https://spire-codex.com/cards/rocket-punch",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rocket_punch.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rocket_punch.webp",
+    "color": "defect"
+  },
+  "Rolling Boulder": {
+    "id": "ROLLING_BOULDER",
+    "uri": "https://spire-codex.com/cards/rolling-boulder",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rolling_boulder.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rolling_boulder.webp",
+    "color": "colorless"
+  },
+  "Royal Gamble": {
+    "id": "ROYAL_GAMBLE",
+    "uri": "https://spire-codex.com/cards/royal-gamble",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/royal_gamble.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/royal_gamble.webp",
+    "color": "regent"
+  },
+  "Royalties": {
+    "id": "ROYALTIES",
+    "uri": "https://spire-codex.com/cards/royalties",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/royalties.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/royalties.webp",
+    "color": "regent"
+  },
+  "Rupture": {
+    "id": "RUPTURE",
+    "uri": "https://spire-codex.com/cards/rupture",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/rupture.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/rupture.webp",
+    "color": "ironclad"
+  },
+  "Sacrifice": {
+    "id": "SACRIFICE",
+    "uri": "https://spire-codex.com/cards/sacrifice",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sacrifice.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sacrifice.webp",
+    "color": "necrobinder"
+  },
+  "Salvo": {
+    "id": "SALVO",
+    "uri": "https://spire-codex.com/cards/salvo",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/salvo.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/salvo.webp",
+    "color": "colorless"
+  },
+  "Scavenge": {
+    "id": "SCAVENGE",
+    "uri": "https://spire-codex.com/cards/scavenge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/scavenge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/scavenge.webp",
+    "color": "defect"
+  },
+  "Scourge": {
+    "id": "SCOURGE",
+    "uri": "https://spire-codex.com/cards/scourge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/scourge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/scourge.webp",
+    "color": "necrobinder"
+  },
+  "Scrape": {
+    "id": "SCRAPE",
+    "uri": "https://spire-codex.com/cards/scrape",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/scrape.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/scrape.webp",
+    "color": "defect"
+  },
+  "Scrawl": {
+    "id": "SCRAWL",
+    "uri": "https://spire-codex.com/cards/scrawl",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/scrawl.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/scrawl.webp",
+    "color": "colorless"
+  },
+  "Sculpting Strike": {
+    "id": "SCULPTING_STRIKE",
+    "uri": "https://spire-codex.com/cards/sculpting-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sculpting_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sculpting_strike.webp",
+    "color": "necrobinder"
+  },
+  "Seance": {
+    "id": "SEANCE",
+    "uri": "https://spire-codex.com/cards/seance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/seance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/seance.webp",
+    "color": "necrobinder"
+  },
+  "Second Wind": {
+    "id": "SECOND_WIND",
+    "uri": "https://spire-codex.com/cards/second-wind",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/second_wind.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/second_wind.webp",
+    "color": "ironclad"
+  },
+  "Secret Technique": {
+    "id": "SECRET_TECHNIQUE",
+    "uri": "https://spire-codex.com/cards/secret-technique",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/secret_technique.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/secret_technique.webp",
+    "color": "colorless"
+  },
+  "Secret Weapon": {
+    "id": "SECRET_WEAPON",
+    "uri": "https://spire-codex.com/cards/secret-weapon",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/secret_weapon.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/secret_weapon.webp",
+    "color": "colorless"
+  },
+  "Seeker Strike": {
+    "id": "SEEKER_STRIKE",
+    "uri": "https://spire-codex.com/cards/seeker-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/seeker_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/seeker_strike.webp",
+    "color": "colorless"
+  },
+  "Seeking Edge": {
+    "id": "SEEKING_EDGE",
+    "uri": "https://spire-codex.com/cards/seeking-edge",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/seeking_edge.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/seeking_edge.webp",
+    "color": "regent"
+  },
+  "Sentry Mode": {
+    "id": "SENTRY_MODE",
+    "uri": "https://spire-codex.com/cards/sentry-mode",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sentry_mode.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sentry_mode.webp",
+    "color": "necrobinder"
+  },
+  "Serpent Form": {
+    "id": "SERPENT_FORM",
+    "uri": "https://spire-codex.com/cards/serpent-form",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/serpent_form.webp",
+    "color": "silent"
+  },
+  "Setup Strike": {
+    "id": "SETUP_STRIKE",
+    "uri": "https://spire-codex.com/cards/setup-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/setup_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/setup_strike.webp",
+    "color": "ironclad"
+  },
+  "Seven Stars": {
+    "id": "SEVEN_STARS",
+    "uri": "https://spire-codex.com/cards/seven-stars",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/seven_stars.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/seven_stars.webp",
+    "color": "regent"
+  },
+  "Severance": {
+    "id": "SEVERANCE",
+    "uri": "https://spire-codex.com/cards/severance",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/severance.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/severance.webp",
+    "color": "necrobinder"
+  },
+  "Shadow Shield": {
+    "id": "SHADOW_SHIELD",
+    "uri": "https://spire-codex.com/cards/shadow-shield",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shadow_shield.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shadow_shield.webp",
+    "color": "defect"
+  },
+  "Shadow Step": {
+    "id": "SHADOW_STEP",
+    "uri": "https://spire-codex.com/cards/shadow-step",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shadow_step.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shadow_step.webp",
+    "color": "silent"
+  },
+  "Shadowmeld": {
+    "id": "SHADOWMELD",
+    "uri": "https://spire-codex.com/cards/shadowmeld",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shadowmeld.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shadowmeld.webp",
+    "color": "silent"
+  },
+  "Shame": {
+    "id": "SHAME",
+    "uri": "https://spire-codex.com/cards/shame",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shame.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shame.webp",
+    "color": "curse"
+  },
+  "Shared Fate": {
+    "id": "SHARED_FATE",
+    "uri": "https://spire-codex.com/cards/shared-fate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shared_fate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shared_fate.webp",
+    "color": "necrobinder"
+  },
+  "Shatter": {
+    "id": "SHATTER",
+    "uri": "https://spire-codex.com/cards/shatter",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shatter.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shatter.webp",
+    "color": "defect"
+  },
+  "Shining Strike": {
+    "id": "SHINING_STRIKE",
+    "uri": "https://spire-codex.com/cards/shining-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shining_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shining_strike.webp",
+    "color": "regent"
+  },
+  "Shiv": {
+    "id": "SHIV",
+    "uri": "https://spire-codex.com/cards/shiv",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shiv.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shiv.webp",
+    "color": "token"
+  },
+  "Shockwave": {
+    "id": "SHOCKWAVE",
+    "uri": "https://spire-codex.com/cards/shockwave",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shockwave.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shockwave.webp",
+    "color": "colorless"
+  },
+  "Shroud": {
+    "id": "SHROUD",
+    "uri": "https://spire-codex.com/cards/shroud",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shroud.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shroud.webp",
+    "color": "necrobinder"
+  },
+  "Shrug It Off": {
+    "id": "SHRUG_IT_OFF",
+    "uri": "https://spire-codex.com/cards/shrug-it-off",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/shrug_it_off.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/shrug_it_off.webp",
+    "color": "ironclad"
+  },
+  "Sic 'Em": {
+    "id": "SIC_EM",
+    "uri": "https://spire-codex.com/cards/sic-em",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sic_em.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sic_em.webp",
+    "color": "necrobinder"
+  },
+  "Sidestep": {
+    "id": "SIDESTEP",
+    "uri": "https://spire-codex.com/cards/sidestep",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sidestep.webp",
+    "thumb": null,
+    "color": "silent"
+  },
+  "Signal Boost": {
+    "id": "SIGNAL_BOOST",
+    "uri": "https://spire-codex.com/cards/signal-boost",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/signal_boost.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/signal_boost.webp",
+    "color": "defect"
+  },
+  "Skewer": {
+    "id": "SKEWER",
+    "uri": "https://spire-codex.com/cards/skewer",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/skewer.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/skewer.webp",
+    "color": "silent"
+  },
+  "Skim": {
+    "id": "SKIM",
+    "uri": "https://spire-codex.com/cards/skim",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/skim.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/skim.webp",
+    "color": "defect"
+  },
+  "Sleight of Flesh": {
+    "id": "SLEIGHT_OF_FLESH",
+    "uri": "https://spire-codex.com/cards/sleight-of-flesh",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sleight_of_flesh.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sleight_of_flesh.webp",
+    "color": "necrobinder"
+  },
+  "Slice": {
+    "id": "SLICE",
+    "uri": "https://spire-codex.com/cards/slice",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/slice.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/slice.webp",
+    "color": "silent"
+  },
+  "Slimed": {
+    "id": "SLIMED",
+    "uri": "https://spire-codex.com/cards/slimed",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/slimed.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/slimed.webp",
+    "color": "status"
+  },
+  "Sloth": {
+    "id": "SLOTH",
+    "uri": "https://spire-codex.com/cards/sloth",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sloth.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sloth.webp",
+    "color": "token"
+  },
+  "Smokestack": {
+    "id": "SMOKESTACK",
+    "uri": "https://spire-codex.com/cards/smokestack",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/smokestack.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/smokestack.webp",
+    "color": "defect"
+  },
+  "Snakebite": {
+    "id": "SNAKEBITE",
+    "uri": "https://spire-codex.com/cards/snakebite",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/snakebite.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/snakebite.webp",
+    "color": "silent"
+  },
+  "Snap": {
+    "id": "SNAP",
+    "uri": "https://spire-codex.com/cards/snap",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/snap.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/snap.webp",
+    "color": "necrobinder"
+  },
+  "Sneaky": {
+    "id": "SNEAKY",
+    "uri": "https://spire-codex.com/cards/sneaky",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sneaky.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sneaky.webp",
+    "color": "silent"
+  },
+  "Solar Strike": {
+    "id": "SOLAR_STRIKE",
+    "uri": "https://spire-codex.com/cards/solar-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/solar_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/solar_strike.webp",
+    "color": "regent"
+  },
+  "Soot": {
+    "id": "SOOT",
+    "uri": "https://spire-codex.com/cards/soot",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/soot.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/soot.webp",
+    "color": "status"
+  },
+  "Soul": {
+    "id": "SOUL",
+    "uri": "https://spire-codex.com/cards/soul",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/soul.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/soul.webp",
+    "color": "token"
+  },
+  "Soul Storm": {
+    "id": "SOUL_STORM",
+    "uri": "https://spire-codex.com/cards/soul-storm",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/soul_storm.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/soul_storm.webp",
+    "color": "necrobinder"
+  },
+  "Soulbound": {
+    "id": "SOULBOUND",
+    "uri": "https://spire-codex.com/cards/soulbound",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/soulbound.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/soulbound.webp",
+    "color": "necrobinder"
+  },
+  "Sovereign Blade": {
+    "id": "SOVEREIGN_BLADE",
+    "uri": "https://spire-codex.com/cards/sovereign-blade",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sovereign_blade.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sovereign_blade.webp",
+    "color": "token"
+  },
+  "Sow": {
+    "id": "SOW",
+    "uri": "https://spire-codex.com/cards/sow",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sow.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sow.webp",
+    "color": "necrobinder"
+  },
+  "Spectrum Shift": {
+    "id": "SPECTRUM_SHIFT",
+    "uri": "https://spire-codex.com/cards/spectrum-shift",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spectrum_shift.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spectrum_shift.webp",
+    "color": "regent"
+  },
+  "Speedster": {
+    "id": "SPEEDSTER",
+    "uri": "https://spire-codex.com/cards/speedster",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/speedster.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/speedster.webp",
+    "color": "silent"
+  },
+  "Spinner": {
+    "id": "SPINNER",
+    "uri": "https://spire-codex.com/cards/spinner",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spinner.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spinner.webp",
+    "color": "defect"
+  },
+  "Spirit of Ash": {
+    "id": "SPIRIT_OF_ASH",
+    "uri": "https://spire-codex.com/cards/spirit-of-ash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spirit_of_ash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spirit_of_ash.webp",
+    "color": "necrobinder"
+  },
+  "Spite": {
+    "id": "SPITE",
+    "uri": "https://spire-codex.com/cards/spite",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spite.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spite.webp",
+    "color": "ironclad"
+  },
+  "Splash": {
+    "id": "SPLASH",
+    "uri": "https://spire-codex.com/cards/splash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/splash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/splash.webp",
+    "color": "colorless"
+  },
+  "Spoils Map": {
+    "id": "SPOILS_MAP",
+    "uri": "https://spire-codex.com/cards/spoils-map",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spoils_map.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spoils_map.webp",
+    "color": "quest"
+  },
+  "Spoils of Battle": {
+    "id": "SPOILS_OF_BATTLE",
+    "uri": "https://spire-codex.com/cards/spoils-of-battle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spoils_of_battle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spoils_of_battle.webp",
+    "color": "regent"
+  },
+  "Spore Mind": {
+    "id": "SPORE_MIND",
+    "uri": "https://spire-codex.com/cards/spore-mind",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spore_mind.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spore_mind.webp",
+    "color": "curse"
+  },
+  "Spur": {
+    "id": "SPUR",
+    "uri": "https://spire-codex.com/cards/spur",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/spur.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/spur.webp",
+    "color": "necrobinder"
+  },
+  "Squash": {
+    "id": "SQUASH",
+    "uri": "https://spire-codex.com/cards/squash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/squash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/squash.webp",
+    "color": "event"
+  },
+  "Squeeze": {
+    "id": "SQUEEZE",
+    "uri": "https://spire-codex.com/cards/squeeze",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/squeeze.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/squeeze.webp",
+    "color": "necrobinder"
+  },
+  "Stack": {
+    "id": "STACK",
+    "uri": "https://spire-codex.com/cards/stack",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/stack.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/stack.webp",
+    "color": "event"
+  },
+  "Stampede": {
+    "id": "STAMPEDE",
+    "uri": "https://spire-codex.com/cards/stampede",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/stampede.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/stampede.webp",
+    "color": "ironclad"
+  },
+  "Stardust": {
+    "id": "STARDUST",
+    "uri": "https://spire-codex.com/cards/stardust",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/stardust.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/stardust.webp",
+    "color": "regent"
+  },
+  "Stoke": {
+    "id": "STOKE",
+    "uri": "https://spire-codex.com/cards/stoke",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/stoke.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/stoke.webp",
+    "color": "ironclad"
+  },
+  "Stomp": {
+    "id": "STOMP",
+    "uri": "https://spire-codex.com/cards/stomp",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/stomp.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/stomp.webp",
+    "color": "ironclad"
+  },
+  "Stone Armor": {
+    "id": "STONE_ARMOR",
+    "uri": "https://spire-codex.com/cards/stone-armor",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/stone_armor.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/stone_armor.webp",
+    "color": "ironclad"
+  },
+  "Storm": {
+    "id": "STORM",
+    "uri": "https://spire-codex.com/cards/storm",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/storm.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/storm.webp",
+    "color": "defect"
+  },
+  "Storm of Steel": {
+    "id": "STORM_OF_STEEL",
+    "uri": "https://spire-codex.com/cards/storm-of-steel",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/storm_of_steel.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/storm_of_steel.webp",
+    "color": "silent"
+  },
+  "Strangle": {
+    "id": "STRANGLE",
+    "uri": "https://spire-codex.com/cards/strangle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/strangle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/strangle.webp",
+    "color": "silent"
+  },
+  "Stratagem": {
+    "id": "STRATAGEM",
+    "uri": "https://spire-codex.com/cards/stratagem",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/stratagem.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/stratagem.webp",
+    "color": "colorless"
+  },
+  "Strike": {
+    "id": "STRIKE_DEFECT",
+    "uri": "https://spire-codex.com/cards/strike-defect",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/strike_defect.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/strike_defect.webp",
+    "color": "defect"
+  },
+  "Subroutine": {
+    "id": "SUBROUTINE",
+    "uri": "https://spire-codex.com/cards/subroutine",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/subroutine.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/subroutine.webp",
+    "color": "defect"
+  },
+  "Sucker Punch": {
+    "id": "SUCKER_PUNCH",
+    "uri": "https://spire-codex.com/cards/sucker-punch",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sucker_punch.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sucker_punch.webp",
+    "color": "silent"
+  },
+  "Summon Forth": {
+    "id": "SUMMON_FORTH",
+    "uri": "https://spire-codex.com/cards/summon-forth",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/summon_forth.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/summon_forth.webp",
+    "color": "regent"
+  },
+  "Sunder": {
+    "id": "SUNDER",
+    "uri": "https://spire-codex.com/cards/sunder",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sunder.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sunder.webp",
+    "color": "defect"
+  },
+  "Supercritical": {
+    "id": "SUPERCRITICAL",
+    "uri": "https://spire-codex.com/cards/supercritical",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/supercritical.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/supercritical.webp",
+    "color": "defect"
+  },
+  "Supermassive": {
+    "id": "SUPERMASSIVE",
+    "uri": "https://spire-codex.com/cards/supermassive",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/supermassive.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/supermassive.webp",
+    "color": "regent"
+  },
+  "Suppress": {
+    "id": "SUPPRESS",
+    "uri": "https://spire-codex.com/cards/suppress",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/suppress.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/suppress.webp",
+    "color": "silent"
+  },
+  "Survivor": {
+    "id": "SURVIVOR",
+    "uri": "https://spire-codex.com/cards/survivor",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/survivor.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/survivor.webp",
+    "color": "silent"
+  },
+  "Sweeping Beam": {
+    "id": "SWEEPING_BEAM",
+    "uri": "https://spire-codex.com/cards/sweeping-beam",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sweeping_beam.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sweeping_beam.webp",
+    "color": "defect"
+  },
+  "Sweeping Gaze": {
+    "id": "SWEEPING_GAZE",
+    "uri": "https://spire-codex.com/cards/sweeping-gaze",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sweeping_gaze.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sweeping_gaze.webp",
+    "color": "token"
+  },
+  "Sword Boomerang": {
+    "id": "SWORD_BOOMERANG",
+    "uri": "https://spire-codex.com/cards/sword-boomerang",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sword_boomerang.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sword_boomerang.webp",
+    "color": "ironclad"
+  },
+  "Sword Sage": {
+    "id": "SWORD_SAGE",
+    "uri": "https://spire-codex.com/cards/sword-sage",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/sword_sage.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/sword_sage.webp",
+    "color": "regent"
+  },
+  "Synchronize": {
+    "id": "SYNCHRONIZE",
+    "uri": "https://spire-codex.com/cards/synchronize",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/synchronize.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/synchronize.webp",
+    "color": "defect"
+  },
+  "Synthesis": {
+    "id": "SYNTHESIS",
+    "uri": "https://spire-codex.com/cards/synthesis",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/synthesis.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/synthesis.webp",
+    "color": "defect"
+  },
+  "TURBO": {
+    "id": "TURBO",
+    "uri": "https://spire-codex.com/cards/turbo",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/turbo.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/turbo.webp",
+    "color": "defect"
+  },
+  "Tactician": {
+    "id": "TACTICIAN",
+    "uri": "https://spire-codex.com/cards/tactician",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tactician.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tactician.webp",
+    "color": "silent"
+  },
+  "Tag Team": {
+    "id": "TAG_TEAM",
+    "uri": "https://spire-codex.com/cards/tag-team",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tag_team.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tag_team.webp",
+    "color": "colorless"
+  },
+  "Tank": {
+    "id": "TANK",
+    "uri": "https://spire-codex.com/cards/tank",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tank.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tank.webp",
+    "color": "ironclad"
+  },
+  "Taunt": {
+    "id": "TAUNT",
+    "uri": "https://spire-codex.com/cards/taunt",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/taunt.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/taunt.webp",
+    "color": "ironclad"
+  },
+  "Tear Asunder": {
+    "id": "TEAR_ASUNDER",
+    "uri": "https://spire-codex.com/cards/tear-asunder",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tear_asunder.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tear_asunder.webp",
+    "color": "ironclad"
+  },
+  "Tempest": {
+    "id": "TEMPEST",
+    "uri": "https://spire-codex.com/cards/tempest",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tempest.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tempest.webp",
+    "color": "defect"
+  },
+  "Terraforming": {
+    "id": "TERRAFORMING",
+    "uri": "https://spire-codex.com/cards/terraforming",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/terraforming.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/terraforming.webp",
+    "color": "regent"
+  },
+  "Tesla Coil": {
+    "id": "TESLA_COIL",
+    "uri": "https://spire-codex.com/cards/tesla-coil",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tesla_coil.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tesla_coil.webp",
+    "color": "defect"
+  },
+  "The Ball": {
+    "id": "THE_BALL",
+    "uri": "https://spire-codex.com/cards/the-ball",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/the_ball.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/the_ball.webp",
+    "color": "colorless"
+  },
+  "The Bomb": {
+    "id": "THE_BOMB",
+    "uri": "https://spire-codex.com/cards/the-bomb",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/the_bomb.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/the_bomb.webp",
+    "color": "colorless"
+  },
+  "The Gambit": {
+    "id": "THE_GAMBIT",
+    "uri": "https://spire-codex.com/cards/the-gambit",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/the_gambit.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/the_gambit.webp",
+    "color": "colorless"
+  },
+  "The Hunt": {
+    "id": "THE_HUNT",
+    "uri": "https://spire-codex.com/cards/the-hunt",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/the_hunt.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/the_hunt.webp",
+    "color": "silent"
+  },
+  "The Scythe": {
+    "id": "THE_SCYTHE",
+    "uri": "https://spire-codex.com/cards/the-scythe",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/the_scythe.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/the_scythe.webp",
+    "color": "necrobinder"
+  },
+  "The Sealed Throne": {
+    "id": "THE_SEALED_THRONE",
+    "uri": "https://spire-codex.com/cards/the-sealed-throne",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/the_sealed_throne.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/the_sealed_throne.webp",
+    "color": "regent"
+  },
+  "The Smith": {
+    "id": "THE_SMITH",
+    "uri": "https://spire-codex.com/cards/the-smith",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/the_smith.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/the_smith.webp",
+    "color": "regent"
+  },
+  "Thinking Ahead": {
+    "id": "THINKING_AHEAD",
+    "uri": "https://spire-codex.com/cards/thinking-ahead",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/thinking_ahead.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/thinking_ahead.webp",
+    "color": "colorless"
+  },
+  "Thrash": {
+    "id": "THRASH",
+    "uri": "https://spire-codex.com/cards/thrash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/thrash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/thrash.webp",
+    "color": "ironclad"
+  },
+  "Thrumming Hatchet": {
+    "id": "THRUMMING_HATCHET",
+    "uri": "https://spire-codex.com/cards/thrumming-hatchet",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/thrumming_hatchet.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/thrumming_hatchet.webp",
+    "color": "colorless"
+  },
+  "Thunder": {
+    "id": "THUNDER",
+    "uri": "https://spire-codex.com/cards/thunder",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/thunder.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/thunder.webp",
+    "color": "defect"
+  },
+  "Thunderclap": {
+    "id": "THUNDERCLAP",
+    "uri": "https://spire-codex.com/cards/thunderclap",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/thunderclap.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/thunderclap.webp",
+    "color": "ironclad"
+  },
+  "Time's Up": {
+    "id": "TIMES_UP",
+    "uri": "https://spire-codex.com/cards/times-up",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/times_up.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/times_up.webp",
+    "color": "necrobinder"
+  },
+  "Tools of the Trade": {
+    "id": "TOOLS_OF_THE_TRADE",
+    "uri": "https://spire-codex.com/cards/tools-of-the-trade",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tools_of_the_trade.webp",
+    "color": "silent"
+  },
+  "Toric Toughness": {
+    "id": "TORIC_TOUGHNESS",
+    "uri": "https://spire-codex.com/cards/toric-toughness",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/toric_toughness.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/toric_toughness.webp",
+    "color": "event"
+  },
+  "Toxic": {
+    "id": "TOXIC",
+    "uri": "https://spire-codex.com/cards/toxic",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/toxic.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/toxic.webp",
+    "color": "status"
+  },
+  "Tracking": {
+    "id": "TRACKING",
+    "uri": "https://spire-codex.com/cards/tracking",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tracking.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tracking.webp",
+    "color": "silent"
+  },
+  "Transfigure": {
+    "id": "TRANSFIGURE",
+    "uri": "https://spire-codex.com/cards/transfigure",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/transfigure.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/transfigure.webp",
+    "color": "necrobinder"
+  },
+  "Trash to Treasure": {
+    "id": "TRASH_TO_TREASURE",
+    "uri": "https://spire-codex.com/cards/trash-to-treasure",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/trash_to_treasure.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/trash_to_treasure.webp",
+    "color": "defect"
+  },
+  "Tremble": {
+    "id": "TREMBLE",
+    "uri": "https://spire-codex.com/cards/tremble",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tremble.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tremble.webp",
+    "color": "ironclad"
+  },
+  "True Grit": {
+    "id": "TRUE_GRIT",
+    "uri": "https://spire-codex.com/cards/true-grit",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/true_grit.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/true_grit.webp",
+    "color": "ironclad"
+  },
+  "Tutor": {
+    "id": "TUTOR",
+    "uri": "https://spire-codex.com/cards/tutor",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tutor.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tutor.webp",
+    "color": "regent"
+  },
+  "Twin Strike": {
+    "id": "TWIN_STRIKE",
+    "uri": "https://spire-codex.com/cards/twin-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/twin_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/twin_strike.webp",
+    "color": "ironclad"
+  },
+  "Tyranny": {
+    "id": "TYRANNY",
+    "uri": "https://spire-codex.com/cards/tyranny",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/tyranny.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/tyranny.webp",
+    "color": "regent"
+  },
+  "Ultimate Defend": {
+    "id": "ULTIMATE_DEFEND",
+    "uri": "https://spire-codex.com/cards/ultimate-defend",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ultimate_defend.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ultimate_defend.webp",
+    "color": "colorless"
+  },
+  "Ultimate Strike": {
+    "id": "ULTIMATE_STRIKE",
+    "uri": "https://spire-codex.com/cards/ultimate-strike",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/ultimate_strike.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/ultimate_strike.webp",
+    "color": "colorless"
+  },
+  "Undeath": {
+    "id": "UNDEATH",
+    "uri": "https://spire-codex.com/cards/undeath",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/undeath.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/undeath.webp",
+    "color": "necrobinder"
+  },
+  "Underworld": {
+    "id": "UNDERWORLD",
+    "uri": "https://spire-codex.com/cards/underworld",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/underworld.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/underworld.webp",
+    "color": "necrobinder"
+  },
+  "Unleash": {
+    "id": "UNLEASH",
+    "uri": "https://spire-codex.com/cards/unleash",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/unleash.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/unleash.webp",
+    "color": "necrobinder"
+  },
+  "Unmovable": {
+    "id": "UNMOVABLE",
+    "uri": "https://spire-codex.com/cards/unmovable",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/unmovable.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/unmovable.webp",
+    "color": "ironclad"
+  },
+  "Unrelenting": {
+    "id": "UNRELENTING",
+    "uri": "https://spire-codex.com/cards/unrelenting",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/unrelenting.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/unrelenting.webp",
+    "color": "ironclad"
+  },
+  "Untouchable": {
+    "id": "UNTOUCHABLE",
+    "uri": "https://spire-codex.com/cards/untouchable",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/untouchable.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/untouchable.webp",
+    "color": "silent"
+  },
+  "Up My Sleeve": {
+    "id": "UP_MY_SLEEVE",
+    "uri": "https://spire-codex.com/cards/up-my-sleeve",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/up_my_sleeve.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/up_my_sleeve.webp",
+    "color": "silent"
+  },
+  "Uppercut": {
+    "id": "UPPERCUT",
+    "uri": "https://spire-codex.com/cards/uppercut",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/uppercut.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/uppercut.webp",
+    "color": "ironclad"
+  },
+  "Uproar": {
+    "id": "UPROAR",
+    "uri": "https://spire-codex.com/cards/uproar",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/uproar.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/uproar.webp",
+    "color": "defect"
+  },
+  "Veilpiercer": {
+    "id": "VEILPIERCER",
+    "uri": "https://spire-codex.com/cards/veilpiercer",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/veilpiercer.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/veilpiercer.webp",
+    "color": "necrobinder"
+  },
+  "Venerate": {
+    "id": "VENERATE",
+    "uri": "https://spire-codex.com/cards/venerate",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/venerate.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/venerate.webp",
+    "color": "regent"
+  },
+  "Vicious": {
+    "id": "VICIOUS",
+    "uri": "https://spire-codex.com/cards/vicious",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/vicious.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/vicious.webp",
+    "color": "ironclad"
+  },
+  "Void": {
+    "id": "VOID",
+    "uri": "https://spire-codex.com/cards/void",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/void.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/void.webp",
+    "color": "status"
+  },
+  "Void Form": {
+    "id": "VOID_FORM",
+    "uri": "https://spire-codex.com/cards/void-form",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/void_form.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/void_form.webp",
+    "color": "regent"
+  },
+  "Volley": {
+    "id": "VOLLEY",
+    "uri": "https://spire-codex.com/cards/volley",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/volley.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/volley.webp",
+    "color": "colorless"
+  },
+  "Voltaic": {
+    "id": "VOLTAIC",
+    "uri": "https://spire-codex.com/cards/voltaic",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/voltaic.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/voltaic.webp",
+    "color": "defect"
+  },
+  "Waste Away": {
+    "id": "WASTE_AWAY",
+    "uri": "https://spire-codex.com/cards/waste-away",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/waste_away.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/waste_away.webp",
+    "color": "token"
+  },
+  "Well-Laid Plans": {
+    "id": "WELL_LAID_PLANS",
+    "uri": "https://spire-codex.com/cards/well-laid-plans",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/well_laid_plans.webp",
+    "color": "silent"
+  },
+  "Whirlwind": {
+    "id": "WHIRLWIND",
+    "uri": "https://spire-codex.com/cards/whirlwind",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/whirlwind.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/whirlwind.webp",
+    "color": "ironclad"
+  },
+  "Whistle": {
+    "id": "WHISTLE",
+    "uri": "https://spire-codex.com/cards/whistle",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/whistle.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/whistle.webp",
+    "color": "event"
+  },
+  "White Noise": {
+    "id": "WHITE_NOISE",
+    "uri": "https://spire-codex.com/cards/white-noise",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/white_noise.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/white_noise.webp",
+    "color": "defect"
+  },
+  "Wish": {
+    "id": "WISH",
+    "uri": "https://spire-codex.com/cards/wish",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/wish.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/wish.webp",
+    "color": "event"
+  },
+  "Wisp": {
+    "id": "WISP",
+    "uri": "https://spire-codex.com/cards/wisp",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/wisp.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/wisp.webp",
+    "color": "necrobinder"
+  },
+  "Wither": {
+    "id": "WITHER",
+    "uri": "https://spire-codex.com/cards/wither",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/wither.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/wither.webp",
+    "color": "status"
+  },
+  "Wound": {
+    "id": "WOUND",
+    "uri": "https://spire-codex.com/cards/wound",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/wound.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/wound.webp",
+    "color": "status"
+  },
+  "Wraith Form": {
+    "id": "WRAITH_FORM",
+    "uri": "https://spire-codex.com/cards/wraith-form",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/wraith_form.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/wraith_form.webp",
+    "color": "silent"
+  },
+  "Writhe": {
+    "id": "WRITHE",
+    "uri": "https://spire-codex.com/cards/writhe",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/writhe.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/writhe.webp",
+    "color": "curse"
+  },
+  "Wrought in War": {
+    "id": "WROUGHT_IN_WAR",
+    "uri": "https://spire-codex.com/cards/wrought-in-war",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/wrought_in_war.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/wrought_in_war.webp",
+    "color": "regent"
+  },
+  "Zap": {
+    "id": "ZAP",
+    "uri": "https://spire-codex.com/cards/zap",
+    "normal": "https://cdn.spire-codex.com/cards-full/stable/zap.webp",
+    "thumb": "https://spire-codex.com/static/images/cards/zap.webp",
+    "color": "defect"
+  }
+}

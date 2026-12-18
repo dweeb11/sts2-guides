@@ -1,0 +1,154 @@
+[
+  {
+    "id": "IRONCLAD",
+    "slug": "ironclad",
+    "name": "The Ironclad",
+    "description": "The last soldier of the Ironclads. Crushes foes with sword and flame against his will.",
+    "starting_hp": 80,
+    "starting_gold": 99,
+    "max_energy": 3,
+    "starting_deck": [
+      "StrikeIronclad",
+      "StrikeIronclad",
+      "StrikeIronclad",
+      "StrikeIronclad",
+      "StrikeIronclad",
+      "DefendIronclad",
+      "DefendIronclad",
+      "DefendIronclad",
+      "DefendIronclad",
+      "Bash"
+    ],
+    "starting_relics": [
+      "BurningBlood"
+    ],
+    "starting_relic": "BurningBlood",
+    "color": "red",
+    "image_url": "https://spire-codex.com/static/images/characters/char_select_ironclad.webp",
+    "combat_image_url": "https://cdn.spire-codex.com/characters/combat_ironclad.webp",
+    "icon_url": "https://cdn.spire-codex.com/characters/character_icon_ironclad.webp",
+    "codex_url": "https://spire-codex.com/characters/ironclad"
+  },
+  {
+    "id": "SILENT",
+    "slug": "silent",
+    "name": "The Silent",
+    "description": "A huntress from outside the Spire. Ready to stab and poison anything in her way.",
+    "starting_hp": 70,
+    "starting_gold": 99,
+    "max_energy": 3,
+    "starting_deck": [
+      "StrikeSilent",
+      "StrikeSilent",
+      "StrikeSilent",
+      "StrikeSilent",
+      "StrikeSilent",
+      "DefendSilent",
+      "DefendSilent",
+      "DefendSilent",
+      "DefendSilent",
+      "DefendSilent",
+      "Neutralize",
+      "Survivor"
+    ],
+    "starting_relics": [
+      "RingOfTheSnake"
+    ],
+    "starting_relic": "RingOfTheSnake",
+    "color": "green",
+    "image_url": "https://spire-codex.com/static/images/characters/char_select_silent.webp",
+    "combat_image_url": "https://cdn.spire-codex.com/characters/combat_silent.webp",
+    "icon_url": "https://cdn.spire-codex.com/characters/character_icon_silent.webp",
+    "codex_url": "https://spire-codex.com/characters/silent"
+  },
+  {
+    "id": "REGENT",
+    "slug": "regent",
+    "name": "The Regent",
+    "description": "Heir to the Throne of Stars. Wields cosmic powers but his minions do the work.",
+    "starting_hp": 75,
+    "starting_gold": 99,
+    "max_energy": 3,
+    "starting_deck": [
+      "StrikeRegent",
+      "StrikeRegent",
+      "StrikeRegent",
+      "StrikeRegent",
+      "DefendRegent",
+      "DefendRegent",
+      "DefendRegent",
+      "DefendRegent",
+      "FallingStar",
+      "Venerate"
+    ],
+    "starting_relics": [
+      "DivineRight"
+    ],
+    "starting_relic": "DivineRight",
+    "color": "orange",
+    "image_url": "https://spire-codex.com/static/images/characters/char_select_regent.webp",
+    "combat_image_url": "https://cdn.spire-codex.com/characters/combat_regent.webp",
+    "icon_url": "https://cdn.spire-codex.com/characters/character_icon_regent.webp",
+    "codex_url": "https://spire-codex.com/characters/regent"
+  },
+  {
+    "id": "NECROBINDER",
+    "slug": "necrobinder",
+    "name": "The Necrobinder",
+    "description": "A Spireborn lich who seeks revenge. Calls upon her trusty left hand, [gold]Osty[/gold], in combat.",
+    "starting_hp": 66,
+    "starting_gold": 99,
+    "max_energy": 3,
+    "starting_deck": [
+      "StrikeNecrobinder",
+      "StrikeNecrobinder",
+      "StrikeNecrobinder",
+      "StrikeNecrobinder",
+      "DefendNecrobinder",
+      "DefendNecrobinder",
+      "DefendNecrobinder",
+      "DefendNecrobinder",
+      "Bodyguard",
+      "Unleash"
+    ],
+    "starting_relics": [
+      "BoundPhylactery"
+    ],
+    "starting_relic": "BoundPhylactery",
+    "color": "purple",
+    "image_url": "https://spire-codex.com/static/images/characters/char_select_necrobinder.webp",
+    "combat_image_url": "https://cdn.spire-codex.com/characters/combat_necrobinder.webp",
+    "icon_url": "https://cdn.spire-codex.com/characters/character_icon_necrobinder.webp",
+    "codex_url": "https://spire-codex.com/characters/necrobinder"
+  },
+  {
+    "id": "DEFECT",
+    "slug": "defect",
+    "name": "The Defect",
+    "description": "An automaton eternally modifying itself to survive. Deploys Orb technology when it must fight.",
+    "starting_hp": 75,
+    "starting_gold": 99,
+    "max_energy": 3,
+    "starting_deck": [
+      "StrikeDefect",
+      "StrikeDefect",
+      "StrikeDefect",
+      "StrikeDefect",
+      "DefendDefect",
+      "DefendDefect",
+      "DefendDefect",
+      "DefendDefect",
+      "Zap",
+      "Dualcast"
+    ],
+    "starting_relics": [
+      "CrackedCore"
+    ],
+    "starting_relic": "CrackedCore",
+    "color": "blue",
+    "image_url": "https://spire-codex.com/static/images/characters/char_select_defect.webp",
+    "combat_image_url": "https://cdn.spire-codex.com/characters/combat_defect.webp",
+    "icon_url": "https://cdn.spire-codex.com/characters/character_icon_defect.webp",
+    "codex_url": "https://spire-codex.com/characters/defect"
+  }
+]

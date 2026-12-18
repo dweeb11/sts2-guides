@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-storage-key="sts2-guides">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Slay the Spire 2 Guides</title>
+<meta name="description" content="Main-branch STS2 character strategy guides with Spire Codex stats."/>
+<link rel="stylesheet" href="assets/style.css"/>
+<link rel="stylesheet" href="assets/fx.css"/>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="cine-nav">
+  <a class="brand" href="index.html">STS2 <span>Guides</span></a>
+  <nav aria-label="Site"><a href="index.html" class="active">Overview</a><a href="ironclad/index.html">Ironclad</a><a href="silent/index.html">Silent</a><a href="regent/index.html">Regent</a><a href="necrobinder/index.html">Necrobinder</a><a href="defect/index.html">Defect</a></nav>
+  <div class="theme-controls"><button type="button" id="theme-dark" data-theme-set="dark" aria-pressed="true">Dark</button><button type="button" id="theme-light" data-theme-set="light" aria-pressed="false">Light</button></div>
+</header>
+
+<section class="cine-hero" id="top">
+  <img class="bleed" src="https://cdn.spire-codex.com/characters/combat_ironclad.webp" alt="" width="1600" height="900"/>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="copy">
+    <p class="badge">Patch v0.111.1 · main branch</p>
+    <h1>Slay the Spire 2<br/>Guides</h1>
+    <p class="stand">Main-branch character strategy pages with Spire Codex community card, relic, and win-rate stats for v0.111.1.</p>
+  </div>
+</section>
+<div class="reel" id="main">
+  <section class="beat" id="chart">
+    <h2 class="reveal">Character win rates by Ascension</h2>
+    <p class="line reveal">Win rate (%) for each main-branch character across Ascensions A0 to A10 on patch v0.111.1.</p>
+    <div id="ascension-chart" class="reveal" data-chart='{&quot;chart&quot;: &quot;winrate-by-ascension&quot;, &quot;label&quot;: &quot;Win rate by ascension&quot;, &quot;axis&quot;: {&quot;x&quot;: &quot;Ascension&quot;, &quot;y&quot;: &quot;Win %&quot;}, &quot;desc&quot;: &quot;Win rate at each ascension level.&quot;, &quot;params&quot;: {&quot;players&quot;: null, &quot;ascension&quot;: null, &quot;game_mode&quot;: null, &quot;dominion&quot;: null, &quot;username&quot;: null, &quot;split&quot;: &quot;character&quot;, &quot;stat&quot;: null, &quot;x&quot;: null, &quot;y&quot;: null, &quot;encounter&quot;: null, &quot;event&quot;: null, &quot;etype&quot;: null, &quot;entity&quot;: null}, &quot;total_runs&quot;: 87871, &quot;series&quot;: [{&quot;id&quot;: &quot;ALL&quot;, &quot;label&quot;: &quot;All characters&quot;, &quot;points&quot;: [{&quot;x&quot;: 0, &quot;y&quot;: 20.0, &quot;n&quot;: 23726}, {&quot;x&quot;: 1, &quot;y&quot;: 32.3, &quot;n&quot;: 10236}, {&quot;x&quot;: 2, &quot;y&quot;: 33.7, &quot;n&quot;: 6904}, {&quot;x&quot;: 3, &quot;y&quot;: 37.6, &quot;n&quot;: 5263}, {&quot;x&quot;: 4, &quot;y&quot;: 29.8, &quot;n&quot;: 4467}, {&quot;x&quot;: 5, &quot;y&quot;: 27.8, &quot;n&quot;: 4950}, {&quot;x&quot;: 6, &quot;y&quot;: 29.3, &quot;n&quot;: 3392}, {&quot;x&quot;: 7, &quot;y&quot;: 29.6, &quot;n&quot;: 3421}, {&quot;x&quot;: 8, &quot;y&quot;: 21.6, &quot;n&quot;: 3784}, {&quot;x&quot;: 9, &quot;y&quot;: 9.4, &quot;n&quot;: 7429}, {&quot;x&quot;: 10, &quot;y&quot;: 11.3, &quot;n&quot;: 14299}]}, {&quot;id&quot;: &quot;IRONCLAD&quot;, &quot;label&quot;: &quot;Ironclad&quot;, &quot;points&quot;: [{&quot;x&quot;: 0, &quot;y&quot;: 21.9, &quot;n&quot;: 5525}, {&quot;x&quot;: 1, &quot;y&quot;: 32.8, &quot;n&quot;: 2348}, {&quot;x&quot;: 2, &quot;y&quot;: 35.6, &quot;n&quot;: 1648}, {&quot;x&quot;: 3, &quot;y&quot;: 38.1, &quot;n&quot;: 1390}, {&quot;x&quot;: 4, &quot;y&quot;: 31.2, &quot;n&quot;: 1021}, {&quot;x&quot;: 5, &quot;y&quot;: 28.5, &quot;n&quot;: 1064}, {&quot;x&quot;: 6, &quot;y&quot;: 30.7, &quot;n&quot;: 827}, {&quot;x&quot;: 7, &quot;y&quot;: 28.6, &quot;n&quot;: 761}, {&quot;x&quot;: 8, &quot;y&quot;: 22.6, &quot;n&quot;: 770}, {&quot;x&quot;: 9, &quot;y&quot;: 7.7, &quot;n&quot;: 1605}, {&quot;x&quot;: 10, &quot;y&quot;: 9.4, &quot;n&quot;: 3687}]}, {&quot;id&quot;: &quot;SILENT&quot;, &quot;label&quot;: &quot;Silent&quot;, &quot;points&quot;: [{&quot;x&quot;: 0, &quot;y&quot;: 21.6, &quot;n&quot;: 5228}, {&quot;x&quot;: 1, &quot;y&quot;: 35.4, &quot;n&quot;: 2314}, {&quot;x&quot;: 2, &quot;y&quot;: 37.4, &quot;n&quot;: 1626}, {&quot;x&quot;: 3, &quot;y&quot;: 39.4, &quot;n&quot;: 1265}, {&quot;x&quot;: 4, &quot;y&quot;: 32.2, &quot;n&quot;: 1109}, {&quot;x&quot;: 5, &quot;y&quot;: 27.3, &quot;n&quot;: 1199}, {&quot;x&quot;: 6, &quot;y&quot;: 31.1, &quot;n&quot;: 817}, {&quot;x&quot;: 7, &quot;y&quot;: 33.6, &quot;n&quot;: 877}, {&quot;x&quot;: 8, &quot;y&quot;: 20.6, &quot;n&quot;: 1001}, {&quot;x&quot;: 9, &quot;y&quot;: 9.9, &quot;n&quot;: 1786}, {&quot;x&quot;: 10, &quot;y&quot;: 13.3, &quot;n&quot;: 3717}]}, {&quot;id&quot;: &quot;DEFECT&quot;, &quot;label&quot;: &quot;Defect&quot;, &quot;points&quot;: [{&quot;x&quot;: 0, &quot;y&quot;: 19.6, &quot;n&quot;: 3723}, {&quot;x&quot;: 1, &quot;y&quot;: 31.5, &quot;n&quot;: 1776}, {&quot;x&quot;: 2, &quot;y&quot;: 31.4, &quot;n&quot;: 1227}, {&quot;x&quot;: 3, &quot;y&quot;: 31.2, &quot;n&quot;: 871}, {&quot;x&quot;: 4, &quot;y&quot;: 25.6, &quot;n&quot;: 836}, {&quot;x&quot;: 5, &quot;y&quot;: 24.9, &quot;n&quot;: 842}, {&quot;x&quot;: 6, &quot;y&quot;: 26.9, &quot;n&quot;: 536}, {&quot;x&quot;: 7, &quot;y&quot;: 28.3, &quot;n&quot;: 597}, {&quot;x&quot;: 8, &quot;y&quot;: 22.4, &quot;n&quot;: 691}, {&quot;x&quot;: 9, &quot;y&quot;: 10.5, &quot;n&quot;: 1316}, {&quot;x&quot;: 10, &quot;y&quot;: 9.7, &quot;n&quot;: 2506}]}, {&quot;id&quot;: &quot;NECROBINDER&quot;, &quot;label&quot;: &quot;Necrobinder&quot;, &quot;points&quot;: [{&quot;x&quot;: 0, &quot;y&quot;: 17.6, &quot;n&quot;: 4781}, {&quot;x&quot;: 1, &quot;y&quot;: 28.4, &quot;n&quot;: 2067}, {&quot;x&quot;: 2, &quot;y&quot;: 28.1, &quot;n&quot;: 1273}, {&quot;x&quot;: 3, &quot;y&quot;: 39.3, &quot;n&quot;: 905}, {&quot;x&quot;: 4, &quot;y&quot;: 27.7, &quot;n&quot;: 772}, {&quot;x&quot;: 5, &quot;y&quot;: 31.7, &quot;n&quot;: 932}, {&quot;x&quot;: 6, &quot;y&quot;: 31.0, &quot;n&quot;: 646}, {&quot;x&quot;: 7, &quot;y&quot;: 28.3, &quot;n&quot;: 562}, {&quot;x&quot;: 8, &quot;y&quot;: 21.4, &quot;n&quot;: 682}, {&quot;x&quot;: 9, &quot;y&quot;: 11.0, &quot;n&quot;: 1388}, {&quot;x&quot;: 10, &quot;y&quot;: 12.2, &quot;n&quot;: 2252}]}, {&quot;id&quot;: &quot;REGENT&quot;, &quot;label&quot;: &quot;Regent&quot;, &quot;points&quot;: [{&quot;x&quot;: 0, &quot;y&quot;: 17.7, &quot;n&quot;: 4053}, {&quot;x&quot;: 1, &quot;y&quot;: 33.2, &quot;n&quot;: 1619}, {&quot;x&quot;: 2, &quot;y&quot;: 34.0, &quot;n&quot;: 1086}, {&quot;x&quot;: 3, &quot;y&quot;: 38.4, &quot;n&quot;: 807}, {&quot;x&quot;: 4, &quot;y&quot;: 31.5, &quot;n&quot;: 688}, {&quot;x&quot;: 5, &quot;y&quot;: 26.1, &quot;n&quot;: 863}, {&quot;x&quot;: 6, &quot;y&quot;: 24.7, &quot;n&quot;: 551}, {&quot;x&quot;: 7, &quot;y&quot;: 26.9, &quot;n&quot;: 607}, {&quot;x&quot;: 8, &quot;y&quot;: 19.7, &quot;n&quot;: 608}, {&quot;x&quot;: 9, &quot;y&quot;: 8.0, &quot;n&quot;: 1305}, {&quot;x&quot;: 10, &quot;y&quot;: 12.0, &quot;n&quot;: 1966}]}]}'></div>
+  </section>
+  <section class="beat" id="characters">
+    <h2 class="reveal">Characters</h2>
+    <p class="line reveal">Five main-branch characters. Beta-only characters and modes are excluded.</p>
+    <div class="char-grid reveal">
+<a class="char-card" href="ironclad/index.html">
+  <img src="https://cdn.spire-codex.com/characters/combat_ironclad.webp" alt="" aria-hidden="true"/>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="inner">
+    <h2>The Ironclad</h2>
+    <p>The last soldier of the Ironclads. Starts at 80 HP with Burning Blood.</p>
+    <p class="wr">24.8% community win rate · 819321 runs</p>
+  </div>
+</a>
+
+<a class="char-card" href="silent/index.html">
+  <img src="https://cdn.spire-codex.com/characters/combat_silent.webp" alt="" aria-hidden="true"/>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="inner">
+    <h2>The Silent</h2>
+    <p>A huntress from outside the Spire. Starts at 70 HP with Ring of the Snake.</p>
+    <p class="wr">26.8% community win rate · 800270 runs</p>
+  </div>
+</a>
+
+<a class="char-card" href="regent/index.html">
+  <img src="https://cdn.spire-codex.com/characters/combat_regent.webp" alt="" aria-hidden="true"/>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="inner">
+    <h2>The Regent</h2>
+    <p>Heir to the Throne of Stars. Starts at 75 HP with Divine Right.</p>
+    <p class="wr">26.2% community win rate · 618468 runs</p>
+  </div>
+</a>
+
+<a class="char-card" href="necrobinder/index.html">
+  <img src="https://cdn.spire-codex.com/characters/combat_necrobinder.webp" alt="" aria-hidden="true"/>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="inner">
+    <h2>The Necrobinder</h2>
+    <p>A Spireborn lich who seeks revenge. Starts at 66 HP with Bound Phylactery.</p>
+    <p class="wr">25.5% community win rate · 649065 runs</p>
+  </div>
+</a>
+
+<a class="char-card" href="defect/index.html">
+  <img src="https://cdn.spire-codex.com/characters/combat_defect.webp" alt="" aria-hidden="true"/>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="inner">
+    <h2>The Defect</h2>
+    <p>An automaton eternally modifying itself to survive. Starts at 75 HP with Cracked Core.</p>
+    <p class="wr">23.6% community win rate · 634571 runs</p>
+  </div>
+</a>
+</div>
+  </section>
+  <section class="beat sources" id="sources">
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a> public API and community run stats.</li>
+      <li>OpenAPI: <a href="https://spire-codex.com/openapi.json" target="_blank" rel="noopener">spire-codex.com/openapi.json</a>.</li>
+    </ul>
+  </section>
+</div>
+
+
+<footer class="foot">
+  <p class="hand-tag">AI-assisted, not AI-certified</p>
+  <p>Unofficial fan strategy guide for Slay the Spire 2. Not affiliated with Mega Crit.</p>
+  <p>Card, relic, character, and run stats from <a href="https://spire-codex.com/" rel="noopener" target="_blank">Spire Codex</a>. Patch v0.111.1. Data stamp 2026-12-18.</p>
+  <p>Images via Spire Codex CDN. <a href="index.html">Overview</a>.</p>
+  <p class="agentic">Agentic built guides</p>
+</footer>
+
+<div id="prev" hidden><img alt=""/><span class="pl"></span><span class="pd"></span></div>
+<script src="assets/site.js" defer></script>
+<script src="assets/fx.js" defer></script>
+</body>
+</html>

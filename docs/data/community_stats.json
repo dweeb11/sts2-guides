@@ -1,0 +1,131 @@
+{
+  "total_runs": 3665443,
+  "total_wins": 927435,
+  "win_rate": 25.3,
+  "by_ascension": [
+    {
+      "ascension": 0,
+      "runs": 648467,
+      "wins": 141732,
+      "abandoned": 110539,
+      "win_rate": 21.9
+    },
+    {
+      "ascension": 1,
+      "runs": 360694,
+      "wins": 128717,
+      "abandoned": 56657,
+      "win_rate": 35.7
+    },
+    {
+      "ascension": 2,
+      "runs": 244284,
+      "wins": 80419,
+      "abandoned": 40588,
+      "win_rate": 32.9
+    },
+    {
+      "ascension": 3,
+      "runs": 207376,
+      "wins": 70756,
+      "abandoned": 33192,
+      "win_rate": 34.1
+    },
+    {
+      "ascension": 4,
+      "runs": 184940,
+      "wins": 62046,
+      "abandoned": 28847,
+      "win_rate": 33.5
+    },
+    {
+      "ascension": 5,
+      "runs": 201701,
+      "wins": 63568,
+      "abandoned": 32728,
+      "win_rate": 31.5
+    },
+    {
+      "ascension": 6,
+      "runs": 161745,
+      "wins": 53969,
+      "abandoned": 25851,
+      "win_rate": 33.4
+    },
+    {
+      "ascension": 7,
+      "runs": 153771,
+      "wins": 49238,
+      "abandoned": 24988,
+      "win_rate": 32.0
+    },
+    {
+      "ascension": 8,
+      "runs": 167792,
+      "wins": 44143,
+      "abandoned": 30016,
+      "win_rate": 26.3
+    },
+    {
+      "ascension": 9,
+      "runs": 307930,
+      "wins": 36805,
+      "abandoned": 61647,
+      "win_rate": 12.0
+    },
+    {
+      "ascension": 10,
+      "runs": 1026743,
+      "wins": 196042,
+      "abandoned": 172944,
+      "win_rate": 19.1
+    }
+  ],
+  "by_character": [
+    {
+      "id": "ironclad",
+      "name": "The Ironclad",
+      "runs": 819321,
+      "wins": 203408,
+      "abandoned": 142769,
+      "win_rate": 24.8,
+      "share": 22.4
+    },
+    {
+      "id": "silent",
+      "name": "The Silent",
+      "runs": 800270,
+      "wins": 214125,
+      "abandoned": 140726,
+      "win_rate": 26.8,
+      "share": 21.8
+    },
+    {
+      "id": "necrobinder",
+      "name": "The Necrobinder",
+      "runs": 649065,
+      "wins": 165335,
+      "abandoned": 110471,
+      "win_rate": 25.5,
+      "share": 17.7
+    },
+    {
+      "id": "defect",
+      "name": "The Defect",
+      "runs": 634571,
+      "wins": 149672,
+      "abandoned": 96149,
+      "win_rate": 23.6,
+      "share": 17.3
+    },
+    {
+      "id": "regent",
+      "name": "The Regent",
+      "runs": 618468,
+      "wins": 161778,
+      "abandoned": 102966,
+      "win_rate": 26.2,
+      "share": 16.9
+    }
+  ]
+}
