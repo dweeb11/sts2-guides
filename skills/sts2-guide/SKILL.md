@@ -31,7 +31,7 @@ Public recipe for https://dweeb11.github.io/sts2-guides/. Scripts own the number
 
 ## Layout rules (hard rules)
 
-1. Style D cinematic: dark charcoal/black default, crisp Orbitron/Rajdhani type, phone-first.
+1. Style D cinematic: dark charcoal/black default, Kreon display + Plus Jakarta Sans body type, phone-first.
 2. Keep a small `Dark` / `Light` toggle in the header, separate from content controls.
 3. Top site navigation is destinations only: Overview, Ironclad, Silent, Regent, Necrobinder, Defect. Never mix in-page filter buttons into that nav.
 4. Card art tiles use clean rounded corners on a transparent frame. No black sleeve bleed and no boxed caption artifacts. Captions sit below the image.
