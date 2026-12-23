@@ -1,7 +1,7 @@
 ---
 name: sts2-guide
 description: Build and maintain the Slay the Spire 2 strategy guide site from Spire Codex public data. Main-branch characters only, Style D cinematic pages under docs/, GitHub Pages at /sts2-guides/.
-version: 1.0.0
+version: 1.1.0
 author: dweeb11
 license: MIT
 metadata:
@@ -34,9 +34,10 @@ Public recipe for https://dweeb11.github.io/sts2-guides/. Scripts own the number
 1. Style D cinematic: dark charcoal/black default, Kreon display + Plus Jakarta Sans body type, phone-first.
 2. Keep a small `Dark` / `Light` toggle in the header, separate from content controls.
 3. Top site navigation is destinations only: Overview, Ironclad, Silent, Regent, Necrobinder, Defect. Never mix in-page filter buttons into that nav.
-4. Card art tiles use clean rounded corners on a transparent frame. No black sleeve bleed and no boxed caption artifacts. Captions sit below the image.
-5. Prefer SVG/Canvas charts over walls of tables for win-rate visuals.
-6. Include the handwritten tag `AI-assisted, not AI-certified` and footer line `Agentic built guides`.
+4. Ascension view controls live in the page body (tablist under Strategy by Ascension bracket). Keep them visually and structurally separate from the top destination nav.
+5. Card art tiles use clean rounded corners on a transparent frame. No black sleeve bleed and no boxed caption artifacts. Captions sit below the image.
+6. Prefer SVG/Canvas charts over walls of tables for win-rate visuals.
+7. Include the handwritten tag `AI-assisted, not AI-certified` and footer line `Agentic built guides`.
 
 ## Repo map
 
@@ -45,7 +46,7 @@ docs/index.html                 # Overview
 docs/<character>/index.html     # One page per main-branch character
 docs/assets/style.css           # Style D tokens + layout
 docs/assets/fx.css / fx.js      # Reveal + card tilt
-docs/assets/site.js             # Theme, previews, ascension chart
+docs/assets/site.js             # Theme, previews, Ascension tabs, chart
 docs/data/                      # Cached Spire Codex JSON (committed)
 scripts/refresh_data.py         # Fetch + cache
 scripts/build_site.py           # Generate static HTML
@@ -68,26 +69,45 @@ python3 -m unittest tests.test_site -v
 | `/api/characters` | HP, starting relic, descriptions, images |
 | `/api/cards` | Card text, rarity, color, `image_url_card` CDN faces |
 | `/api/relics` | Relic text, rarity, images |
-| `/api/runs/community-stats` | Overall and per-character run counts / win rates |
-| `/api/runs/metrics/cards?character=&bracket=v0.111.1` | Lift, Win%, Pick%, act pick rates |
-| `/api/runs/metrics/relics?character=&bracket=v0.111.1` | Relic Lift / Win% |
-| `/api/runs/metrics/upgrades?character=&bracket=a10` | Smith priorities (version brackets unsupported) |
-| `/api/runs/archetypes` | Core archetypes and defining cards |
-| `/api/charts/winrate-by-ascension?split=character&build_id=v0.111.1` | Overview chart |
+| `/api/runs/community-stats` | Overall and per-character run counts / win rates, `by_ascension`, `ascension_matrix` |
+| `/api/runs/metrics/cards?character=&bracket=` | Lift, Win%, Pick%, act pick rates |
+| `/api/runs/metrics/relics?character=&bracket=` | Relic Lift / Win% |
+| `/api/runs/metrics/upgrades?character=&bracket=` | Smith priorities (version brackets unsupported) |
+| `/api/runs/archetypes` | Core archetypes and defining cards (not Ascension-split) |
+| `/api/charts/winrate-by-ascension?split=character&build_id=v0.111.1&game_mode=standard` | Overview chart |
 | `/api/beta/version`, `/api/runs/versions` | Confirm beta vs main versions |
 | `/openapi.json` | Schema discovery |
 
 Card faces: prefer `image_url_card` from the API (`https://cdn.spire-codex.com/cards-full/stable/...`). Character combat art: `https://cdn.spire-codex.com/characters/combat_<slug>.webp`.
 
+### Ascension brackets (honest scope)
+
+Spire Codex entity metrics support:
+
+- All Ascensions (A0 to A10) via a version or mode bracket without `a10`
+- Ascension 10 via the `a10` key (composites like `standard:a10` work)
+- No A0 through A9 card or relic metrics brackets
+
+Guide views (standard mode excludes Blitz and Dread):
+
+| View id | Cards / relics bracket | Upgrades bracket | Scope label |
+|---|---|---|---|
+| `all_asc` | `standard:v0.111.1` | `standard` | Standard mode, Ascensions A0 to A10, patch `v0.111.1`. Upgrades use the same Ascension and mode across all builds (version parts rejected). |
+| `a10` | `standard:a10` | `standard:a10` | Standard mode, Ascension 10 only, across all builds. |
+
+Always print the exact bracket string and sample size next to strategy sections. Do not invent mid-Ascension card tables.
+
 ### Character page sections
 
 1. One-sentence overview with starting HP and relic
-2. Core archetypes and win conditions
-3. Act 1 / Act 2 / Act 3+ drafting priorities
-4. Top cards by Lift and by Win% (tap/click preview)
-5. Trap cards to skip
-6. Key relics and Ancient (boss-style) relic picks
-7. Upgrade priorities
+2. Win rate by Ascension table from `ascension_matrix` (all builds, labeled)
+3. Core archetypes and win conditions (patch history, not Ascension-split)
+4. In-page Ascension view selector (`all_asc` vs `a10`)
+5. Per view: Act 1 / Act 2 / Act 3+ drafting priorities
+6. Per view: Top cards by Lift and by Win% (tap/click preview)
+7. Per view: Trap cards to skip
+8. Per view: Key relics and Ancient (boss-style) relic picks
+9. Per view: Upgrade priorities
 
 ## Verification
 
@@ -97,4 +117,5 @@ Card faces: prefer `image_url_card` from the API (`https://cdn.spire-codex.com/c
 - [ ] No Fool / Blitz / Dread leakage on pages
 - [ ] Desktop + mobile screenshots of Overview and at least one character page
 - [ ] Card tiles show real art without black bleed
-- [ ] Site nav stays separate from any in-page controls
+- [ ] Site nav stays separate from Ascension view controls
+- [ ] Each Ascension view labels its Spire Codex bracket and sample scope

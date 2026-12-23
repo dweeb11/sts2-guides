@@ -31,6 +31,9 @@ class SiteTests(unittest.TestCase):
     def test_data_json_valid(self):
         meta = json.loads((DOCS / "data" / "meta.json").read_text(encoding="utf-8"))
         self.assertEqual(meta.get("patch"), "v0.111.1")
+        views = meta.get("ascension_views") or []
+        view_ids = {v.get("id") for v in views}
+        self.assertEqual(view_ids, {"all_asc", "a10"})
         chars = json.loads((DOCS / "data" / "characters.json").read_text(encoding="utf-8"))
         slugs = {c["slug"] for c in chars}
         self.assertEqual(slugs, MAIN)
@@ -38,6 +41,16 @@ class SiteTests(unittest.TestCase):
             bundle = json.loads((DOCS / "data" / "characters" / f"{slug}.json").read_text(encoding="utf-8"))
             self.assertIn("top_cards_by_lift", bundle)
             self.assertTrue(bundle["top_cards_by_lift"], slug)
+            breakdown = bundle.get("ascension_breakdown") or {}
+            self.assertEqual(breakdown.get("default_view"), "all_asc")
+            by_id = {v["id"]: v for v in breakdown.get("views") or []}
+            self.assertEqual(set(by_id), {"all_asc", "a10"})
+            for view_id, view in by_id.items():
+                self.assertTrue(view.get("top_cards_by_lift"), f"{slug}/{view_id}")
+                self.assertIn("card_bracket", view.get("metrics_meta") or {})
+                self.assertIn("scope_summary", view)
+            series = (bundle.get("ascension_win_rates") or {}).get("series") or []
+            self.assertGreaterEqual(len(series), 11, slug)
 
     def test_zero_em_dashes(self):
         paths = list(DOCS.rglob("*")) + [SKILL, ROOT / "README.md"]
@@ -66,11 +79,31 @@ class SiteTests(unittest.TestCase):
             self.assertNotIn("blitz", text)
             self.assertNotIn("dread", text)
 
+    def test_ascension_ui_present(self):
+        overview = (DOCS / "index.html").read_text(encoding="utf-8")
+        self.assertIn('id="ascension-framing"', overview)
+        self.assertIn("standard:v0.111.1", overview)
+        self.assertIn("standard:a10", overview)
+        self.assertIn('id="community-ascension"', overview)
+        self.assertIn('id="ascension-chart"', overview)
+
+        for slug in MAIN:
+            text = (DOCS / slug / "index.html").read_text(encoding="utf-8")
+            self.assertIn('id="ascension-strategy"', text)
+            self.assertIn('role="tablist"', text)
+            self.assertIn('aria-label="Ascension view"', text)
+            self.assertIn('data-ascension-view="all_asc"', text)
+            self.assertIn('data-ascension-view="a10"', text)
+            self.assertIn("All Ascensions (A0 to A10)", text)
+            self.assertIn(">Ascension 10<", text)
+            # Ascension controls must not live inside the site destination nav.
+            nav_chunk = text.split("<nav aria-label=\"Site\">", 1)[1].split("</nav>", 1)[0]
+            self.assertNotIn("data-ascension-view", nav_chunk)
+            self.assertIn('id="char-ascension-wr"', text)
+
     def test_nav_and_local_asset_links(self):
         for page in [DOCS / "index.html"] + [DOCS / s / "index.html" for s in MAIN]:
             text = page.read_text(encoding="utf-8")
-            depth = 0 if page.name == "index.html" and page.parent == DOCS else 1
-            prefix = "../" * depth
             for href in HREF.findall(text):
                 if href.startswith(("http://", "https://", "mailto:", "#")):
                     continue

@@ -1,9 +1,28 @@
 {
-  "generated_at": "2026-12-18T21:02:50.154838+00:00",
+  "generated_at": "2026-12-23T20:15:12.949411+00:00",
   "patch": "v0.111.1",
   "patch_label": "v0.111.1 main branch (Major Update #3)",
   "source": "https://spire-codex.com",
   "openapi": "https://spire-codex.com/openapi.json",
+  "ascension_views": [
+    {
+      "id": "all_asc",
+      "label": "All Ascensions",
+      "card_bracket": "standard:v0.111.1",
+      "relic_bracket": "standard:v0.111.1",
+      "upgrade_bracket": "standard",
+      "scope_summary": "Standard mode, Ascensions A0 to A10, patch v0.111.1. Upgrade smith metrics use the same Ascension and mode scope across all builds (Spire Codex rejects version parts on upgrade brackets)."
+    },
+    {
+      "id": "a10",
+      "label": "Ascension 10",
+      "card_bracket": "standard:a10",
+      "relic_bracket": "standard:a10",
+      "upgrade_bracket": "standard:a10",
+      "scope_summary": "Standard mode, Ascension 10 only, across all builds. Spire Codex exposes A10 as its only Ascension metrics key (no A0 through A9 card or relic brackets)."
+    }
+  ],
+  "default_ascension_view": "all_asc",
   "endpoints": [
     "/api/characters",
     "/api/cards",
@@ -25,7 +44,7 @@
       "blitz",
       "dread"
     ],
-    "note": "Beta-only until they reach the main branch."
+    "note": "Beta-only until they reach the main branch. Metrics use standard mode brackets."
   },
   "beta_version": "v0.115.0",
   "stat_versions": [

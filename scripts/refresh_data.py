@@ -2,6 +2,10 @@
 """Fetch Spire Codex public API data and cache JSON under docs/data/.
 
 Main branch only (PATCH_VERSION). Excludes beta-only content (Fool, Blitz, Dread).
+
+Spire Codex card/relic metrics expose one Ascension key (`a10`) plus all-Ascension
+slices (A0 through A10). There are no A0-A9 card or relic brackets. This script
+caches both views so the site can compare them honestly.
 """
 
 from __future__ import annotations
@@ -27,6 +31,42 @@ PATCH_VERSION = "v0.111.1"
 MAIN_CHARACTERS = ("ironclad", "silent", "regent", "necrobinder", "defect")
 BETA_CHARACTERS = frozenset({"fool"})
 BETA_MODES = frozenset({"blitz", "dread"})
+
+# Spire Codex metrics brackets used for Ascension breakdown.
+# Cards/relics: version brackets work. Upgrades: version parts are a 400.
+# Mode `standard` excludes Blitz and Dread. Ascension key `a10` is the only
+# Ascension-specific metrics bracket (no A0-A9 card/relic keys).
+ASCENSION_VIEWS = (
+    {
+        "id": "all_asc",
+        "label": "All Ascensions",
+        "short_label": "All Ascensions",
+        "button_label": "All Ascensions (A0 to A10)",
+        "card_bracket": f"standard:{PATCH_VERSION}",
+        "relic_bracket": f"standard:{PATCH_VERSION}",
+        "upgrade_bracket": "standard",
+        "scope_summary": (
+            f"Standard mode, Ascensions A0 to A10, patch {PATCH_VERSION}. "
+            "Upgrade smith metrics use the same Ascension and mode scope across all builds "
+            "(Spire Codex rejects version parts on upgrade brackets)."
+        ),
+    },
+    {
+        "id": "a10",
+        "label": "Ascension 10",
+        "short_label": "A10",
+        "button_label": "Ascension 10",
+        "card_bracket": "standard:a10",
+        "relic_bracket": "standard:a10",
+        "upgrade_bracket": "standard:a10",
+        "scope_summary": (
+            "Standard mode, Ascension 10 only, across all builds. "
+            "Spire Codex exposes A10 as its only Ascension metrics key "
+            "(no A0 through A9 card or relic brackets)."
+        ),
+    },
+)
+DEFAULT_VIEW_ID = "all_asc"
 
 MIN_LIFT_N = 80
 MIN_RELIC_N = 40
@@ -218,22 +258,41 @@ def playstyle_sentence(char: dict, starter_name: str | None) -> str:
     return f"{name} starts at {hp} HP with {relic}."
 
 
-def build_character_bundle(
-    char: dict,
-    cards: list[dict],
-    relics: list[dict],
+def resolve_starter(char: dict, relics_by_id: dict) -> tuple[str | None, str | None]:
+    starter_id = None
+    for raw in char.get("starting_relics") or []:
+        guess = "".join(ch if ch.isalnum() else "_" for ch in raw).upper()
+        if guess in relics_by_id:
+            starter_id = guess
+            break
+        spaced = []
+        for i, ch in enumerate(raw):
+            if ch.isupper() and i and raw[i - 1].islower():
+                spaced.append("_")
+            spaced.append(ch.upper())
+        guess2 = "".join(spaced)
+        if guess2 in relics_by_id:
+            starter_id = guess2
+            break
+    starter_name = (
+        relics_by_id[starter_id]["name"]
+        if starter_id in relics_by_id
+        else (char.get("starting_relics") or [None])[0]
+    )
+    return starter_id, starter_name
+
+
+def build_view_slice(
+    *,
+    view: dict,
+    color_card_ids: set[str],
+    cards_by_id: dict,
+    relics_by_id: dict,
+    ancient_ids: set[str],
     card_metrics: dict,
     relic_metrics: dict,
     upgrades: dict,
-    archetypes_raw: dict,
-    community_by_char: dict,
 ) -> dict:
-    slug = char["slug"]
-    color = slug
-    color_card_ids = {c["id"] for c in cards if c.get("color") == color}
-    cards_by_id = {c["id"]: slim_card(c) for c in cards}
-    relics_by_id = {r["id"]: slim_relic(r) for r in relics}
-
     c_rows = filter_rows(card_metrics.get("rows") or [], color_card_ids, MIN_LIFT_N)
     top_lift = [
         merge_metric(r, cards_by_id[r["id"]])
@@ -257,7 +316,6 @@ def build_character_bundle(
         for r in sorted(r_rows, key=lambda r: (-(r.get("lift") or 0), -(r.get("win_rate") or 0)))[:TOP_N]
         if relics_by_id[r["id"]].get("rarity_key") not in {"Starter"}
     ]
-    ancient_ids = {r["id"] for r in relics if r.get("rarity_key") == "Ancient"}
     boss_relics = [
         merge_metric(r, relics_by_id[r["id"]])
         for r in sorted(
@@ -284,49 +342,24 @@ def build_character_bundle(
         if len(upgrade_priorities) >= UPGRADE_N:
             break
 
-    arch_key = char["id"].upper()
-    arches = archetype_slice(archetypes_raw.get("characters", {}).get(arch_key) or [], PATCH_VERSION, ARCH_N)
-
-    starter_id = None
-    for raw in char.get("starting_relics") or []:
-        # API starting_relics are CamelCase names; match relic ids.
-        guess = "".join(ch if ch.isalnum() else "_" for ch in raw).upper()
-        if guess in relics_by_id:
-            starter_id = guess
-            break
-        # Common pattern: BurningBlood -> BURNING_BLOOD
-        spaced = []
-        for i, ch in enumerate(raw):
-            if ch.isupper() and i and raw[i - 1].islower():
-                spaced.append("_")
-            spaced.append(ch.upper())
-        guess2 = "".join(spaced)
-        if guess2 in relics_by_id:
-            starter_id = guess2
-            break
-    starter_name = relics_by_id[starter_id]["name"] if starter_id in relics_by_id else (char.get("starting_relics") or [None])[0]
-
-    community = community_by_char.get(slug) or {}
-
     return {
-        "character": {
-            **char,
-            "starting_relic_id": starter_id,
-            "starting_relic_name": starter_name,
-            "overview": playstyle_sentence(char, starter_name),
-            "community_win_rate": community.get("win_rate"),
-            "community_runs": community.get("runs"),
-            "community_share": community.get("share"),
-        },
+        "id": view["id"],
+        "label": view["label"],
+        "short_label": view["short_label"],
+        "button_label": view["button_label"],
+        "scope_summary": view["scope_summary"],
         "metrics_meta": {
-            "bracket": card_metrics.get("bracket"),
+            "card_bracket": card_metrics.get("bracket") or view["card_bracket"],
+            "relic_bracket": relic_metrics.get("bracket") or view["relic_bracket"],
+            "upgrade_bracket": upgrades.get("bracket") or view["upgrade_bracket"],
             "baseline_win_rate": card_metrics.get("baseline_win_rate"),
             "character_runs": card_metrics.get("character_runs"),
             "character_wins": card_metrics.get("character_wins"),
             "data_through": card_metrics.get("data_through"),
             "total_runs": card_metrics.get("total_runs"),
+            "upgrade_total_smiths": upgrades.get("total_smiths"),
+            "upgrade_data_through": upgrades.get("data_through"),
         },
-        "archetypes": arches,
         "top_cards_by_lift": top_lift,
         "top_cards_by_win_rate": top_wr,
         "trap_cards": traps,
@@ -341,6 +374,102 @@ def build_character_bundle(
     }
 
 
+def ascension_series_for_char(matrix: dict, slug: str) -> list[dict]:
+    raw = matrix.get(slug) or {}
+    out = []
+    for level in range(11):
+        cell = raw.get(str(level)) or raw.get(level) or {}
+        if not cell:
+            continue
+        out.append(
+            {
+                "ascension": level,
+                "runs": cell.get("runs"),
+                "wins": cell.get("wins"),
+                "win_rate": cell.get("win_rate"),
+            }
+        )
+    return out
+
+
+def build_character_bundle(
+    char: dict,
+    cards: list[dict],
+    relics: list[dict],
+    view_metrics: dict[str, dict],
+    archetypes_raw: dict,
+    community_by_char: dict,
+    ascension_matrix: dict,
+) -> dict:
+    slug = char["slug"]
+    color = slug
+    color_card_ids = {c["id"] for c in cards if c.get("color") == color}
+    cards_by_id = {c["id"]: slim_card(c) for c in cards}
+    relics_by_id = {r["id"]: slim_relic(r) for r in relics}
+    ancient_ids = {r["id"] for r in relics if r.get("rarity_key") == "Ancient"}
+
+    starter_id, starter_name = resolve_starter(char, relics_by_id)
+    community = community_by_char.get(slug) or {}
+
+    views = []
+    for view in ASCENSION_VIEWS:
+        metrics = view_metrics[view["id"]]
+        views.append(
+            build_view_slice(
+                view=view,
+                color_card_ids=color_card_ids,
+                cards_by_id=cards_by_id,
+                relics_by_id=relics_by_id,
+                ancient_ids=ancient_ids,
+                card_metrics=metrics["cards"],
+                relic_metrics=metrics["relics"],
+                upgrades=metrics["upgrades"],
+            )
+        )
+
+    default_view = next(v for v in views if v["id"] == DEFAULT_VIEW_ID)
+    arch_key = char["id"].upper()
+    arches = archetype_slice(archetypes_raw.get("characters", {}).get(arch_key) or [], PATCH_VERSION, ARCH_N)
+
+    return {
+        "character": {
+            **char,
+            "starting_relic_id": starter_id,
+            "starting_relic_name": starter_name,
+            "overview": playstyle_sentence(char, starter_name),
+            "community_win_rate": community.get("win_rate"),
+            "community_runs": community.get("runs"),
+            "community_share": community.get("share"),
+        },
+        "ascension_breakdown": {
+            "default_view": DEFAULT_VIEW_ID,
+            "note": (
+                "Spire Codex card and relic metrics support All Ascensions (A0 to A10) "
+                "and Ascension 10 (`a10`). There are no A0 through A9 card or relic brackets."
+            ),
+            "views": views,
+        },
+        # Default view mirrored at top level for older readers and smoke tests.
+        "metrics_meta": default_view["metrics_meta"],
+        "archetypes": arches,
+        "archetypes_note": (
+            f"Archetypes are clustered across runs for patch {PATCH_VERSION} history "
+            "and are not split by Ascension bracket."
+        ),
+        "top_cards_by_lift": default_view["top_cards_by_lift"],
+        "top_cards_by_win_rate": default_view["top_cards_by_win_rate"],
+        "trap_cards": default_view["trap_cards"],
+        "act_priorities": default_view["act_priorities"],
+        "key_relics": default_view["key_relics"],
+        "boss_relics": default_view["boss_relics"],
+        "upgrade_priorities": default_view["upgrade_priorities"],
+        "ascension_win_rates": {
+            "scope": "All builds and modes in Spire Codex community-stats ascension_matrix",
+            "series": ascension_series_for_char(ascension_matrix, slug),
+        },
+    }
+
+
 def main() -> int:
     print(f"Refreshing Spire Codex data for {PATCH_VERSION} (main branch characters only)")
     DATA_DIR.mkdir(parents=True, exist_ok=True)
@@ -352,7 +481,7 @@ def main() -> int:
     community = get_json("/api/runs/community-stats")
     chart = get_json(
         "/api/charts/winrate-by-ascension",
-        {"split": "character", "build_id": PATCH_VERSION},
+        {"split": "character", "build_id": PATCH_VERSION, "game_mode": "standard"},
     )
     archetypes = get_json("/api/runs/archetypes")
     beta = get_json("/api/beta/version")
@@ -384,6 +513,13 @@ def main() -> int:
     ]
     community_by_char = {row["id"].lower(): row for row in community_chars}
 
+    raw_matrix = community.get("ascension_matrix") or {}
+    ascension_matrix = {
+        slug: raw_matrix[slug]
+        for slug in MAIN_CHARACTERS
+        if slug in raw_matrix
+    }
+
     # Keep chart series for main characters + ALL only.
     series = [
         s
@@ -399,6 +535,18 @@ def main() -> int:
             "patch_label": f"{PATCH_VERSION} main branch (Major Update #3)",
             "source": API,
             "openapi": f"{API}/openapi.json",
+            "ascension_views": [
+                {
+                    "id": v["id"],
+                    "label": v["label"],
+                    "card_bracket": v["card_bracket"],
+                    "relic_bracket": v["relic_bracket"],
+                    "upgrade_bracket": v["upgrade_bracket"],
+                    "scope_summary": v["scope_summary"],
+                }
+                for v in ASCENSION_VIEWS
+            ],
+            "default_ascension_view": DEFAULT_VIEW_ID,
             "endpoints": [
                 "/api/characters",
                 "/api/cards",
@@ -415,7 +563,7 @@ def main() -> int:
             "excluded": {
                 "characters": sorted(BETA_CHARACTERS),
                 "modes": sorted(BETA_MODES),
-                "note": "Beta-only until they reach the main branch.",
+                "note": "Beta-only until they reach the main branch. Metrics use standard mode brackets.",
             },
             "beta_version": beta.get("beta_version"),
             "stat_versions": versions.get("stat_versions"),
@@ -432,7 +580,17 @@ def main() -> int:
             "total_wins": community.get("total_wins"),
             "win_rate": community.get("win_rate"),
             "by_ascension": community.get("by_ascension"),
+            "by_ascension_scope": (
+                "Spire Codex community-stats by_ascension across all builds and modes "
+                "(not limited to patch v0.111.1)."
+            ),
             "by_character": community_chars,
+            "ascension_matrix": ascension_matrix,
+            "ascension_matrix_scope": (
+                "Per-character Ascension A0 to A10 win rates from Spire Codex "
+                "community-stats ascension_matrix across all builds and modes."
+            ),
+            "data_through": community.get("data_through"),
         },
     )
     write_json(
@@ -445,6 +603,10 @@ def main() -> int:
             "params": chart.get("params"),
             "total_runs": chart.get("total_runs"),
             "series": series,
+            "scope": (
+                f"Standard mode, patch {PATCH_VERSION}, Ascensions A0 to A10 "
+                "(Spire Codex chart winrate-by-ascension)."
+            ),
         },
     )
 
@@ -463,31 +625,40 @@ def main() -> int:
     for char in characters:
         slug = char["slug"]
         print(f"  metrics for {slug}...")
-        card_metrics = get_json(
-            "/api/runs/metrics/cards",
-            {"character": slug, "bracket": PATCH_VERSION},
-        )
-        relic_metrics = get_json(
-            "/api/runs/metrics/relics",
-            {"character": slug, "bracket": PATCH_VERSION},
-        )
-        # Upgrade metrics reject version brackets; use A10 community smiths.
-        upgrades = get_json(
-            "/api/runs/metrics/upgrades",
-            {"character": slug, "bracket": "a10"},
-        )
+        view_metrics: dict[str, dict] = {}
+        for view in ASCENSION_VIEWS:
+            print(f"    view {view['id']}: cards={view['card_bracket']} upgrades={view['upgrade_bracket']}")
+            card_metrics = get_json(
+                "/api/runs/metrics/cards",
+                {"character": slug, "bracket": view["card_bracket"]},
+            )
+            time.sleep(0.12)
+            relic_metrics = get_json(
+                "/api/runs/metrics/relics",
+                {"character": slug, "bracket": view["relic_bracket"]},
+            )
+            time.sleep(0.12)
+            upgrades = get_json(
+                "/api/runs/metrics/upgrades",
+                {"character": slug, "bracket": view["upgrade_bracket"]},
+            )
+            time.sleep(0.12)
+            view_metrics[view["id"]] = {
+                "cards": card_metrics,
+                "relics": relic_metrics,
+                "upgrades": upgrades,
+            }
+
         bundle = build_character_bundle(
             char,
             cards,
             relics,
-            card_metrics,
-            relic_metrics,
-            upgrades,
+            view_metrics,
             archetypes,
             community_by_char,
+            ascension_matrix,
         )
         write_json(CHAR_DIR / f"{slug}.json", bundle)
-        time.sleep(0.15)
 
     print(f"Wrote data under {DATA_DIR}")
     return 0

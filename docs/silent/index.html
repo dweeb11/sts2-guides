@@ -27,7 +27,7 @@
     <p class="badge">Patch v0.111.1 · main branch</p>
     <h1>The Silent</h1>
     <p class="stand">A huntress from outside the Spire. Starts at 70 HP with Ring of the Snake.</p>
-    <p class="credit">26.8% community win rate · 800270 runs · metrics on 23674 The Silent seats in v0.111.1</p>
+    <p class="credit">26.7% community win rate · 822947 runs · default metrics on 26866 The Silent seats in <code>standard:v0.111.1</code></p>
   </div>
 </section>
 <div class="reel" id="main">
@@ -36,16 +36,32 @@
     <p class="line reveal">A huntress from outside the Spire. Starts at 70 HP with Ring of the Snake.</p>
   </section>
 
+  <section class="beat" id="char-ascension-wr">
+    <h2 class="reveal">Win rate by Ascension</h2>
+    <p class="line reveal">All builds and modes in Spire Codex community-stats ascension_matrix</p>
+    <div class="table-wrap reveal">
+      <table class="stat-table">
+        <caption>The Silent community win rate by Ascension</caption>
+        <thead>
+          <tr><th scope="col">Ascension</th><th scope="col">Win rate</th><th scope="col">Runs</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">A0</th><td>24.1%</td><td>137065</td></tr><tr><th scope="row">A1</th><td>38.2%</td><td>77227</td></tr><tr><th scope="row">A2</th><td>35.9%</td><td>51979</td></tr><tr><th scope="row">A3</th><td>36.3%</td><td>45258</td></tr><tr><th scope="row">A4</th><td>35.4%</td><td>41888</td></tr><tr><th scope="row">A5</th><td>33.4%</td><td>46378</td></tr><tr><th scope="row">A6</th><td>35.6%</td><td>36717</td></tr><tr><th scope="row">A7</th><td>32.1%</td><td>34846</td></tr><tr><th scope="row">A8</th><td>26.8%</td><td>38472</td></tr><tr><th scope="row">A9</th><td>12.7%</td><td>71408</td></tr><tr><th scope="row">A10</th><td>20.0%</td><td>241709</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
   <section class="beat" id="archetypes">
     <h2 class="reveal">Core archetypes</h2>
-    <p class="line reveal">Community archetypes from Spire Codex for this character. Win conditions follow the defining cards.</p>
+    <p class="line reveal">Archetypes are clustered across runs for patch v0.111.1 history and are not split by Ascension bracket.</p>
     <div class="arch-stack">
 <article class="arch-panel reveal">
   <div class="inner single">
     <div>
-      <h3>Knife Trap + Blade Dance</h3>
-      <p class="wr">27.3% win rate · 12.0% share</p>
-      <p class="plan">Core cards: Knife Trap, Blade Dance, Accuracy.</p>
+      <h3>Blade Dance + Leading Strike</h3>
+      <p class="wr">12.4% share</p>
+      <p class="plan">Core cards: Blade Dance, Leading Strike, Cloak and Dagger.</p>
     </div>
   </div>
 </article>
@@ -53,19 +69,9 @@
 <article class="arch-panel reveal">
   <div class="inner single">
     <div>
-      <h3>Blade Dance + Up My Sleeve</h3>
-      <p class="wr">9.9% share</p>
-      <p class="plan">Core cards: Blade Dance, Up My Sleeve, Finisher.</p>
-    </div>
-  </div>
-</article>
-
-<article class="arch-panel reveal">
-  <div class="inner single">
-    <div>
-      <h3>Leading Strike + Cloak and Dagger</h3>
-      <p class="wr">9.7% share</p>
-      <p class="plan">Core cards: Leading Strike, Cloak and Dagger, Up My Sleeve.</p>
+      <h3>Knife Trap + Accuracy</h3>
+      <p class="wr">50.8% win rate · 9.9% share</p>
+      <p class="plan">Core cards: Knife Trap, Accuracy, Fan of Knives.</p>
     </div>
   </div>
 </article>
@@ -74,311 +80,334 @@
   <div class="inner single">
     <div>
       <h3>Deadly Poison + Poisoned Stab</h3>
-      <p class="wr">1.0% win rate · 9.5% share</p>
+      <p class="wr">4.0% win rate · 8.8% share</p>
       <p class="plan">Core cards: Deadly Poison, Poisoned Stab, Outbreak.</p>
+    </div>
+  </div>
+</article>
+
+<article class="arch-panel reveal">
+  <div class="inner single">
+    <div>
+      <h3>Backflip + Dagger Spray</h3>
+      <p class="wr">6.9% share</p>
+      <p class="plan">Core cards: Backflip, Dagger Spray, Sucker Punch.</p>
     </div>
   </div>
 </article>
 </div>
   </section>
 
-  <section class="beat" id="drafting">
-    <h2 class="reveal">Card drafting priorities</h2>
-    <p class="line reveal">Positive-Lift The Silent cards with the highest pick rate in each act on patch v0.111.1.</p>
+  <section class="beat" id="ascension-strategy">
+    <h2 class="reveal">Strategy by Ascension bracket</h2>
+    <p class="line reveal">Spire Codex card and relic metrics support All Ascensions (A0 to A10) and Ascension 10 (`a10`). There are no A0 through A9 card or relic brackets. Use the Ascension view buttons below. They are page filters, not site navigation.</p>
+    <div class="ascension-controls reveal" role="tablist" aria-label="Ascension view">
+      <button type="button" role="tab" id="tab-all_asc" data-ascension-view="all_asc" aria-controls="panel-all_asc" aria-selected="true">All Ascensions (A0 to A10)</button><button type="button" role="tab" id="tab-a10" data-ascension-view="a10" aria-controls="panel-a10" aria-selected="false">Ascension 10</button>
+    </div>
+    
+<div class="ascension-panel" role="tabpanel" id="panel-all_asc"
+     aria-labelledby="tab-all_asc"
+     data-ascension-panel="all_asc"
+     >
+  <p class="scope-note">Standard mode, Ascensions A0 to A10, patch v0.111.1. Upgrade smith metrics use the same Ascension and mode scope across all builds (Spire Codex rejects version parts on upgrade brackets).</p>
+  <p class="scope-meta">Sample: 26866 The Silent seats · card bracket <code>standard:v0.111.1</code> · baseline win rate 29.8%</p>
+  
+  <section class="beat" id="drafting-all_asc">
+    <h3 class="reveal section-sub">Card drafting priorities</h3>
+    <p class="line reveal">Positive-Lift cards for The Silent with the highest pick rate in each act. Bracket <code>standard:v0.111.1</code>.</p>
     <div class="cheat-punch reveal">
-      <div class="hit"><h3>Act 1</h3><ul><li><strong>Adrenaline</strong> (Lift +8.3, Act pick 59.8%)</li><li><strong>Afterimage</strong> (Lift +9.1, Act pick 58.2%)</li><li><strong>Fan of Knives</strong> (Lift +2.3, Act pick 57.8%)</li><li><strong>Hidden Daggers</strong> (Lift +1.6, Act pick 50.1%)</li><li><strong>Knife Trap</strong> (Lift +7.0, Act pick 49.4%)</li><li><strong>Blade of Ink</strong> (Lift +8.4, Act pick 48.1%)</li><li><strong>Accuracy</strong> (Lift +0.4, Act pick 43.3%)</li><li><strong>Serpent Form</strong> (Lift +3.9, Act pick 42.4%)</li></ul></div>
-      <div class="hit"><h3>Act 2</h3><ul><li><strong>Adrenaline</strong> (Lift +8.3, Act pick 65.3%)</li><li><strong>Afterimage</strong> (Lift +9.1, Act pick 56.3%)</li><li><strong>Knife Trap</strong> (Lift +7.0, Act pick 47.5%)</li><li><strong>Hidden Daggers</strong> (Lift +1.6, Act pick 44.2%)</li><li><strong>Fan of Knives</strong> (Lift +2.3, Act pick 44.0%)</li><li><strong>Blade of Ink</strong> (Lift +8.4, Act pick 42.2%)</li><li><strong>Accuracy</strong> (Lift +0.4, Act pick 41.3%)</li><li><strong>Abrasive</strong> (Lift +1.7, Act pick 39.7%)</li></ul></div>
-      <div class="hit"><h3>Act 3+</h3><ul><li><strong>Adrenaline</strong> (Lift +8.3, Act pick 58.6%)</li><li><strong>Afterimage</strong> (Lift +9.1, Act pick 54.5%)</li><li><strong>Abrasive</strong> (Lift +1.7, Act pick 43.6%)</li><li><strong>Knife Trap</strong> (Lift +7.0, Act pick 42.5%)</li><li><strong>Blade of Ink</strong> (Lift +8.4, Act pick 38.9%)</li><li><strong>Accuracy</strong> (Lift +0.4, Act pick 38.8%)</li><li><strong>Serpent Form</strong> (Lift +3.9, Act pick 38.5%)</li><li><strong>Hidden Daggers</strong> (Lift +1.6, Act pick 36.5%)</li></ul></div>
+      <div class="hit"><h3>Act 1</h3><ul><li><strong>Adrenaline</strong> (Lift +5.6, Act pick 59.1%)</li><li><strong>Afterimage</strong> (Lift +6.2, Act pick 58.0%)</li><li><strong>Blade of Ink</strong> (Lift +6.5, Act pick 49.0%)</li><li><strong>Knife Trap</strong> (Lift +5.2, Act pick 48.4%)</li><li><strong>Serpent Form</strong> (Lift +2.3, Act pick 42.8%)</li><li><strong>Concoct</strong> (Lift +6.0, Act pick 41.2%)</li><li><strong>Sneaky</strong> (Lift +7.2, Act pick 36.4%)</li><li><strong>Assassinate</strong> (Lift +1.2, Act pick 36.4%)</li></ul></div>
+      <div class="hit"><h3>Act 2</h3><ul><li><strong>Adrenaline</strong> (Lift +5.6, Act pick 63.7%)</li><li><strong>Afterimage</strong> (Lift +6.2, Act pick 57.5%)</li><li><strong>Knife Trap</strong> (Lift +5.2, Act pick 47.5%)</li><li><strong>Blade of Ink</strong> (Lift +6.5, Act pick 42.7%)</li><li><strong>Serpent Form</strong> (Lift +2.3, Act pick 39.5%)</li><li><strong>Concoct</strong> (Lift +6.0, Act pick 36.4%)</li><li><strong>Sneaky</strong> (Lift +7.2, Act pick 34.7%)</li><li><strong>Tools of the Trade</strong> (Lift +2.5, Act pick 34.5%)</li></ul></div>
+      <div class="hit"><h3>Act 3+</h3><ul><li><strong>Adrenaline</strong> (Lift +5.6, Act pick 57.7%)</li><li><strong>Afterimage</strong> (Lift +6.2, Act pick 56.8%)</li><li><strong>Blade of Ink</strong> (Lift +6.5, Act pick 44.3%)</li><li><strong>Knife Trap</strong> (Lift +5.2, Act pick 41.8%)</li><li><strong>Serpent Form</strong> (Lift +2.3, Act pick 38.7%)</li><li><strong>Sneaky</strong> (Lift +7.2, Act pick 36.8%)</li><li><strong>Concoct</strong> (Lift +6.0, Act pick 34.0%)</li><li><strong>Tools of the Trade</strong> (Lift +2.5, Act pick 30.8%)</li></ul></div>
     </div>
   </section>
 
-  <section class="beat" id="top-lift">
-    <h2 class="reveal">Top cards by Lift</h2>
-    <p class="line reveal">Character-color cards with the highest Lift. Tap or click a card for details.</p>
+  <section class="beat" id="top-lift-all_asc">
+    <h3 class="reveal section-sub">Top cards by Lift</h3>
+    <p class="line reveal">Character-color cards with the highest Lift in bracket <code>standard:v0.111.1</code>. Tap or click a card for details.</p>
     <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
    data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
-   data-stats="Lift +13.4 · Win 54.8% · Pick 25.4%">
+   data-stats="Lift +10.2 · Win 51.3% · Pick 25.3%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Flanking</span>
-  <span class="sub">Lift +13.4 · Win 54.8% · Pick 25.4%</span>
+  <span class="sub">Lift +10.2 · Win 51.3% · Pick 25.3%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
    data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
-   data-stats="Lift +11.4 · Win 52.6% · Pick 36.3%">
+   data-stats="Lift +7.2 · Win 48.3% · Pick 35.8%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Sneaky</span>
-  <span class="sub">Lift +11.4 · Win 52.6% · Pick 36.3%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
-   data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
-   data-stats="Lift +9.1 · Win 48.8% · Pick 57.2%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Afterimage</span>
-  <span class="sub">Lift +9.1 · Win 48.8% · Pick 57.2%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/blade-symphony" target="_blank" rel="noopener"
-   data-cname="Blade Symphony" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" data-desc="Add 2 [gold]Shivs[/gold] to ALL players&#x27; [gold]Hands[/gold]."
-   data-stats="Lift +8.7 · Win 47.3% · Pick 26.9%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" alt="Blade Symphony" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Blade Symphony</span>
-  <span class="sub">Lift +8.7 · Win 47.3% · Pick 26.9%</span>
+  <span class="sub">Lift +7.2 · Win 48.3% · Pick 35.8%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/malaise" target="_blank" rel="noopener"
    data-cname="Malaise" data-normal="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" data-desc="Enemy loses X [gold]Strength[/gold]. Apply X [gold]Weak[/gold]."
-   data-stats="Lift +8.6 · Win 47.0% · Pick 14.5%">
+   data-stats="Lift +6.6 · Win 45.5% · Pick 14.7%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" alt="Malaise" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Malaise</span>
-  <span class="sub">Lift +8.6 · Win 47.0% · Pick 14.5%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/concoct" target="_blank" rel="noopener"
-   data-cname="Concoct" data-normal="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" data-desc="Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 [gold]Poison[/gold]."
-   data-stats="Lift +8.4 · Win 47.8% · Pick 38.4%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" alt="Concoct" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Concoct</span>
-  <span class="sub">Lift +8.4 · Win 47.8% · Pick 38.4%</span>
+  <span class="sub">Lift +6.6 · Win 45.5% · Pick 14.7%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/blade-of-ink" target="_blank" rel="noopener"
    data-cname="Blade of Ink" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" data-desc="Add 2 [purple]Inky[/purple] [gold]Shivs[/gold] into your [gold]Hand[/gold]."
-   data-stats="Lift +8.4 · Win 47.7% · Pick 45.2%">
+   data-stats="Lift +6.5 · Win 45.9% · Pick 46.4%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" alt="Blade of Ink" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Blade of Ink</span>
-  <span class="sub">Lift +8.4 · Win 47.7% · Pick 45.2%</span>
+  <span class="sub">Lift +6.5 · Win 45.9% · Pick 46.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
+   data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
+   data-stats="Lift +6.2 · Win 45.7% · Pick 57.7%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Afterimage</span>
+  <span class="sub">Lift +6.2 · Win 45.7% · Pick 57.7%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/concoct" target="_blank" rel="noopener"
+   data-cname="Concoct" data-normal="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" data-desc="Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 [gold]Poison[/gold]."
+   data-stats="Lift +6.0 · Win 45.2% · Pick 38.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" alt="Concoct" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Concoct</span>
+  <span class="sub">Lift +6.0 · Win 45.2% · Pick 38.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/blade-symphony" target="_blank" rel="noopener"
+   data-cname="Blade Symphony" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" data-desc="Add 2 [gold]Shivs[/gold] to ALL players&#x27; [gold]Hands[/gold]."
+   data-stats="Lift +5.8 · Win 44.6% · Pick 27.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" alt="Blade Symphony" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Blade Symphony</span>
+  <span class="sub">Lift +5.8 · Win 44.6% · Pick 27.2%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/adrenaline" target="_blank" rel="noopener"
    data-cname="Adrenaline" data-normal="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" data-desc="Gain [energy:1].
 Draw 2 cards."
-   data-stats="Lift +8.3 · Win 48.4% · Pick 61.6%">
+   data-stats="Lift +5.6 · Win 45.7% · Pick 60.6%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" alt="Adrenaline" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Adrenaline</span>
-  <span class="sub">Lift +8.3 · Win 48.4% · Pick 61.6%</span>
+  <span class="sub">Lift +5.6 · Win 45.7% · Pick 60.6%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/knife-trap" target="_blank" rel="noopener"
    data-cname="Knife Trap" data-normal="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" data-desc="Play every [gold]Shiv[/gold] in your [gold]Exhaust Pile[/gold] on the enemy."
-   data-stats="Lift +7.0 · Win 46.7% · Pick 48.1%">
+   data-stats="Lift +5.2 · Win 44.7% · Pick 47.5%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" alt="Knife Trap" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Knife Trap</span>
-  <span class="sub">Lift +7.0 · Win 46.7% · Pick 48.1%</span>
+  <span class="sub">Lift +5.2 · Win 44.7% · Pick 47.5%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/well-laid-plans" target="_blank" rel="noopener"
    data-cname="Well-Laid Plans" data-normal="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold]."
-   data-stats="Lift +4.8 · Win 44.2% · Pick 18.7%">
+   data-stats="Lift +3.5 · Win 43.9% · Pick 19.3%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" alt="Well-Laid Plans" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Well-Laid Plans</span>
-  <span class="sub">Lift +4.8 · Win 44.2% · Pick 18.7%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/serpent-form" target="_blank" rel="noopener"
-   data-cname="Serpent Form" data-normal="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" data-desc="Whenever you play a card, deal 4 damage to a random enemy."
-   data-stats="Lift +3.9 · Win 43.3% · Pick 41.0%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" alt="Serpent Form" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Serpent Form</span>
-  <span class="sub">Lift +3.9 · Win 43.3% · Pick 41.0%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/assassinate" target="_blank" rel="noopener"
-   data-cname="Assassinate" data-normal="https://cdn.spire-codex.com/cards-full/stable/assassinate.webp" data-desc="Deal 10 damage.
-Apply 1 [gold]Vulnerable[/gold]."
-   data-stats="Lift +3.5 · Win 42.7% · Pick 34.1%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/assassinate.webp" alt="Assassinate" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Assassinate</span>
-  <span class="sub">Lift +3.5 · Win 42.7% · Pick 34.1%</span>
-</a>
-</div></div></div>
-  </section>
-
-  <section class="beat" id="top-wr">
-    <h2 class="reveal">Top cards by Win%</h2>
-    <p class="line reveal">Character-color cards with the highest win rate in the same sample.</p>
-    <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
-   data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
-   data-stats="Lift +13.4 · Win 54.8% · Pick 25.4%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Flanking</span>
-  <span class="sub">Lift +13.4 · Win 54.8% · Pick 25.4%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
-   data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
-   data-stats="Lift +11.4 · Win 52.6% · Pick 36.3%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Sneaky</span>
-  <span class="sub">Lift +11.4 · Win 52.6% · Pick 36.3%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
-   data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
-   data-stats="Lift +9.1 · Win 48.8% · Pick 57.2%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Afterimage</span>
-  <span class="sub">Lift +9.1 · Win 48.8% · Pick 57.2%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/adrenaline" target="_blank" rel="noopener"
-   data-cname="Adrenaline" data-normal="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" data-desc="Gain [energy:1].
-Draw 2 cards."
-   data-stats="Lift +8.3 · Win 48.4% · Pick 61.6%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" alt="Adrenaline" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Adrenaline</span>
-  <span class="sub">Lift +8.3 · Win 48.4% · Pick 61.6%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/concoct" target="_blank" rel="noopener"
-   data-cname="Concoct" data-normal="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" data-desc="Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 [gold]Poison[/gold]."
-   data-stats="Lift +8.4 · Win 47.8% · Pick 38.4%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" alt="Concoct" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Concoct</span>
-  <span class="sub">Lift +8.4 · Win 47.8% · Pick 38.4%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/blade-of-ink" target="_blank" rel="noopener"
-   data-cname="Blade of Ink" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" data-desc="Add 2 [purple]Inky[/purple] [gold]Shivs[/gold] into your [gold]Hand[/gold]."
-   data-stats="Lift +8.4 · Win 47.7% · Pick 45.2%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" alt="Blade of Ink" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Blade of Ink</span>
-  <span class="sub">Lift +8.4 · Win 47.7% · Pick 45.2%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/blade-symphony" target="_blank" rel="noopener"
-   data-cname="Blade Symphony" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" data-desc="Add 2 [gold]Shivs[/gold] to ALL players&#x27; [gold]Hands[/gold]."
-   data-stats="Lift +8.7 · Win 47.3% · Pick 26.9%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" alt="Blade Symphony" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Blade Symphony</span>
-  <span class="sub">Lift +8.7 · Win 47.3% · Pick 26.9%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/malaise" target="_blank" rel="noopener"
-   data-cname="Malaise" data-normal="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" data-desc="Enemy loses X [gold]Strength[/gold]. Apply X [gold]Weak[/gold]."
-   data-stats="Lift +8.6 · Win 47.0% · Pick 14.5%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" alt="Malaise" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Malaise</span>
-  <span class="sub">Lift +8.6 · Win 47.0% · Pick 14.5%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/knife-trap" target="_blank" rel="noopener"
-   data-cname="Knife Trap" data-normal="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" data-desc="Play every [gold]Shiv[/gold] in your [gold]Exhaust Pile[/gold] on the enemy."
-   data-stats="Lift +7.0 · Win 46.7% · Pick 48.1%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" alt="Knife Trap" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Knife Trap</span>
-  <span class="sub">Lift +7.0 · Win 46.7% · Pick 48.1%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/well-laid-plans" target="_blank" rel="noopener"
-   data-cname="Well-Laid Plans" data-normal="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold]."
-   data-stats="Lift +4.8 · Win 44.2% · Pick 18.7%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" alt="Well-Laid Plans" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Well-Laid Plans</span>
-  <span class="sub">Lift +4.8 · Win 44.2% · Pick 18.7%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/serpent-form" target="_blank" rel="noopener"
-   data-cname="Serpent Form" data-normal="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" data-desc="Whenever you play a card, deal 4 damage to a random enemy."
-   data-stats="Lift +3.9 · Win 43.3% · Pick 41.0%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" alt="Serpent Form" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Serpent Form</span>
-  <span class="sub">Lift +3.9 · Win 43.3% · Pick 41.0%</span>
+  <span class="sub">Lift +3.5 · Win 43.9% · Pick 19.3%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/tools-of-the-trade" target="_blank" rel="noopener"
    data-cname="Tools of the Trade" data-normal="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" data-desc="At the start of your turn, draw 1 card and discard 1 card."
-   data-stats="Lift +3.3 · Win 43.0% · Pick 34.5%">
+   data-stats="Lift +2.5 · Win 42.2% · Pick 34.9%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" alt="Tools of the Trade" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Tools of the Trade</span>
-  <span class="sub">Lift +3.3 · Win 43.0% · Pick 34.5%</span>
+  <span class="sub">Lift +2.5 · Win 42.2% · Pick 34.9%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/serpent-form" target="_blank" rel="noopener"
+   data-cname="Serpent Form" data-normal="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" data-desc="Whenever you play a card, deal 4 damage to a random enemy."
+   data-stats="Lift +2.3 · Win 41.4% · Pick 41.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" alt="Serpent Form" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Serpent Form</span>
+  <span class="sub">Lift +2.3 · Win 41.4% · Pick 41.3%</span>
 </a>
 </div></div></div>
   </section>
 
-  <section class="beat" id="traps">
-    <h2 class="reveal">Trap cards to skip</h2>
+  <section class="beat" id="top-wr-all_asc">
+    <h3 class="reveal section-sub">Top cards by Win%</h3>
+    <p class="line reveal">Character-color cards with the highest win rate in the same sample.</p>
+    <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
+   data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
+   data-stats="Lift +10.2 · Win 51.3% · Pick 25.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Flanking</span>
+  <span class="sub">Lift +10.2 · Win 51.3% · Pick 25.3%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
+   data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
+   data-stats="Lift +7.2 · Win 48.3% · Pick 35.8%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Sneaky</span>
+  <span class="sub">Lift +7.2 · Win 48.3% · Pick 35.8%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/blade-of-ink" target="_blank" rel="noopener"
+   data-cname="Blade of Ink" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" data-desc="Add 2 [purple]Inky[/purple] [gold]Shivs[/gold] into your [gold]Hand[/gold]."
+   data-stats="Lift +6.5 · Win 45.9% · Pick 46.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" alt="Blade of Ink" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Blade of Ink</span>
+  <span class="sub">Lift +6.5 · Win 45.9% · Pick 46.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
+   data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
+   data-stats="Lift +6.2 · Win 45.7% · Pick 57.7%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Afterimage</span>
+  <span class="sub">Lift +6.2 · Win 45.7% · Pick 57.7%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/adrenaline" target="_blank" rel="noopener"
+   data-cname="Adrenaline" data-normal="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" data-desc="Gain [energy:1].
+Draw 2 cards."
+   data-stats="Lift +5.6 · Win 45.7% · Pick 60.6%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" alt="Adrenaline" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Adrenaline</span>
+  <span class="sub">Lift +5.6 · Win 45.7% · Pick 60.6%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/malaise" target="_blank" rel="noopener"
+   data-cname="Malaise" data-normal="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" data-desc="Enemy loses X [gold]Strength[/gold]. Apply X [gold]Weak[/gold]."
+   data-stats="Lift +6.6 · Win 45.5% · Pick 14.7%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" alt="Malaise" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Malaise</span>
+  <span class="sub">Lift +6.6 · Win 45.5% · Pick 14.7%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/concoct" target="_blank" rel="noopener"
+   data-cname="Concoct" data-normal="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" data-desc="Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 [gold]Poison[/gold]."
+   data-stats="Lift +6.0 · Win 45.2% · Pick 38.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" alt="Concoct" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Concoct</span>
+  <span class="sub">Lift +6.0 · Win 45.2% · Pick 38.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/knife-trap" target="_blank" rel="noopener"
+   data-cname="Knife Trap" data-normal="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" data-desc="Play every [gold]Shiv[/gold] in your [gold]Exhaust Pile[/gold] on the enemy."
+   data-stats="Lift +5.2 · Win 44.7% · Pick 47.5%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" alt="Knife Trap" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Knife Trap</span>
+  <span class="sub">Lift +5.2 · Win 44.7% · Pick 47.5%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/blade-symphony" target="_blank" rel="noopener"
+   data-cname="Blade Symphony" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" data-desc="Add 2 [gold]Shivs[/gold] to ALL players&#x27; [gold]Hands[/gold]."
+   data-stats="Lift +5.8 · Win 44.6% · Pick 27.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" alt="Blade Symphony" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Blade Symphony</span>
+  <span class="sub">Lift +5.8 · Win 44.6% · Pick 27.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/well-laid-plans" target="_blank" rel="noopener"
+   data-cname="Well-Laid Plans" data-normal="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold]."
+   data-stats="Lift +3.5 · Win 43.9% · Pick 19.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" alt="Well-Laid Plans" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Well-Laid Plans</span>
+  <span class="sub">Lift +3.5 · Win 43.9% · Pick 19.3%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/tools-of-the-trade" target="_blank" rel="noopener"
+   data-cname="Tools of the Trade" data-normal="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" data-desc="At the start of your turn, draw 1 card and discard 1 card."
+   data-stats="Lift +2.5 · Win 42.2% · Pick 34.9%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" alt="Tools of the Trade" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Tools of the Trade</span>
+  <span class="sub">Lift +2.5 · Win 42.2% · Pick 34.9%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/serpent-form" target="_blank" rel="noopener"
+   data-cname="Serpent Form" data-normal="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" data-desc="Whenever you play a card, deal 4 damage to a random enemy."
+   data-stats="Lift +2.3 · Win 41.4% · Pick 41.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/serpent_form.webp" alt="Serpent Form" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Serpent Form</span>
+  <span class="sub">Lift +2.3 · Win 41.4% · Pick 41.3%</span>
+</a>
+</div></div></div>
+  </section>
+
+  <section class="beat" id="traps-all_asc">
+    <h3 class="reveal section-sub">Trap cards to skip</h3>
     <p class="line reveal">Often picked character cards with low or negative Lift in this sample.</p>
     <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/echoing-slash" target="_blank" rel="noopener"
    data-cname="Echoing Slash" data-normal="https://cdn.spire-codex.com/cards-full/stable/echoing_slash.webp" data-desc="Deal 10 damage to ALL enemies.
 Repeat this effect for each enemy killed."
-   data-stats="Lift -8.0 · Win 25.6% · Pick 21.5%">
+   data-stats="Lift -9.3 · Win 24.4% · Pick 21.9%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/echoing_slash.webp" alt="Echoing Slash" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Echoing Slash</span>
-  <span class="sub">Lift -8.0 · Win 25.6% · Pick 21.5%</span>
+  <span class="sub">Lift -9.3 · Win 24.4% · Pick 21.9%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/strangle" target="_blank" rel="noopener"
    data-cname="Strangle" data-normal="https://cdn.spire-codex.com/cards-full/stable/strangle.webp" data-desc="Deal 8 damage.
 Whenever you play a card this turn, the enemy loses 2 HP."
-   data-stats="Lift -6.8 · Win 29.8% · Pick 18.6%">
+   data-stats="Lift -8.4 · Win 28.1% · Pick 18.2%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/strangle.webp" alt="Strangle" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Strangle</span>
-  <span class="sub">Lift -6.8 · Win 29.8% · Pick 18.6%</span>
+  <span class="sub">Lift -8.4 · Win 28.1% · Pick 18.2%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/poisoned-stab" target="_blank" rel="noopener"
    data-cname="Poisoned Stab" data-normal="https://cdn.spire-codex.com/cards-full/stable/poisoned_stab.webp" data-desc="Deal 6 damage.
 Apply 3 [gold]Poison[/gold]."
-   data-stats="Lift -5.3 · Win 25.9% · Pick 16.2%">
+   data-stats="Lift -7.6 · Win 23.8% · Pick 16.6%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/poisoned_stab.webp" alt="Poisoned Stab" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Poisoned Stab</span>
-  <span class="sub">Lift -5.3 · Win 25.9% · Pick 16.2%</span>
+  <span class="sub">Lift -7.6 · Win 23.8% · Pick 16.6%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/dash" target="_blank" rel="noopener"
    data-cname="Dash" data-normal="https://cdn.spire-codex.com/cards-full/stable/dash.webp" data-desc="Gain 10 [gold]Block[/gold].
 Deal 10 damage."
-   data-stats="Lift -5.2 · Win 29.7% · Pick 15.5%">
+   data-stats="Lift -7.2 · Win 27.8% · Pick 15.8%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/dash.webp" alt="Dash" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Dash</span>
-  <span class="sub">Lift -5.2 · Win 29.7% · Pick 15.5%</span>
+  <span class="sub">Lift -7.2 · Win 27.8% · Pick 15.8%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/sidestep" target="_blank" rel="noopener"
+   data-cname="Sidestep" data-normal="https://cdn.spire-codex.com/cards-full/stable/sidestep.webp" data-desc="Next turn, gain [energy:1]."
+   data-stats="Lift -7.1 · Win 31.6% · Pick 41.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sidestep.webp" alt="Sidestep" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Sidestep</span>
+  <span class="sub">Lift -7.1 · Win 31.6% · Pick 41.1%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/tactician" target="_blank" rel="noopener"
    data-cname="Tactician" data-normal="https://cdn.spire-codex.com/cards-full/stable/tactician.webp" data-desc="Gain [energy:1]."
-   data-stats="Lift -4.8 · Win 34.1% · Pick 23.3%">
+   data-stats="Lift -6.6 · Win 32.3% · Pick 23.1%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tactician.webp" alt="Tactician" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Tactician</span>
-  <span class="sub">Lift -4.8 · Win 34.1% · Pick 23.3%</span>
+  <span class="sub">Lift -6.6 · Win 32.3% · Pick 23.1%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/hand-trick" target="_blank" rel="noopener"
    data-cname="Hand Trick" data-normal="https://cdn.spire-codex.com/cards-full/stable/hand_trick.webp" data-desc="Gain 7 [gold]Block[/gold].
 Add [gold]Sly[/gold] to a Skill in your [gold]Hand[/gold] this turn."
-   data-stats="Lift -4.6 · Win 33.5% · Pick 17.3%">
+   data-stats="Lift -6.6 · Win 31.6% · Pick 17.3%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/hand_trick.webp" alt="Hand Trick" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Hand Trick</span>
-  <span class="sub">Lift -4.6 · Win 33.5% · Pick 17.3%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/sidestep" target="_blank" rel="noopener"
-   data-cname="Sidestep" data-normal="https://cdn.spire-codex.com/cards-full/stable/sidestep.webp" data-desc="Next turn, gain [energy:1]."
-   data-stats="Lift -4.4 · Win 34.2% · Pick 41.2%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sidestep.webp" alt="Sidestep" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Sidestep</span>
-  <span class="sub">Lift -4.4 · Win 34.2% · Pick 41.2%</span>
+  <span class="sub">Lift -6.6 · Win 31.6% · Pick 17.3%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/dagger-throw" target="_blank" rel="noopener"
    data-cname="Dagger Throw" data-normal="https://cdn.spire-codex.com/cards-full/stable/dagger_throw.webp" data-desc="Deal 9 damage.
 Draw 1 card.
 Discard 1 card."
-   data-stats="Lift -4.0 · Win 28.9% · Pick 16.0%">
+   data-stats="Lift -6.4 · Win 26.5% · Pick 16.0%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/dagger_throw.webp" alt="Dagger Throw" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Dagger Throw</span>
-  <span class="sub">Lift -4.0 · Win 28.9% · Pick 16.0%</span>
+  <span class="sub">Lift -6.4 · Win 26.5% · Pick 16.0%</span>
 </a>
 </div></div></div>
   </section>
 
-  <section class="beat" id="relics">
-    <h2 class="reveal">Key relics</h2>
-    <p class="line reveal">High-Lift relics in The Silent runs on patch v0.111.1.</p>
+  <section class="beat" id="relics-all_asc">
+    <h3 class="reveal section-sub">Key relics</h3>
+    <p class="line reveal">High-Lift relics in The Silent runs. Bracket <code>standard:v0.111.1</code>.</p>
     <div class="relic-list reveal">
 <article class="relic-row">
   <a class="relic-art" href="https://spire-codex.com/relics/sword-of-jade" target="_blank" rel="noopener" data-cname="Sword of Jade" data-normal="https://spire-codex.com/static/images/relics/sword_of_jade.webp" data-desc="Start each combat with [blue]3[/blue] [gold]Strength[/gold].">
@@ -387,29 +416,7 @@ Discard 1 card."
   <div>
     <h3><a href="https://spire-codex.com/relics/sword-of-jade" target="_blank" rel="noopener">Sword of Jade</a></h3>
     <p class="line">Start each combat with [blue]3[/blue] [gold]Strength[/gold].</p>
-    <p class="sub">Lift +16.9 · Win 78.5%</p>
-  </div>
-</article>
-
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/shuriken" target="_blank" rel="noopener" data-cname="Shuriken" data-normal="https://spire-codex.com/static/images/relics/shuriken.webp" data-desc="Every time you play [blue]3[/blue] Attacks in a single turn, gain [blue]1[/blue] [gold]Strength[/gold].">
-    <img src="https://spire-codex.com/static/images/relics/shuriken.webp" alt="Shuriken" loading="lazy" decoding="async" width="64" height="64"/>
-  </a>
-  <div>
-    <h3><a href="https://spire-codex.com/relics/shuriken" target="_blank" rel="noopener">Shuriken</a></h3>
-    <p class="line">Every time you play [blue]3[/blue] Attacks in a single turn, gain [blue]1[/blue] [gold]Strength[/gold].</p>
-    <p class="sub">Lift +13.8 · Win 58.5%</p>
-  </div>
-</article>
-
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/pollinous-core" target="_blank" rel="noopener" data-cname="Pollinous Core" data-normal="https://spire-codex.com/static/images/relics/pollinous_core.webp" data-desc="Every [blue]4[/blue] turns, draw [blue]2[/blue] additional cards.">
-    <img src="https://spire-codex.com/static/images/relics/pollinous_core.webp" alt="Pollinous Core" loading="lazy" decoding="async" width="64" height="64"/>
-  </a>
-  <div>
-    <h3><a href="https://spire-codex.com/relics/pollinous-core" target="_blank" rel="noopener">Pollinous Core</a></h3>
-    <p class="line">Every [blue]4[/blue] turns, draw [blue]2[/blue] additional cards.</p>
-    <p class="sub">Lift +12.6 · Win 55.5%</p>
+    <p class="sub">Lift +15.3 · Win 77.4%</p>
   </div>
 </article>
 
@@ -420,7 +427,7 @@ Discard 1 card."
   <div>
     <h3><a href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener">Sai</a></h3>
     <p class="line">At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].</p>
-    <p class="sub">Lift +12.3 · Win 72.8%</p>
+    <p class="sub">Lift +10.8 · Win 71.7%</p>
   </div>
 </article>
 
@@ -431,7 +438,29 @@ Discard 1 card."
   <div>
     <h3><a href="https://spire-codex.com/relics/history-course" target="_blank" rel="noopener">History Course</a></h3>
     <p class="line">At the start of your turn, play a copy of your last played Attack.</p>
-    <p class="sub">Lift +11.9 · Win 78.9%</p>
+    <p class="sub">Lift +10.7 · Win 77.3%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/pollinous-core" target="_blank" rel="noopener" data-cname="Pollinous Core" data-normal="https://spire-codex.com/static/images/relics/pollinous_core.webp" data-desc="Every [blue]4[/blue] turns, draw [blue]2[/blue] additional cards.">
+    <img src="https://spire-codex.com/static/images/relics/pollinous_core.webp" alt="Pollinous Core" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/pollinous-core" target="_blank" rel="noopener">Pollinous Core</a></h3>
+    <p class="line">Every [blue]4[/blue] turns, draw [blue]2[/blue] additional cards.</p>
+    <p class="sub">Lift +10.7 · Win 53.3%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/shuriken" target="_blank" rel="noopener" data-cname="Shuriken" data-normal="https://spire-codex.com/static/images/relics/shuriken.webp" data-desc="Every time you play [blue]3[/blue] Attacks in a single turn, gain [blue]1[/blue] [gold]Strength[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/shuriken.webp" alt="Shuriken" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/shuriken" target="_blank" rel="noopener">Shuriken</a></h3>
+    <p class="line">Every time you play [blue]3[/blue] Attacks in a single turn, gain [blue]1[/blue] [gold]Strength[/gold].</p>
+    <p class="sub">Lift +10.6 · Win 54.7%</p>
   </div>
 </article>
 
@@ -442,46 +471,7 @@ Discard 1 card."
   <div>
     <h3><a href="https://spire-codex.com/relics/wongos-mystery-ticket" target="_blank" rel="noopener">Wongo&#x27;s Mystery Ticket</a></h3>
     <p class="line">Receive [blue]3[/blue] random [gold]Relics[/gold] after [blue]5[/blue] combats.</p>
-    <p class="sub">Lift +11.7 · Win 55.0%</p>
-  </div>
-</article>
-
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/helical-dart" target="_blank" rel="noopener" data-cname="Helical Dart" data-normal="https://spire-codex.com/static/images/relics/helical_dart.webp" data-desc="Whenever you play a [gold]Shiv[/gold], gain [blue]1[/blue] [gold]Dexterity[/gold] this turn.">
-    <img src="https://spire-codex.com/static/images/relics/helical_dart.webp" alt="Helical Dart" loading="lazy" decoding="async" width="64" height="64"/>
-  </a>
-  <div>
-    <h3><a href="https://spire-codex.com/relics/helical-dart" target="_blank" rel="noopener">Helical Dart</a></h3>
-    <p class="line">Whenever you play a [gold]Shiv[/gold], gain [blue]1[/blue] [gold]Dexterity[/gold] this turn.</p>
-    <p class="sub">Lift +9.8 · Win 56.9%</p>
-  </div>
-</article>
-
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/paper-krane" target="_blank" rel="noopener" data-cname="Paper Krane" data-normal="https://spire-codex.com/static/images/relics/paper_krane.webp" data-desc="Enemies with [gold]Weak[/gold] deal [blue]40%[/blue] less damage to you rather than [blue]25%[/blue].">
-    <img src="https://spire-codex.com/static/images/relics/paper_krane.webp" alt="Paper Krane" loading="lazy" decoding="async" width="64" height="64"/>
-  </a>
-  <div>
-    <h3><a href="https://spire-codex.com/relics/paper-krane" target="_blank" rel="noopener">Paper Krane</a></h3>
-    <p class="line">Enemies with [gold]Weak[/gold] deal [blue]40%[/blue] less damage to you rather than [blue]25%[/blue].</p>
-    <p class="sub">Lift +8.6 · Win 55.3%</p>
-  </div>
-</article>
-</div>
-  </section>
-
-  <section class="beat" id="boss-relics">
-    <h2 class="reveal">Boss relic picks</h2>
-    <p class="line reveal">Ancient relics with the highest Lift for this character. These are the main boss-relic style options.</p>
-    <div class="relic-list reveal">
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener" data-cname="Sai" data-normal="https://spire-codex.com/static/images/relics/sai.webp" data-desc="At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].">
-    <img src="https://spire-codex.com/static/images/relics/sai.webp" alt="Sai" loading="lazy" decoding="async" width="64" height="64"/>
-  </a>
-  <div>
-    <h3><a href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener">Sai</a></h3>
-    <p class="line">At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].</p>
-    <p class="sub">Lift +12.3 · Win 72.8%</p>
+    <p class="sub">Lift +9.1 · Win 51.8%</p>
   </div>
 </article>
 
@@ -492,40 +482,68 @@ Discard 1 card."
   <div>
     <h3><a href="https://spire-codex.com/relics/iron-club" target="_blank" rel="noopener">Iron Club</a></h3>
     <p class="line">Every [blue]4[/blue] cards you play, draw [blue]1[/blue] card.</p>
-    <p class="sub">Lift +8.4 · Win 69.8%</p>
+    <p class="sub">Lift +7.8 · Win 69.6%</p>
   </div>
 </article>
 
 <article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/seal-of-gold" target="_blank" rel="noopener" data-cname="Seal of Gold" data-normal="https://spire-codex.com/static/images/relics/seal_of_gold.webp" data-desc="At the start of your turn, spend [blue]3[/blue] [gold]Gold[/gold] to gain [energy:1].">
-    <img src="https://spire-codex.com/static/images/relics/seal_of_gold.webp" alt="Seal of Gold" loading="lazy" decoding="async" width="64" height="64"/>
+  <a class="relic-art" href="https://spire-codex.com/relics/fiddle" target="_blank" rel="noopener" data-cname="Fiddle" data-normal="https://spire-codex.com/static/images/relics/fiddle.webp" data-desc="At the start of each turn, draw [blue]2[/blue] additional cards. You may not draw cards during your turn.">
+    <img src="https://spire-codex.com/static/images/relics/fiddle.webp" alt="Fiddle" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
-    <h3><a href="https://spire-codex.com/relics/seal-of-gold" target="_blank" rel="noopener">Seal of Gold</a></h3>
-    <p class="line">At the start of your turn, spend [blue]3[/blue] [gold]Gold[/gold] to gain [energy:1].</p>
-    <p class="sub">Lift +8.4 · Win 46.1%</p>
+    <h3><a href="https://spire-codex.com/relics/fiddle" target="_blank" rel="noopener">Fiddle</a></h3>
+    <p class="line">At the start of each turn, draw [blue]2[/blue] additional cards. You may not draw cards during your turn.</p>
+    <p class="sub">Lift +6.9 · Win 67.2%</p>
+  </div>
+</article>
+</div>
+  </section>
+
+  <section class="beat" id="boss-relics-all_asc">
+    <h3 class="reveal section-sub">Boss relic picks</h3>
+    <p class="line reveal">Ancient relics with the highest Lift for this character in this Ascension view.</p>
+    <div class="relic-list reveal">
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener" data-cname="Sai" data-normal="https://spire-codex.com/static/images/relics/sai.webp" data-desc="At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/sai.webp" alt="Sai" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener">Sai</a></h3>
+    <p class="line">At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].</p>
+    <p class="sub">Lift +10.8 · Win 71.7%</p>
   </div>
 </article>
 
 <article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/very-hot-cocoa" target="_blank" rel="noopener" data-cname="Very Hot Cocoa" data-normal="https://spire-codex.com/static/images/relics/very_hot_cocoa.webp" data-desc="Start each combat with an additional [blue][energy:4][/blue].">
-    <img src="https://spire-codex.com/static/images/relics/very_hot_cocoa.webp" alt="Very Hot Cocoa" loading="lazy" decoding="async" width="64" height="64"/>
+  <a class="relic-art" href="https://spire-codex.com/relics/iron-club" target="_blank" rel="noopener" data-cname="Iron Club" data-normal="https://spire-codex.com/static/images/relics/iron_club.webp" data-desc="Every [blue]4[/blue] cards you play, draw [blue]1[/blue] card.">
+    <img src="https://spire-codex.com/static/images/relics/iron_club.webp" alt="Iron Club" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
-    <h3><a href="https://spire-codex.com/relics/very-hot-cocoa" target="_blank" rel="noopener">Very Hot Cocoa</a></h3>
-    <p class="line">Start each combat with an additional [blue][energy:4][/blue].</p>
-    <p class="sub">Lift +8.3 · Win 44.0%</p>
+    <h3><a href="https://spire-codex.com/relics/iron-club" target="_blank" rel="noopener">Iron Club</a></h3>
+    <p class="line">Every [blue]4[/blue] cards you play, draw [blue]1[/blue] card.</p>
+    <p class="sub">Lift +7.8 · Win 69.6%</p>
   </div>
 </article>
 
 <article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/looming-fruit" target="_blank" rel="noopener" data-cname="Looming Fruit" data-normal="https://spire-codex.com/static/images/relics/looming_fruit.webp" data-desc="Upon pickup, raise your Max HP by [blue]31[/blue].">
-    <img src="https://spire-codex.com/static/images/relics/looming_fruit.webp" alt="Looming Fruit" loading="lazy" decoding="async" width="64" height="64"/>
+  <a class="relic-art" href="https://spire-codex.com/relics/fiddle" target="_blank" rel="noopener" data-cname="Fiddle" data-normal="https://spire-codex.com/static/images/relics/fiddle.webp" data-desc="At the start of each turn, draw [blue]2[/blue] additional cards. You may not draw cards during your turn.">
+    <img src="https://spire-codex.com/static/images/relics/fiddle.webp" alt="Fiddle" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
-    <h3><a href="https://spire-codex.com/relics/looming-fruit" target="_blank" rel="noopener">Looming Fruit</a></h3>
-    <p class="line">Upon pickup, raise your Max HP by [blue]31[/blue].</p>
-    <p class="sub">Lift +7.4 · Win 67.4%</p>
+    <h3><a href="https://spire-codex.com/relics/fiddle" target="_blank" rel="noopener">Fiddle</a></h3>
+    <p class="line">At the start of each turn, draw [blue]2[/blue] additional cards. You may not draw cards during your turn.</p>
+    <p class="sub">Lift +6.9 · Win 67.2%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/toasty-mittens" target="_blank" rel="noopener" data-cname="Toasty Mittens" data-normal="https://spire-codex.com/static/images/relics/toasty_mittens.webp" data-desc="At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/toasty_mittens.webp" alt="Toasty Mittens" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/toasty-mittens" target="_blank" rel="noopener">Toasty Mittens</a></h3>
+    <p class="line">At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].</p>
+    <p class="sub">Lift +6.5 · Win 44.2%</p>
   </div>
 </article>
 
@@ -536,126 +554,715 @@ Discard 1 card."
   <div>
     <h3><a href="https://spire-codex.com/relics/massive-scroll" target="_blank" rel="noopener">Massive Scroll</a></h3>
     <p class="line">Upon pickup, choose [blue]1[/blue] of [blue]3[/blue] [gold]Multiplayer Cards[/gold] to add to your [gold]Deck[/gold].</p>
-    <p class="sub">Lift +7.2 · Win 34.6%</p>
+    <p class="sub">Lift +6.2 · Win 33.3%</p>
   </div>
 </article>
 
 <article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/prismatic-gem" target="_blank" rel="noopener" data-cname="Prismatic Gem" data-normal="https://spire-codex.com/static/images/relics/prismatic_gem.webp" data-desc="Gain [energy:1] at the start of each turn. Card rewards now contain cards from other colors.">
-    <img src="https://spire-codex.com/static/images/relics/prismatic_gem.webp" alt="Prismatic Gem" loading="lazy" decoding="async" width="64" height="64"/>
+  <a class="relic-art" href="https://spire-codex.com/relics/seal-of-gold" target="_blank" rel="noopener" data-cname="Seal of Gold" data-normal="https://spire-codex.com/static/images/relics/seal_of_gold.webp" data-desc="At the start of your turn, spend [blue]3[/blue] [gold]Gold[/gold] to gain [energy:1].">
+    <img src="https://spire-codex.com/static/images/relics/seal_of_gold.webp" alt="Seal of Gold" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
-    <h3><a href="https://spire-codex.com/relics/prismatic-gem" target="_blank" rel="noopener">Prismatic Gem</a></h3>
-    <p class="line">Gain [energy:1] at the start of each turn. Card rewards now contain cards from other colors.</p>
-    <p class="sub">Lift +6.9 · Win 43.2%</p>
+    <h3><a href="https://spire-codex.com/relics/seal-of-gold" target="_blank" rel="noopener">Seal of Gold</a></h3>
+    <p class="line">At the start of your turn, spend [blue]3[/blue] [gold]Gold[/gold] to gain [energy:1].</p>
+    <p class="sub">Lift +6.0 · Win 43.5%</p>
   </div>
 </article>
 
 <article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/toy-box" target="_blank" rel="noopener" data-cname="Toy Box" data-normal="https://spire-codex.com/static/images/relics/toy_box.webp" data-desc="Upon pickup, obtain [blue]5[/blue] [gold]Wax Relics[/gold]. Every [blue]3[/blue] combats, your left-most [gold]Wax Relic[/gold] will melt away.">
-    <img src="https://spire-codex.com/static/images/relics/toy_box.webp" alt="Toy Box" loading="lazy" decoding="async" width="64" height="64"/>
+  <a class="relic-art" href="https://spire-codex.com/relics/very-hot-cocoa" target="_blank" rel="noopener" data-cname="Very Hot Cocoa" data-normal="https://spire-codex.com/static/images/relics/very_hot_cocoa.webp" data-desc="Start each combat with an additional [blue][energy:4][/blue].">
+    <img src="https://spire-codex.com/static/images/relics/very_hot_cocoa.webp" alt="Very Hot Cocoa" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
-    <h3><a href="https://spire-codex.com/relics/toy-box" target="_blank" rel="noopener">Toy Box</a></h3>
-    <p class="line">Upon pickup, obtain [blue]5[/blue] [gold]Wax Relics[/gold]. Every [blue]3[/blue] combats, your left-most [gold]Wax Relic[/gold] will melt away.</p>
-    <p class="sub">Lift +6.4 · Win 43.3%</p>
+    <h3><a href="https://spire-codex.com/relics/very-hot-cocoa" target="_blank" rel="noopener">Very Hot Cocoa</a></h3>
+    <p class="line">Start each combat with an additional [blue][energy:4][/blue].</p>
+    <p class="sub">Lift +5.1 · Win 40.8%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/pandoras-box" target="_blank" rel="noopener" data-cname="Pandora&#x27;s Box" data-normal="https://spire-codex.com/static/images/relics/pandoras_box.webp" data-desc="[gold]Transform[/gold] ALL [gold]Strikes[/gold] and [gold]Defends[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/pandoras_box.webp" alt="Pandora&#x27;s Box" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/pandoras-box" target="_blank" rel="noopener">Pandora&#x27;s Box</a></h3>
+    <p class="line">[gold]Transform[/gold] ALL [gold]Strikes[/gold] and [gold]Defends[/gold].</p>
+    <p class="sub">Lift +4.0 · Win 45.8%</p>
   </div>
 </article>
 </div>
   </section>
 
-  <section class="beat" id="upgrades">
-    <h2 class="reveal">Upgrade priorities</h2>
-    <p class="line reveal">Character-color cards with the highest smith Elo at Ascension 10.</p>
+  <section class="beat" id="upgrades-all_asc">
+    <h3 class="reveal section-sub">Upgrade priorities</h3>
+    <p class="line reveal">Character-color cards with the highest smith Elo. Upgrade bracket <code>standard</code> (version parts unsupported by Spire Codex).</p>
     <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
-   data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
-   data-stats="Win 53.9%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Flanking</span>
-  <span class="sub">Win 53.9%</span>
+<a class="card-tilt" href="https://spire-codex.com/cards/master-planner" target="_blank" rel="noopener"
+   data-cname="Master Planner" data-normal="https://cdn.spire-codex.com/cards-full/stable/master_planner.webp" data-desc="When you play a Skill, it gains [gold]Sly[/gold]."
+   data-stats="Smith Elo 1883 · Win 53.9%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/master_planner.webp" alt="Master Planner" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Master Planner</span>
+  <span class="sub">Smith Elo 1883 · Win 53.9%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/tracking" target="_blank" rel="noopener"
    data-cname="Tracking" data-normal="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" data-desc="[gold]Weak[/gold] enemies take 50% more damage from Attacks."
-   data-stats="Win 52.6%">
+   data-stats="Smith Elo 1878 · Win 63.5%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" alt="Tracking" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Tracking</span>
-  <span class="sub">Win 52.6%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/master-planner" target="_blank" rel="noopener"
-   data-cname="Master Planner" data-normal="https://cdn.spire-codex.com/cards-full/stable/master_planner.webp" data-desc="When you play a Skill, it gains [gold]Sly[/gold]."
-   data-stats="Win 43.5%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/master_planner.webp" alt="Master Planner" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Master Planner</span>
-  <span class="sub">Win 43.5%</span>
+  <span class="sub">Smith Elo 1878 · Win 63.5%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
    data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
-   data-stats="Win 55.0%">
+   data-stats="Smith Elo 1864 · Win 65.7%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Afterimage</span>
-  <span class="sub">Win 55.0%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
-   data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
-   data-stats="Win 58.6%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Sneaky</span>
-  <span class="sub">Win 58.6%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/envenom" target="_blank" rel="noopener"
-   data-cname="Envenom" data-normal="https://cdn.spire-codex.com/cards-full/stable/envenom.webp" data-desc="Whenever an Attack deals unblocked damage, apply 1 [gold]Poison[/gold]."
-   data-stats="Win 45.2%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/envenom.webp" alt="Envenom" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Envenom</span>
-  <span class="sub">Win 45.2%</span>
-</a>
-</div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/shadowmeld" target="_blank" rel="noopener"
-   data-cname="Shadowmeld" data-normal="https://cdn.spire-codex.com/cards-full/stable/shadowmeld.webp" data-desc="Double your [gold]Block[/gold] gain this turn."
-   data-stats="Win 49.7%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/shadowmeld.webp" alt="Shadowmeld" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Shadowmeld</span>
-  <span class="sub">Win 49.7%</span>
+  <span class="sub">Smith Elo 1864 · Win 65.7%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/accelerant" target="_blank" rel="noopener"
    data-cname="Accelerant" data-normal="https://cdn.spire-codex.com/cards-full/stable/accelerant.webp" data-desc="[gold]Poison[/gold] is triggered 1 additional time."
-   data-stats="Win 52.6%">
+   data-stats="Smith Elo 1850 · Win 60.8%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/accelerant.webp" alt="Accelerant" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Accelerant</span>
-  <span class="sub">Win 52.6%</span>
+  <span class="sub">Smith Elo 1850 · Win 60.8%</span>
 </a>
 </div><div class="tile">
-<a class="card-tilt" href="https://spire-codex.com/cards/well-laid-plans" target="_blank" rel="noopener"
-   data-cname="Well-Laid Plans" data-normal="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold]."
-   data-stats="Win 59.1%">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" alt="Well-Laid Plans" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Well-Laid Plans</span>
-  <span class="sub">Win 59.1%</span>
+<a class="card-tilt" href="https://spire-codex.com/cards/knife-trap" target="_blank" rel="noopener"
+   data-cname="Knife Trap" data-normal="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" data-desc="Play every [gold]Shiv[/gold] in your [gold]Exhaust Pile[/gold] on the enemy."
+   data-stats="Smith Elo 1839 · Win 67.9%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" alt="Knife Trap" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Knife Trap</span>
+  <span class="sub">Smith Elo 1839 · Win 67.9%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
+   data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
+   data-stats="Smith Elo 1838 · Win 66.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Flanking</span>
+  <span class="sub">Smith Elo 1838 · Win 66.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/envenom" target="_blank" rel="noopener"
+   data-cname="Envenom" data-normal="https://cdn.spire-codex.com/cards-full/stable/envenom.webp" data-desc="Whenever an Attack deals unblocked damage, apply 1 [gold]Poison[/gold]."
+   data-stats="Smith Elo 1832 · Win 58.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/envenom.webp" alt="Envenom" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Envenom</span>
+  <span class="sub">Smith Elo 1832 · Win 58.3%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
+   data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
+   data-stats="Smith Elo 1819 · Win 71.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Sneaky</span>
+  <span class="sub">Smith Elo 1819 · Win 71.4%</span>
 </a>
 </div><div class="tile">
 <a class="card-tilt" href="https://spire-codex.com/cards/nightmare" target="_blank" rel="noopener"
    data-cname="Nightmare" data-normal="https://cdn.spire-codex.com/cards-full/stable/nightmare.webp" data-desc="Choose a card.
 Next turn, add 3 copies of that card into your [gold]Hand[/gold]."
-   data-stats="Win 51.6%">
+   data-stats="Smith Elo 1805 · Win 58.6%">
   <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/nightmare.webp" alt="Nightmare" loading="lazy" decoding="async" width="244" height="340"/></span>
   <span class="cap">Nightmare</span>
-  <span class="sub">Win 51.6%</span>
+  <span class="sub">Smith Elo 1805 · Win 58.6%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/accuracy" target="_blank" rel="noopener"
+   data-cname="Accuracy" data-normal="https://cdn.spire-codex.com/cards-full/stable/accuracy.webp" data-desc="[gold]Shivs[/gold] deal 4 additional damage."
+   data-stats="Smith Elo 1789 · Win 58.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/accuracy.webp" alt="Accuracy" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Accuracy</span>
+  <span class="sub">Smith Elo 1789 · Win 58.2%</span>
 </a>
 </div></div></div>
+  </section>
+
+</div>
+
+<div class="ascension-panel" role="tabpanel" id="panel-a10"
+     aria-labelledby="tab-a10"
+     data-ascension-panel="a10"
+     hidden>
+  <p class="scope-note">Standard mode, Ascension 10 only, across all builds. Spire Codex exposes A10 as its only Ascension metrics key (no A0 through A9 card or relic brackets).</p>
+  <p class="scope-meta">Sample: 229340 The Silent seats · card bracket <code>standard:a10</code> · baseline win rate 27.9%</p>
+  
+  <section class="beat" id="drafting-a10">
+    <h3 class="reveal section-sub">Card drafting priorities</h3>
+    <p class="line reveal">Positive-Lift cards for The Silent with the highest pick rate in each act. Bracket <code>standard:a10</code>.</p>
+    <div class="cheat-punch reveal">
+      <div class="hit"><h3>Act 1</h3><ul><li><strong>Adrenaline</strong> (Lift +9.5, Act pick 65.3%)</li><li><strong>Afterimage</strong> (Lift +11.9, Act pick 63.7%)</li><li><strong>Footwork</strong> (Lift +4.2, Act pick 58.3%)</li><li><strong>Hidden Daggers</strong> (Lift +3.4, Act pick 54.1%)</li><li><strong>Blade of Ink</strong> (Lift +8.8, Act pick 49.9%)</li><li><strong>Abrasive</strong> (Lift +5.1, Act pick 49.0%)</li><li><strong>Acrobatics</strong> (Lift +3.8, Act pick 48.1%)</li><li><strong>Expose</strong> (Lift +4.2, Act pick 48.0%)</li></ul></div>
+      <div class="hit"><h3>Act 2</h3><ul><li><strong>Adrenaline</strong> (Lift +9.5, Act pick 69.2%)</li><li><strong>Afterimage</strong> (Lift +11.9, Act pick 66.0%)</li><li><strong>Footwork</strong> (Lift +4.2, Act pick 52.0%)</li><li><strong>Acrobatics</strong> (Lift +3.8, Act pick 49.9%)</li><li><strong>Calculated Gamble</strong> (Lift +4.7, Act pick 46.9%)</li><li><strong>Escape Plan</strong> (Lift +2.8, Act pick 46.6%)</li><li><strong>Tools of the Trade</strong> (Lift +8.9, Act pick 45.9%)</li><li><strong>Expose</strong> (Lift +4.2, Act pick 45.1%)</li></ul></div>
+      <div class="hit"><h3>Act 3+</h3><ul><li><strong>Adrenaline</strong> (Lift +9.5, Act pick 71.6%)</li><li><strong>Afterimage</strong> (Lift +11.9, Act pick 67.9%)</li><li><strong>Calculated Gamble</strong> (Lift +4.7, Act pick 47.1%)</li><li><strong>Tools of the Trade</strong> (Lift +8.9, Act pick 46.7%)</li><li><strong>Abrasive</strong> (Lift +5.1, Act pick 46.5%)</li><li><strong>Acrobatics</strong> (Lift +3.8, Act pick 45.2%)</li><li><strong>Footwork</strong> (Lift +4.2, Act pick 44.5%)</li><li><strong>Sneaky</strong> (Lift +12.9, Act pick 44.1%)</li></ul></div>
+    </div>
+  </section>
+
+  <section class="beat" id="top-lift-a10">
+    <h3 class="reveal section-sub">Top cards by Lift</h3>
+    <p class="line reveal">Character-color cards with the highest Lift in bracket <code>standard:a10</code>. Tap or click a card for details.</p>
+    <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/blade-symphony" target="_blank" rel="noopener"
+   data-cname="Blade Symphony" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" data-desc="Add 2 [gold]Shivs[/gold] to ALL players&#x27; [gold]Hands[/gold]."
+   data-stats="Lift +18.5 · Win 50.8% · Pick 29.5%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" alt="Blade Symphony" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Blade Symphony</span>
+  <span class="sub">Lift +18.5 · Win 50.8% · Pick 29.5%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
+   data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
+   data-stats="Lift +12.9 · Win 46.1% · Pick 38.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Sneaky</span>
+  <span class="sub">Lift +12.9 · Win 46.1% · Pick 38.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
+   data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
+   data-stats="Lift +11.9 · Win 44.4% · Pick 64.8%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Afterimage</span>
+  <span class="sub">Lift +11.9 · Win 44.4% · Pick 64.8%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
+   data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
+   data-stats="Lift +11.5 · Win 43.6% · Pick 35.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Flanking</span>
+  <span class="sub">Lift +11.5 · Win 43.6% · Pick 35.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/malaise" target="_blank" rel="noopener"
+   data-cname="Malaise" data-normal="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" data-desc="Enemy loses X [gold]Strength[/gold]. Apply X [gold]Weak[/gold]."
+   data-stats="Lift +10.8 · Win 44.2% · Pick 28.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" alt="Malaise" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Malaise</span>
+  <span class="sub">Lift +10.8 · Win 44.2% · Pick 28.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/knife-trap" target="_blank" rel="noopener"
+   data-cname="Knife Trap" data-normal="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" data-desc="Play every [gold]Shiv[/gold] in your [gold]Exhaust Pile[/gold] on the enemy."
+   data-stats="Lift +10.6 · Win 42.3% · Pick 42.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" alt="Knife Trap" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Knife Trap</span>
+  <span class="sub">Lift +10.6 · Win 42.3% · Pick 42.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/concoct" target="_blank" rel="noopener"
+   data-cname="Concoct" data-normal="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" data-desc="Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 [gold]Poison[/gold]."
+   data-stats="Lift +10.6 · Win 42.0% · Pick 29.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" alt="Concoct" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Concoct</span>
+  <span class="sub">Lift +10.6 · Win 42.0% · Pick 29.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/adrenaline" target="_blank" rel="noopener"
+   data-cname="Adrenaline" data-normal="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" data-desc="Gain [energy:1].
+Draw 2 cards."
+   data-stats="Lift +9.5 · Win 41.9% · Pick 67.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" alt="Adrenaline" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Adrenaline</span>
+  <span class="sub">Lift +9.5 · Win 41.9% · Pick 67.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/tools-of-the-trade" target="_blank" rel="noopener"
+   data-cname="Tools of the Trade" data-normal="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" data-desc="At the start of your turn, draw 1 card and discard 1 card."
+   data-stats="Lift +8.9 · Win 41.6% · Pick 46.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" alt="Tools of the Trade" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Tools of the Trade</span>
+  <span class="sub">Lift +8.9 · Win 41.6% · Pick 46.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/blade-of-ink" target="_blank" rel="noopener"
+   data-cname="Blade of Ink" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" data-desc="Add 2 [purple]Inky[/purple] [gold]Shivs[/gold] into your [gold]Hand[/gold]."
+   data-stats="Lift +8.8 · Win 40.0% · Pick 46.0%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" alt="Blade of Ink" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Blade of Ink</span>
+  <span class="sub">Lift +8.8 · Win 40.0% · Pick 46.0%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/well-laid-plans" target="_blank" rel="noopener"
+   data-cname="Well-Laid Plans" data-normal="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold]."
+   data-stats="Lift +8.3 · Win 40.8% · Pick 36.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" alt="Well-Laid Plans" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Well-Laid Plans</span>
+  <span class="sub">Lift +8.3 · Win 40.8% · Pick 36.3%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/tracking" target="_blank" rel="noopener"
+   data-cname="Tracking" data-normal="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" data-desc="[gold]Weak[/gold] enemies take 50% more damage from Attacks."
+   data-stats="Lift +7.6 · Win 39.7% · Pick 37.9%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" alt="Tracking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Tracking</span>
+  <span class="sub">Lift +7.6 · Win 39.7% · Pick 37.9%</span>
+</a>
+</div></div></div>
+  </section>
+
+  <section class="beat" id="top-wr-a10">
+    <h3 class="reveal section-sub">Top cards by Win%</h3>
+    <p class="line reveal">Character-color cards with the highest win rate in the same sample.</p>
+    <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/blade-symphony" target="_blank" rel="noopener"
+   data-cname="Blade Symphony" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" data-desc="Add 2 [gold]Shivs[/gold] to ALL players&#x27; [gold]Hands[/gold]."
+   data-stats="Lift +18.5 · Win 50.8% · Pick 29.5%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_symphony.webp" alt="Blade Symphony" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Blade Symphony</span>
+  <span class="sub">Lift +18.5 · Win 50.8% · Pick 29.5%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
+   data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
+   data-stats="Lift +12.9 · Win 46.1% · Pick 38.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Sneaky</span>
+  <span class="sub">Lift +12.9 · Win 46.1% · Pick 38.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
+   data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
+   data-stats="Lift +11.9 · Win 44.4% · Pick 64.8%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Afterimage</span>
+  <span class="sub">Lift +11.9 · Win 44.4% · Pick 64.8%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/malaise" target="_blank" rel="noopener"
+   data-cname="Malaise" data-normal="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" data-desc="Enemy loses X [gold]Strength[/gold]. Apply X [gold]Weak[/gold]."
+   data-stats="Lift +10.8 · Win 44.2% · Pick 28.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/malaise.webp" alt="Malaise" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Malaise</span>
+  <span class="sub">Lift +10.8 · Win 44.2% · Pick 28.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
+   data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
+   data-stats="Lift +11.5 · Win 43.6% · Pick 35.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Flanking</span>
+  <span class="sub">Lift +11.5 · Win 43.6% · Pick 35.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/knife-trap" target="_blank" rel="noopener"
+   data-cname="Knife Trap" data-normal="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" data-desc="Play every [gold]Shiv[/gold] in your [gold]Exhaust Pile[/gold] on the enemy."
+   data-stats="Lift +10.6 · Win 42.3% · Pick 42.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/knife_trap.webp" alt="Knife Trap" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Knife Trap</span>
+  <span class="sub">Lift +10.6 · Win 42.3% · Pick 42.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/concoct" target="_blank" rel="noopener"
+   data-cname="Concoct" data-normal="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" data-desc="Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 [gold]Poison[/gold]."
+   data-stats="Lift +10.6 · Win 42.0% · Pick 29.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/concoct.webp" alt="Concoct" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Concoct</span>
+  <span class="sub">Lift +10.6 · Win 42.0% · Pick 29.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/adrenaline" target="_blank" rel="noopener"
+   data-cname="Adrenaline" data-normal="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" data-desc="Gain [energy:1].
+Draw 2 cards."
+   data-stats="Lift +9.5 · Win 41.9% · Pick 67.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/adrenaline.webp" alt="Adrenaline" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Adrenaline</span>
+  <span class="sub">Lift +9.5 · Win 41.9% · Pick 67.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/tools-of-the-trade" target="_blank" rel="noopener"
+   data-cname="Tools of the Trade" data-normal="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" data-desc="At the start of your turn, draw 1 card and discard 1 card."
+   data-stats="Lift +8.9 · Win 41.6% · Pick 46.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tools_of_the_trade.webp" alt="Tools of the Trade" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Tools of the Trade</span>
+  <span class="sub">Lift +8.9 · Win 41.6% · Pick 46.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/well-laid-plans" target="_blank" rel="noopener"
+   data-cname="Well-Laid Plans" data-normal="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold]."
+   data-stats="Lift +8.3 · Win 40.8% · Pick 36.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" alt="Well-Laid Plans" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Well-Laid Plans</span>
+  <span class="sub">Lift +8.3 · Win 40.8% · Pick 36.3%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/blade-of-ink" target="_blank" rel="noopener"
+   data-cname="Blade of Ink" data-normal="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" data-desc="Add 2 [purple]Inky[/purple] [gold]Shivs[/gold] into your [gold]Hand[/gold]."
+   data-stats="Lift +8.8 · Win 40.0% · Pick 46.0%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blade_of_ink.webp" alt="Blade of Ink" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Blade of Ink</span>
+  <span class="sub">Lift +8.8 · Win 40.0% · Pick 46.0%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/tracking" target="_blank" rel="noopener"
+   data-cname="Tracking" data-normal="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" data-desc="[gold]Weak[/gold] enemies take 50% more damage from Attacks."
+   data-stats="Lift +7.6 · Win 39.7% · Pick 37.9%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" alt="Tracking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Tracking</span>
+  <span class="sub">Lift +7.6 · Win 39.7% · Pick 37.9%</span>
+</a>
+</div></div></div>
+  </section>
+
+  <section class="beat" id="traps-a10">
+    <h3 class="reveal section-sub">Trap cards to skip</h3>
+    <p class="line reveal">Often picked character cards with low or negative Lift in this sample.</p>
+    <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/echoing-slash" target="_blank" rel="noopener"
+   data-cname="Echoing Slash" data-normal="https://cdn.spire-codex.com/cards-full/stable/echoing_slash.webp" data-desc="Deal 10 damage to ALL enemies.
+Repeat this effect for each enemy killed."
+   data-stats="Lift -2.3 · Win 21.8% · Pick 17.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/echoing_slash.webp" alt="Echoing Slash" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Echoing Slash</span>
+  <span class="sub">Lift -2.3 · Win 21.8% · Pick 17.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/hand-trick" target="_blank" rel="noopener"
+   data-cname="Hand Trick" data-normal="https://cdn.spire-codex.com/cards-full/stable/hand_trick.webp" data-desc="Gain 7 [gold]Block[/gold].
+Add [gold]Sly[/gold] to a Skill in your [gold]Hand[/gold] this turn."
+   data-stats="Lift -2.3 · Win 26.1% · Pick 17.2%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/hand_trick.webp" alt="Hand Trick" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Hand Trick</span>
+  <span class="sub">Lift -2.3 · Win 26.1% · Pick 17.2%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/dash" target="_blank" rel="noopener"
+   data-cname="Dash" data-normal="https://cdn.spire-codex.com/cards-full/stable/dash.webp" data-desc="Gain 10 [gold]Block[/gold].
+Deal 10 damage."
+   data-stats="Lift -1.8 · Win 23.2% · Pick 16.5%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/dash.webp" alt="Dash" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Dash</span>
+  <span class="sub">Lift -1.8 · Win 23.2% · Pick 16.5%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/backstab" target="_blank" rel="noopener"
+   data-cname="Backstab" data-normal="https://cdn.spire-codex.com/cards-full/stable/backstab.webp" data-desc="Deal 11 damage."
+   data-stats="Lift -1.5 · Win 22.9% · Pick 21.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/backstab.webp" alt="Backstab" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Backstab</span>
+  <span class="sub">Lift -1.5 · Win 22.9% · Pick 21.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/outbreak" target="_blank" rel="noopener"
+   data-cname="Outbreak" data-normal="https://cdn.spire-codex.com/cards-full/stable/outbreak.webp" data-desc="Apply 9 [gold]Poison[/gold] to ALL enemies.
+[gold]Poison[/gold] triggers immediately."
+   data-stats="Lift -1.4 · Win 27.0% · Pick 16.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/outbreak.webp" alt="Outbreak" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Outbreak</span>
+  <span class="sub">Lift -1.4 · Win 27.0% · Pick 16.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/untouchable" target="_blank" rel="noopener"
+   data-cname="Untouchable" data-normal="https://cdn.spire-codex.com/cards-full/stable/untouchable.webp" data-desc="Gain 6 [gold]Block[/gold]."
+   data-stats="Lift -1.4 · Win 26.5% · Pick 15.9%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/untouchable.webp" alt="Untouchable" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Untouchable</span>
+  <span class="sub">Lift -1.4 · Win 26.5% · Pick 15.9%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/haze" target="_blank" rel="noopener"
+   data-cname="Haze" data-normal="https://cdn.spire-codex.com/cards-full/stable/haze.webp" data-desc="Apply 4 [gold]Poison[/gold] and 1 [gold]Weak[/gold] to ALL enemies."
+   data-stats="Lift -1.0 · Win 25.4% · Pick 23.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/haze.webp" alt="Haze" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Haze</span>
+  <span class="sub">Lift -1.0 · Win 25.4% · Pick 23.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/bouncing-flask" target="_blank" rel="noopener"
+   data-cname="Bouncing Flask" data-normal="https://cdn.spire-codex.com/cards-full/stable/bouncing_flask.webp" data-desc="Apply 3 [gold]Poison[/gold] to a random enemy 3 times."
+   data-stats="Lift -0.9 · Win 25.2% · Pick 20.5%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/bouncing_flask.webp" alt="Bouncing Flask" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Bouncing Flask</span>
+  <span class="sub">Lift -0.9 · Win 25.2% · Pick 20.5%</span>
+</a>
+</div></div></div>
+  </section>
+
+  <section class="beat" id="relics-a10">
+    <h3 class="reveal section-sub">Key relics</h3>
+    <p class="line reveal">High-Lift relics in The Silent runs. Bracket <code>standard:a10</code>.</p>
+    <div class="relic-list reveal">
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/history-course" target="_blank" rel="noopener" data-cname="History Course" data-normal="https://spire-codex.com/static/images/relics/history_course.webp" data-desc="At the start of your turn, play a copy of your last played Attack.">
+    <img src="https://spire-codex.com/static/images/relics/history_course.webp" alt="History Course" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/history-course" target="_blank" rel="noopener">History Course</a></h3>
+    <p class="line">At the start of your turn, play a copy of your last played Attack.</p>
+    <p class="sub">Lift +23.5 · Win 77.5%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/sword-of-jade" target="_blank" rel="noopener" data-cname="Sword of Jade" data-normal="https://spire-codex.com/static/images/relics/sword_of_jade.webp" data-desc="Start each combat with [blue]3[/blue] [gold]Strength[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/sword_of_jade.webp" alt="Sword of Jade" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/sword-of-jade" target="_blank" rel="noopener">Sword of Jade</a></h3>
+    <p class="line">Start each combat with [blue]3[/blue] [gold]Strength[/gold].</p>
+    <p class="sub">Lift +18.0 · Win 67.2%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/fake-merchants-rug" target="_blank" rel="noopener" data-cname="The Merchant&#x27;s Rug???" data-normal="https://spire-codex.com/static/images/relics/fake_merchants_rug.webp" data-desc="Poor imitation. Does nothing.">
+    <img src="https://spire-codex.com/static/images/relics/fake_merchants_rug.webp" alt="The Merchant&#x27;s Rug???" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/fake-merchants-rug" target="_blank" rel="noopener">The Merchant&#x27;s Rug???</a></h3>
+    <p class="line">Poor imitation. Does nothing.</p>
+    <p class="sub">Lift +17.8 · Win 64.9%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/pollinous-core" target="_blank" rel="noopener" data-cname="Pollinous Core" data-normal="https://spire-codex.com/static/images/relics/pollinous_core.webp" data-desc="Every [blue]4[/blue] turns, draw [blue]2[/blue] additional cards.">
+    <img src="https://spire-codex.com/static/images/relics/pollinous_core.webp" alt="Pollinous Core" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/pollinous-core" target="_blank" rel="noopener">Pollinous Core</a></h3>
+    <p class="line">Every [blue]4[/blue] turns, draw [blue]2[/blue] additional cards.</p>
+    <p class="sub">Lift +16.7 · Win 52.5%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/runic-pyramid" target="_blank" rel="noopener" data-cname="Runic Pyramid" data-normal="https://spire-codex.com/static/images/relics/runic_pyramid.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/runic_pyramid.webp" alt="Runic Pyramid" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/runic-pyramid" target="_blank" rel="noopener">Runic Pyramid</a></h3>
+    <p class="line">At the end of your turn, you no longer discard your [gold]Hand[/gold].</p>
+    <p class="sub">Lift +16.6 · Win 53.3%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/toasty-mittens" target="_blank" rel="noopener" data-cname="Toasty Mittens" data-normal="https://spire-codex.com/static/images/relics/toasty_mittens.webp" data-desc="At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/toasty_mittens.webp" alt="Toasty Mittens" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/toasty-mittens" target="_blank" rel="noopener">Toasty Mittens</a></h3>
+    <p class="line">At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].</p>
+    <p class="sub">Lift +16.6 · Win 48.7%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/iron-club" target="_blank" rel="noopener" data-cname="Iron Club" data-normal="https://spire-codex.com/static/images/relics/iron_club.webp" data-desc="Every [blue]4[/blue] cards you play, draw [blue]1[/blue] card.">
+    <img src="https://spire-codex.com/static/images/relics/iron_club.webp" alt="Iron Club" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/iron-club" target="_blank" rel="noopener">Iron Club</a></h3>
+    <p class="line">Every [blue]4[/blue] cards you play, draw [blue]1[/blue] card.</p>
+    <p class="sub">Lift +16.4 · Win 68.0%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener" data-cname="Sai" data-normal="https://spire-codex.com/static/images/relics/sai.webp" data-desc="At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/sai.webp" alt="Sai" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener">Sai</a></h3>
+    <p class="line">At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].</p>
+    <p class="sub">Lift +13.1 · Win 63.0%</p>
+  </div>
+</article>
+</div>
+  </section>
+
+  <section class="beat" id="boss-relics-a10">
+    <h3 class="reveal section-sub">Boss relic picks</h3>
+    <p class="line reveal">Ancient relics with the highest Lift for this character in this Ascension view.</p>
+    <div class="relic-list reveal">
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/runic-pyramid" target="_blank" rel="noopener" data-cname="Runic Pyramid" data-normal="https://spire-codex.com/static/images/relics/runic_pyramid.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/runic_pyramid.webp" alt="Runic Pyramid" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/runic-pyramid" target="_blank" rel="noopener">Runic Pyramid</a></h3>
+    <p class="line">At the end of your turn, you no longer discard your [gold]Hand[/gold].</p>
+    <p class="sub">Lift +16.6 · Win 53.3%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/toasty-mittens" target="_blank" rel="noopener" data-cname="Toasty Mittens" data-normal="https://spire-codex.com/static/images/relics/toasty_mittens.webp" data-desc="At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/toasty_mittens.webp" alt="Toasty Mittens" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/toasty-mittens" target="_blank" rel="noopener">Toasty Mittens</a></h3>
+    <p class="line">At the start of your turn, [gold]Exhaust[/gold] [blue]1[/blue] card from your [gold]Hand[/gold] and gain [blue]1[/blue] [gold]Strength[/gold].</p>
+    <p class="sub">Lift +16.6 · Win 48.7%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/iron-club" target="_blank" rel="noopener" data-cname="Iron Club" data-normal="https://spire-codex.com/static/images/relics/iron_club.webp" data-desc="Every [blue]4[/blue] cards you play, draw [blue]1[/blue] card.">
+    <img src="https://spire-codex.com/static/images/relics/iron_club.webp" alt="Iron Club" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/iron-club" target="_blank" rel="noopener">Iron Club</a></h3>
+    <p class="line">Every [blue]4[/blue] cards you play, draw [blue]1[/blue] card.</p>
+    <p class="sub">Lift +16.4 · Win 68.0%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener" data-cname="Sai" data-normal="https://spire-codex.com/static/images/relics/sai.webp" data-desc="At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/sai.webp" alt="Sai" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/sai" target="_blank" rel="noopener">Sai</a></h3>
+    <p class="line">At the start of your turn, gain [blue]7[/blue] [gold]Block[/gold].</p>
+    <p class="sub">Lift +13.1 · Win 63.0%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/storybook" target="_blank" rel="noopener" data-cname="Storybook" data-normal="https://spire-codex.com/static/images/relics/storybook.webp" data-desc="Upon pickup, add [blue]1[/blue] [gold]Brightest Flame[/gold] to your [gold]Deck[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/storybook.webp" alt="Storybook" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/storybook" target="_blank" rel="noopener">Storybook</a></h3>
+    <p class="line">Upon pickup, add [blue]1[/blue] [gold]Brightest Flame[/gold] to your [gold]Deck[/gold].</p>
+    <p class="sub">Lift +11.9 · Win 43.9%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/pumpkin-candle" target="_blank" rel="noopener" data-cname="Pumpkin Candle" data-normal="https://spire-codex.com/static/images/relics/pumpkin_candle.webp" data-desc="Gain [energy:1] at the start of each turn. Extinguishes after [blue]5[/blue] combats. Can be [gold]Kindled[/gold] at [gold]Rest Sites[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/pumpkin_candle.webp" alt="Pumpkin Candle" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/pumpkin-candle" target="_blank" rel="noopener">Pumpkin Candle</a></h3>
+    <p class="line">Gain [energy:1] at the start of each turn. Extinguishes after [blue]5[/blue] combats. Can be [gold]Kindled[/gold] at [gold]Rest Sites[/gold].</p>
+    <p class="sub">Lift +11.2 · Win 41.9%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/pandoras-box" target="_blank" rel="noopener" data-cname="Pandora&#x27;s Box" data-normal="https://spire-codex.com/static/images/relics/pandoras_box.webp" data-desc="[gold]Transform[/gold] ALL [gold]Strikes[/gold] and [gold]Defends[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/pandoras_box.webp" alt="Pandora&#x27;s Box" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/pandoras-box" target="_blank" rel="noopener">Pandora&#x27;s Box</a></h3>
+    <p class="line">[gold]Transform[/gold] ALL [gold]Strikes[/gold] and [gold]Defends[/gold].</p>
+    <p class="sub">Lift +11.0 · Win 45.3%</p>
+  </div>
+</article>
+
+<article class="relic-row">
+  <a class="relic-art" href="https://spire-codex.com/relics/massive-scroll" target="_blank" rel="noopener" data-cname="Massive Scroll" data-normal="https://spire-codex.com/static/images/relics/massive_scroll.webp" data-desc="Upon pickup, choose [blue]1[/blue] of [blue]3[/blue] [gold]Multiplayer Cards[/gold] to add to your [gold]Deck[/gold].">
+    <img src="https://spire-codex.com/static/images/relics/massive_scroll.webp" alt="Massive Scroll" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="https://spire-codex.com/relics/massive-scroll" target="_blank" rel="noopener">Massive Scroll</a></h3>
+    <p class="line">Upon pickup, choose [blue]1[/blue] of [blue]3[/blue] [gold]Multiplayer Cards[/gold] to add to your [gold]Deck[/gold].</p>
+    <p class="sub">Lift +11.0 · Win 32.1%</p>
+  </div>
+</article>
+</div>
+  </section>
+
+  <section class="beat" id="upgrades-a10">
+    <h3 class="reveal section-sub">Upgrade priorities</h3>
+    <p class="line reveal">Character-color cards with the highest smith Elo. Upgrade bracket <code>standard:a10</code> (version parts unsupported by Spire Codex).</p>
+    <div class="reveal"><div class="face-row tilt-scene"><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/flanking" target="_blank" rel="noopener"
+   data-cname="Flanking" data-normal="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" data-desc="The enemy takes double attack damage from other players this turn."
+   data-stats="Smith Elo 1905 · Win 53.6%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/flanking.webp" alt="Flanking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Flanking</span>
+  <span class="sub">Smith Elo 1905 · Win 53.6%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/tracking" target="_blank" rel="noopener"
+   data-cname="Tracking" data-normal="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" data-desc="[gold]Weak[/gold] enemies take 50% more damage from Attacks."
+   data-stats="Smith Elo 1904 · Win 51.7%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/tracking.webp" alt="Tracking" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Tracking</span>
+  <span class="sub">Smith Elo 1904 · Win 51.7%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/master-planner" target="_blank" rel="noopener"
+   data-cname="Master Planner" data-normal="https://cdn.spire-codex.com/cards-full/stable/master_planner.webp" data-desc="When you play a Skill, it gains [gold]Sly[/gold]."
+   data-stats="Smith Elo 1889 · Win 42.4%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/master_planner.webp" alt="Master Planner" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Master Planner</span>
+  <span class="sub">Smith Elo 1889 · Win 42.4%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/afterimage" target="_blank" rel="noopener"
+   data-cname="Afterimage" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" data-desc="Whenever you play a card, gain 1 [gold]Block[/gold]."
+   data-stats="Smith Elo 1857 · Win 54.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterimage.webp" alt="Afterimage" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Afterimage</span>
+  <span class="sub">Smith Elo 1857 · Win 54.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/sneaky" target="_blank" rel="noopener"
+   data-cname="Sneaky" data-normal="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" data-desc="Whenever another player attacks an enemy, gain 1 [gold]Block[/gold]."
+   data-stats="Smith Elo 1856 · Win 57.9%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sneaky.webp" alt="Sneaky" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Sneaky</span>
+  <span class="sub">Smith Elo 1856 · Win 57.9%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/envenom" target="_blank" rel="noopener"
+   data-cname="Envenom" data-normal="https://cdn.spire-codex.com/cards-full/stable/envenom.webp" data-desc="Whenever an Attack deals unblocked damage, apply 1 [gold]Poison[/gold]."
+   data-stats="Smith Elo 1849 · Win 44.6%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/envenom.webp" alt="Envenom" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Envenom</span>
+  <span class="sub">Smith Elo 1849 · Win 44.6%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/shadowmeld" target="_blank" rel="noopener"
+   data-cname="Shadowmeld" data-normal="https://cdn.spire-codex.com/cards-full/stable/shadowmeld.webp" data-desc="Double your [gold]Block[/gold] gain this turn."
+   data-stats="Smith Elo 1838 · Win 49.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/shadowmeld.webp" alt="Shadowmeld" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Shadowmeld</span>
+  <span class="sub">Smith Elo 1838 · Win 49.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/accelerant" target="_blank" rel="noopener"
+   data-cname="Accelerant" data-normal="https://cdn.spire-codex.com/cards-full/stable/accelerant.webp" data-desc="[gold]Poison[/gold] is triggered 1 additional time."
+   data-stats="Smith Elo 1826 · Win 52.3%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/accelerant.webp" alt="Accelerant" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Accelerant</span>
+  <span class="sub">Smith Elo 1826 · Win 52.3%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/well-laid-plans" target="_blank" rel="noopener"
+   data-cname="Well-Laid Plans" data-normal="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" data-desc="At the end of your turn, you no longer discard your [gold]Hand[/gold]."
+   data-stats="Smith Elo 1816 · Win 59.1%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/well_laid_plans.webp" alt="Well-Laid Plans" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Well-Laid Plans</span>
+  <span class="sub">Smith Elo 1816 · Win 59.1%</span>
+</a>
+</div><div class="tile">
+<a class="card-tilt" href="https://spire-codex.com/cards/nightmare" target="_blank" rel="noopener"
+   data-cname="Nightmare" data-normal="https://cdn.spire-codex.com/cards-full/stable/nightmare.webp" data-desc="Choose a card.
+Next turn, add 3 copies of that card into your [gold]Hand[/gold]."
+   data-stats="Smith Elo 1799 · Win 50.7%">
+  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/nightmare.webp" alt="Nightmare" loading="lazy" decoding="async" width="244" height="340"/></span>
+  <span class="cap">Nightmare</span>
+  <span class="sub">Smith Elo 1799 · Win 50.7%</span>
+</a>
+</div></div></div>
+  </section>
+
+</div>
+
   </section>
 
   <section class="beat sources" id="sources">
     <h2>Sources</h2>
     <ul>
       <li><a href="https://spire-codex.com/characters/silent" target="_blank" rel="noopener">Spire Codex character page</a></li>
-      <li>Metrics bracket v0.111.1; upgrades bracket a10; data through 2026-12-18 06:19:59.151000.</li>
+      <li>Default card bracket <code>standard:v0.111.1</code>; default upgrade bracket <code>standard</code>; data through 2026-12-23 12:19:58.977000.</li>
     </ul>
   </section>
 </div>
@@ -664,7 +1271,7 @@ Next turn, add 3 copies of that card into your [gold]Hand[/gold]."
 <footer class="foot">
   <p class="hand-tag">AI-assisted, not AI-certified</p>
   <p>Unofficial fan strategy guide for Slay the Spire 2. Not affiliated with Mega Crit.</p>
-  <p>Card, relic, character, and run stats from <a href="https://spire-codex.com/" rel="noopener" target="_blank">Spire Codex</a>. Patch v0.111.1. Data stamp 2026-12-18.</p>
+  <p>Card, relic, character, and run stats from <a href="https://spire-codex.com/" rel="noopener" target="_blank">Spire Codex</a>. Patch v0.111.1. Data stamp 2026-12-23.</p>
   <p>Images via Spire Codex CDN. <a href="../index.html">Overview</a>.</p>
   <p class="agentic">Agentic built guides</p>
 </footer>

@@ -1,131 +1,421 @@
 {
-  "total_runs": 3665443,
-  "total_wins": 927435,
+  "total_runs": 3771670,
+  "total_wins": 953579,
   "win_rate": 25.3,
   "by_ascension": [
     {
       "ascension": 0,
-      "runs": 648467,
-      "wins": 141732,
-      "abandoned": 110539,
-      "win_rate": 21.9
+      "runs": 667443,
+      "wins": 145816,
+      "abandoned": 113742,
+      "win_rate": 21.8
     },
     {
       "ascension": 1,
-      "runs": 360694,
-      "wins": 128717,
-      "abandoned": 56657,
+      "runs": 370490,
+      "wins": 132161,
+      "abandoned": 58153,
       "win_rate": 35.7
     },
     {
       "ascension": 2,
-      "runs": 244284,
-      "wins": 80419,
-      "abandoned": 40588,
+      "runs": 251318,
+      "wins": 82657,
+      "abandoned": 41813,
       "win_rate": 32.9
     },
     {
       "ascension": 3,
-      "runs": 207376,
-      "wins": 70756,
-      "abandoned": 33192,
+      "runs": 213521,
+      "wins": 72884,
+      "abandoned": 34275,
       "win_rate": 34.1
     },
     {
       "ascension": 4,
-      "runs": 184940,
-      "wins": 62046,
-      "abandoned": 28847,
-      "win_rate": 33.5
+      "runs": 190799,
+      "wins": 63810,
+      "abandoned": 29768,
+      "win_rate": 33.4
     },
     {
       "ascension": 5,
-      "runs": 201701,
-      "wins": 63568,
-      "abandoned": 32728,
-      "win_rate": 31.5
+      "runs": 207860,
+      "wins": 65281,
+      "abandoned": 33706,
+      "win_rate": 31.4
     },
     {
       "ascension": 6,
-      "runs": 161745,
-      "wins": 53969,
-      "abandoned": 25851,
+      "runs": 165333,
+      "wins": 55298,
+      "abandoned": 26307,
       "win_rate": 33.4
     },
     {
       "ascension": 7,
-      "runs": 153771,
-      "wins": 49238,
-      "abandoned": 24988,
+      "runs": 157665,
+      "wins": 50395,
+      "abandoned": 25563,
       "win_rate": 32.0
     },
     {
       "ascension": 8,
-      "runs": 167792,
-      "wins": 44143,
-      "abandoned": 30016,
+      "runs": 172448,
+      "wins": 45384,
+      "abandoned": 30735,
       "win_rate": 26.3
     },
     {
       "ascension": 9,
-      "runs": 307930,
-      "wins": 36805,
-      "abandoned": 61647,
+      "runs": 316503,
+      "wins": 37824,
+      "abandoned": 63478,
       "win_rate": 12.0
     },
     {
       "ascension": 10,
-      "runs": 1026743,
-      "wins": 196042,
-      "abandoned": 172944,
+      "runs": 1058290,
+      "wins": 202069,
+      "abandoned": 178048,
       "win_rate": 19.1
     }
   ],
+  "by_ascension_scope": "Spire Codex community-stats by_ascension across all builds and modes (not limited to patch v0.111.1).",
   "by_character": [
     {
       "id": "ironclad",
       "name": "The Ironclad",
-      "runs": 819321,
-      "wins": 203408,
-      "abandoned": 142769,
+      "runs": 841494,
+      "wins": 208979,
+      "abandoned": 146455,
       "win_rate": 24.8,
-      "share": 22.4
+      "share": 22.3
     },
     {
       "id": "silent",
       "name": "The Silent",
-      "runs": 800270,
-      "wins": 214125,
-      "abandoned": 140726,
-      "win_rate": 26.8,
+      "runs": 822947,
+      "wins": 219992,
+      "abandoned": 144617,
+      "win_rate": 26.7,
       "share": 21.8
     },
     {
       "id": "necrobinder",
       "name": "The Necrobinder",
-      "runs": 649065,
-      "wins": 165335,
-      "abandoned": 110471,
+      "runs": 666889,
+      "wins": 169771,
+      "abandoned": 113655,
       "win_rate": 25.5,
       "share": 17.7
     },
     {
       "id": "defect",
       "name": "The Defect",
-      "runs": 634571,
-      "wins": 149672,
-      "abandoned": 96149,
-      "win_rate": 23.6,
+      "runs": 652309,
+      "wins": 153561,
+      "abandoned": 98811,
+      "win_rate": 23.5,
       "share": 17.3
     },
     {
       "id": "regent",
       "name": "The Regent",
-      "runs": 618468,
-      "wins": 161778,
-      "abandoned": 102966,
+      "runs": 633550,
+      "wins": 165803,
+      "abandoned": 105418,
       "win_rate": 26.2,
-      "share": 16.9
+      "share": 16.8
     }
-  ]
+  ],
+  "ascension_matrix": {
+    "ironclad": {
+      "0": {
+        "runs": 148902,
+        "wins": 33047,
+        "win_rate": 22.2
+      },
+      "1": {
+        "runs": 75706,
+        "wins": 26626,
+        "win_rate": 35.2
+      },
+      "2": {
+        "runs": 52379,
+        "wins": 16903,
+        "win_rate": 32.3
+      },
+      "3": {
+        "runs": 45211,
+        "wins": 14917,
+        "win_rate": 33.0
+      },
+      "4": {
+        "runs": 40361,
+        "wins": 13070,
+        "win_rate": 32.4
+      },
+      "5": {
+        "runs": 43771,
+        "wins": 13639,
+        "win_rate": 31.2
+      },
+      "6": {
+        "runs": 36567,
+        "wins": 12394,
+        "win_rate": 33.9
+      },
+      "7": {
+        "runs": 35131,
+        "wins": 11518,
+        "win_rate": 32.8
+      },
+      "8": {
+        "runs": 38730,
+        "wins": 10333,
+        "win_rate": 26.7
+      },
+      "9": {
+        "runs": 71221,
+        "wins": 8236,
+        "win_rate": 11.6
+      },
+      "10": {
+        "runs": 253515,
+        "wins": 48296,
+        "win_rate": 19.1
+      }
+    },
+    "silent": {
+      "0": {
+        "runs": 137065,
+        "wins": 33050,
+        "win_rate": 24.1
+      },
+      "1": {
+        "runs": 77227,
+        "wins": 29518,
+        "win_rate": 38.2
+      },
+      "2": {
+        "runs": 51979,
+        "wins": 18676,
+        "win_rate": 35.9
+      },
+      "3": {
+        "runs": 45258,
+        "wins": 16409,
+        "win_rate": 36.3
+      },
+      "4": {
+        "runs": 41888,
+        "wins": 14832,
+        "win_rate": 35.4
+      },
+      "5": {
+        "runs": 46378,
+        "wins": 15499,
+        "win_rate": 33.4
+      },
+      "6": {
+        "runs": 36717,
+        "wins": 13081,
+        "win_rate": 35.6
+      },
+      "7": {
+        "runs": 34846,
+        "wins": 11193,
+        "win_rate": 32.1
+      },
+      "8": {
+        "runs": 38472,
+        "wins": 10320,
+        "win_rate": 26.8
+      },
+      "9": {
+        "runs": 71408,
+        "wins": 9037,
+        "win_rate": 12.7
+      },
+      "10": {
+        "runs": 241709,
+        "wins": 48377,
+        "win_rate": 20.0
+      }
+    },
+    "regent": {
+      "0": {
+        "runs": 119154,
+        "wins": 24080,
+        "win_rate": 20.2
+      },
+      "1": {
+        "runs": 64758,
+        "wins": 23174,
+        "win_rate": 35.8
+      },
+      "2": {
+        "runs": 44239,
+        "wins": 14686,
+        "win_rate": 33.2
+      },
+      "3": {
+        "runs": 36557,
+        "wins": 13144,
+        "win_rate": 36.0
+      },
+      "4": {
+        "runs": 32093,
+        "wins": 11162,
+        "win_rate": 34.8
+      },
+      "5": {
+        "runs": 34698,
+        "wins": 11233,
+        "win_rate": 32.4
+      },
+      "6": {
+        "runs": 28072,
+        "wins": 9277,
+        "win_rate": 33.0
+      },
+      "7": {
+        "runs": 26325,
+        "wins": 8559,
+        "win_rate": 32.5
+      },
+      "8": {
+        "runs": 27525,
+        "wins": 7661,
+        "win_rate": 27.8
+      },
+      "9": {
+        "runs": 50535,
+        "wins": 6497,
+        "win_rate": 12.9
+      },
+      "10": {
+        "runs": 169594,
+        "wins": 36330,
+        "win_rate": 21.4
+      }
+    },
+    "necrobinder": {
+      "0": {
+        "runs": 123607,
+        "wins": 25138,
+        "win_rate": 20.3
+      },
+      "1": {
+        "runs": 68662,
+        "wins": 23797,
+        "win_rate": 34.7
+      },
+      "2": {
+        "runs": 46757,
+        "wins": 15081,
+        "win_rate": 32.3
+      },
+      "3": {
+        "runs": 39216,
+        "wins": 13346,
+        "win_rate": 34.0
+      },
+      "4": {
+        "runs": 34509,
+        "wins": 11548,
+        "win_rate": 33.5
+      },
+      "5": {
+        "runs": 35615,
+        "wins": 11584,
+        "win_rate": 32.5
+      },
+      "6": {
+        "runs": 28961,
+        "wins": 9684,
+        "win_rate": 33.4
+      },
+      "7": {
+        "runs": 27590,
+        "wins": 8871,
+        "win_rate": 32.2
+      },
+      "8": {
+        "runs": 29915,
+        "wins": 8068,
+        "win_rate": 27.0
+      },
+      "9": {
+        "runs": 57170,
+        "wins": 6931,
+        "win_rate": 12.1
+      },
+      "10": {
+        "runs": 174887,
+        "wins": 35723,
+        "win_rate": 20.4
+      }
+    },
+    "defect": {
+      "0": {
+        "runs": 101965,
+        "wins": 22958,
+        "win_rate": 22.5
+      },
+      "1": {
+        "runs": 63737,
+        "wins": 22286,
+        "win_rate": 35.0
+      },
+      "2": {
+        "runs": 44529,
+        "wins": 13844,
+        "win_rate": 31.1
+      },
+      "3": {
+        "runs": 38758,
+        "wins": 12243,
+        "win_rate": 31.6
+      },
+      "4": {
+        "runs": 33851,
+        "wins": 10826,
+        "win_rate": 32.0
+      },
+      "5": {
+        "runs": 37900,
+        "wins": 10916,
+        "win_rate": 28.8
+      },
+      "6": {
+        "runs": 29329,
+        "wins": 9038,
+        "win_rate": 30.8
+      },
+      "7": {
+        "runs": 28444,
+        "wins": 8692,
+        "win_rate": 30.6
+      },
+      "8": {
+        "runs": 31286,
+        "wins": 7493,
+        "win_rate": 24.0
+      },
+      "9": {
+        "runs": 55986,
+        "wins": 5986,
+        "win_rate": 10.7
+      },
+      "10": {
+        "runs": 186524,
+        "wins": 29279,
+        "win_rate": 15.7
+      }
+    }
+  },
+  "ascension_matrix_scope": "Per-character Ascension A0 to A10 win rates from Spire Codex community-stats ascension_matrix across all builds and modes.",
+  "data_through": "2026-12-23 12:19:58.977000"
 }

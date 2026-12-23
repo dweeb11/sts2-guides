@@ -109,6 +109,42 @@
     });
   }
 
+  /* In-page Ascension view switcher (character pages). Separate from site nav. */
+  const ascRoot = document.getElementById("ascension-strategy");
+  if (ascRoot) {
+    const tabs = Array.from(ascRoot.querySelectorAll("[data-ascension-view]"));
+    const panels = Array.from(ascRoot.querySelectorAll("[data-ascension-panel]"));
+
+    function selectView(id) {
+      tabs.forEach((tab) => {
+        const on = tab.getAttribute("data-ascension-view") === id;
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      panels.forEach((panel) => {
+        const on = panel.getAttribute("data-ascension-panel") === id;
+        if (on) panel.removeAttribute("hidden");
+        else panel.setAttribute("hidden", "");
+      });
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        selectView(tab.getAttribute("data-ascension-view"));
+      });
+      tab.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        const idx = tabs.indexOf(tab);
+        const next =
+          e.key === "ArrowRight"
+            ? tabs[(idx + 1) % tabs.length]
+            : tabs[(idx - 1 + tabs.length) % tabs.length];
+        next.focus();
+        selectView(next.getAttribute("data-ascension-view"));
+      });
+    });
+  }
+
   /* Ascension win-rate chart */
   const host = document.getElementById("ascension-chart");
   if (!host) return;
