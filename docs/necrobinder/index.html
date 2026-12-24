@@ -188,491 +188,433 @@
 </div>
   </section>
 
+  
+  <section class="beat" id="ascension-filter">
+    <h2 class="reveal">Ascension filter</h2>
+    <p class="line reveal">One Ascension filter controls consensus pick rates and Spire Codex strategy tables. All Ascensions, A0 to A4, A5 to A7, and A8 to A9 keep Spire Codex on <code>standard:v0.111.1</code>. A10+ switches Spire Codex to <code>standard:a10</code>.</p>
+    <div class="ascension-controls reveal" role="tablist" aria-label="Ascension filter"><button type="button" role="tab" id="tab-all_asc" data-ascension-view="all_asc" data-codex-view="all_asc" aria-controls="panel-all_asc" aria-selected="true">All Ascensions</button><button type="button" role="tab" id="tab-a0_a4" data-ascension-view="a0_a4" data-codex-view="all_asc" aria-controls="panel-all_asc" aria-selected="false">A0 to A4</button><button type="button" role="tab" id="tab-a5_a7" data-ascension-view="a5_a7" data-codex-view="all_asc" aria-controls="panel-all_asc" aria-selected="false">A5 to A7</button><button type="button" role="tab" id="tab-a8_a9" data-ascension-view="a8_a9" data-codex-view="all_asc" aria-controls="panel-all_asc" aria-selected="false">A8 to A9</button><button type="button" role="tab" id="tab-a10" data-ascension-view="a10" data-codex-view="a10" aria-controls="panel-a10" aria-selected="false">A10+</button></div>
+  </section>
+
+
   <section class="beat" id="consensus">
     <h2 class="reveal">Highest-agreement picks</h2>
-    <p class="line reveal">Top cards, traps, and relics ranked by agreement across Spire Codex, STS2.fun, and Untapped.gg.</p>
+    <p class="line reveal">Top cards, traps, and relics ranked by agreement across Spire Codex, STS2.fun, and Untapped.gg. Each tile shows Avg impact and the pick rate for the Ascension filter above.</p>
     <h3 class="section-sub reveal">Consensus top cards</h3>
     <div class="reveal"><div class="face-row consensus-row tilt-scene">
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/neurosurge" target="_blank" rel="noopener"
-   data-cname="Neurosurge" data-normal="https://cdn.spire-codex.com/cards-full/stable/neurosurge.webp" data-desc="Gain [energy:3].
+<div class="consensus-tile" data-consensus-item data-lift-all="2.8" data-lift-a10="12.6" data-causal="5.36" data-run-impact="7" data-pick-all="33.7" data-tip-all="Spire Codex Lift +2.8 pp, STS2.fun Causal +5.4 pp, Untapped.gg Run Impact +7.0 pp" data-tip-a10="Spire Codex Lift +12.6 pp, STS2.fun Causal +5.4 pp, Untapped.gg Run Impact +7.0 pp" data-pick-a0-a4="46.2794" data-pick-a5-a7="55.4823" data-pick-a8-a9="58.6103" data-pick-a10="69.0444">
+  <a class="card-tilt" href="https://spire-codex.com/cards/neurosurge" target="_blank" rel="noopener"
+     data-cname="Neurosurge" data-normal="https://cdn.spire-codex.com/cards-full/stable/neurosurge.webp" data-desc="Gain [energy:3].
 Draw 2 cards.
 At the start of your turn, apply 3 [gold]Doom[/gold] to yourself."
-   data-stats="Spire Codex Lift +2.8 · STS2.fun Causal +5.4 · Untapped.gg Run Impact +7.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/neurosurge.webp" alt="Neurosurge" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Neurosurge</span>
-  <span class="sub">Spire Codex Lift +2.8 · STS2.fun Causal +5.4 · Untapped.gg Run Impact +7.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 46.3% · A5 to A7: 55.5% · A8 to A9: 58.6% · A10+: 69.0%</span>
+     data-stats="Avg impact +5.1 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/neurosurge.webp" alt="Neurosurge" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Neurosurge</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift +2.8 pp, STS2.fun Causal +5.4 pp, Untapped.gg Run Impact +7.0 pp">Avg impact +5.1 pp</p>
+  <p class="tier-pick" data-tier-pick>33.7% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/demesne" target="_blank" rel="noopener"
-   data-cname="Demesne" data-normal="https://cdn.spire-codex.com/cards-full/stable/demesne.webp" data-desc="At the start of your turn, gain [energy:1] and draw 1 additional card."
-   data-stats="Spire Codex Lift +1.6 · STS2.fun Causal +3.7 · Untapped.gg Run Impact +4.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/demesne.webp" alt="Demesne" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Demesne</span>
-  <span class="sub">Spire Codex Lift +1.6 · STS2.fun Causal +3.7 · Untapped.gg Run Impact +4.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 59.2% · A5 to A7: 64.7% · A8 to A9: 63.0% · A10+: 73.1%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="1.6" data-lift-a10="10.8" data-causal="3.68" data-run-impact="4" data-pick-all="52.6" data-tip-all="Spire Codex Lift +1.6 pp, STS2.fun Causal +3.7 pp, Untapped.gg Run Impact +4.0 pp" data-tip-a10="Spire Codex Lift +10.8 pp, STS2.fun Causal +3.7 pp, Untapped.gg Run Impact +4.0 pp" data-pick-a0-a4="59.1885" data-pick-a5-a7="64.7347" data-pick-a8-a9="62.963" data-pick-a10="73.0834">
+  <a class="card-tilt" href="https://spire-codex.com/cards/demesne" target="_blank" rel="noopener"
+     data-cname="Demesne" data-normal="https://cdn.spire-codex.com/cards-full/stable/demesne.webp" data-desc="At the start of your turn, gain [energy:1] and draw 1 additional card."
+     data-stats="Avg impact +3.1 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/demesne.webp" alt="Demesne" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Demesne</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift +1.6 pp, STS2.fun Causal +3.7 pp, Untapped.gg Run Impact +4.0 pp">Avg impact +3.1 pp</p>
+  <p class="tier-pick" data-tier-pick>52.6% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/call-of-the-void" target="_blank" rel="noopener"
-   data-cname="Call of the Void" data-normal="https://cdn.spire-codex.com/cards-full/stable/call_of_the_void.webp" data-desc="At the start of your turn, add 1 random card into your [gold]Hand[/gold]. It gains [gold]Ethereal[/gold]."
-   data-stats="Spire Codex Lift +0.1 · STS2.fun Causal +1.1 · Untapped.gg Run Impact +1.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/call_of_the_void.webp" alt="Call of the Void" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Call of the Void</span>
-  <span class="sub">Spire Codex Lift +0.1 · STS2.fun Causal +1.1 · Untapped.gg Run Impact +1.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 37.0% · A5 to A7: 44.8% · A8 to A9: 45.2% · A10+: 55.0%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="0.1" data-lift-a10="8.3" data-causal="1.1" data-run-impact="1" data-pick-all="33.1" data-tip-all="Spire Codex Lift +0.1 pp, STS2.fun Causal +1.1 pp, Untapped.gg Run Impact +1.0 pp" data-tip-a10="Spire Codex Lift +8.3 pp, STS2.fun Causal +1.1 pp, Untapped.gg Run Impact +1.0 pp" data-pick-a0-a4="36.9962" data-pick-a5-a7="44.8247" data-pick-a8-a9="45.2165" data-pick-a10="54.9684">
+  <a class="card-tilt" href="https://spire-codex.com/cards/call-of-the-void" target="_blank" rel="noopener"
+     data-cname="Call of the Void" data-normal="https://cdn.spire-codex.com/cards-full/stable/call_of_the_void.webp" data-desc="At the start of your turn, add 1 random card into your [gold]Hand[/gold]. It gains [gold]Ethereal[/gold]."
+     data-stats="Avg impact +0.7 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/call_of_the_void.webp" alt="Call of the Void" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Call of the Void</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift +0.1 pp, STS2.fun Causal +1.1 pp, Untapped.gg Run Impact +1.0 pp">Avg impact +0.7 pp</p>
+  <p class="tier-pick" data-tier-pick>33.1% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/shared-fate" target="_blank" rel="noopener"
-   data-cname="Shared Fate" data-normal="https://cdn.spire-codex.com/cards-full/stable/shared_fate.webp" data-desc="Lose 2 [gold]Strength[/gold].
+<div class="consensus-tile" data-consensus-item data-lift-all="0.3" data-lift-a10="10.1" data-causal="-0.88" data-run-impact="2" data-pick-all="17.6" data-tip-all="Spire Codex Lift +0.3 pp, STS2.fun Causal -0.9 pp, Untapped.gg Run Impact +2.0 pp" data-tip-a10="Spire Codex Lift +10.1 pp, STS2.fun Causal -0.9 pp, Untapped.gg Run Impact +2.0 pp" data-pick-a0-a4="23.442" data-pick-a5-a7="25.5605" data-pick-a8-a9="27.0992" data-pick-a10="30.8359">
+  <a class="card-tilt" href="https://spire-codex.com/cards/shared-fate" target="_blank" rel="noopener"
+     data-cname="Shared Fate" data-normal="https://cdn.spire-codex.com/cards-full/stable/shared_fate.webp" data-desc="Lose 2 [gold]Strength[/gold].
 Enemy loses 2 [gold]Strength[/gold]."
-   data-stats="Spire Codex Lift +0.3 · STS2.fun Causal -0.9 · Untapped.gg Run Impact +2.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/shared_fate.webp" alt="Shared Fate" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Shared Fate</span>
-  <span class="sub">Spire Codex Lift +0.3 · STS2.fun Causal -0.9 · Untapped.gg Run Impact +2.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 23.4% · A5 to A7: 25.6% · A8 to A9: 27.1% · A10+: 30.8%</span>
+     data-stats="Avg impact +0.5 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/shared_fate.webp" alt="Shared Fate" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Shared Fate</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift +0.3 pp, STS2.fun Causal -0.9 pp, Untapped.gg Run Impact +2.0 pp">Avg impact +0.5 pp</p>
+  <p class="tier-pick" data-tier-pick>17.6% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/banshees-cry" target="_blank" rel="noopener"
-   data-cname="Banshee&#x27;s Cry" data-normal="https://cdn.spire-codex.com/cards-full/stable/banshees_cry.webp" data-desc="Deal 33 damage to ALL enemies.
+<div class="consensus-tile" data-consensus-item data-lift-all="-0.5" data-lift-a10="" data-causal="5.36" data-run-impact="1" data-pick-all="20.3" data-tip-all="Spire Codex Lift -0.5 pp, STS2.fun Causal +5.4 pp, Untapped.gg Run Impact +1.0 pp" data-tip-a10="STS2.fun Causal +5.4 pp, Untapped.gg Run Impact +1.0 pp" data-pick-a0-a4="25.7753" data-pick-a5-a7="30.1345" data-pick-a8-a9="28.5572" data-pick-a10="31.9149">
+  <a class="card-tilt" href="https://spire-codex.com/cards/banshees-cry" target="_blank" rel="noopener"
+     data-cname="Banshee&#x27;s Cry" data-normal="https://cdn.spire-codex.com/cards-full/stable/banshees_cry.webp" data-desc="Deal 33 damage to ALL enemies.
 Costs [energy:2] less for each [gold]Ethereal[/gold] card played this combat."
-   data-stats="Spire Codex Lift -0.5 · STS2.fun Causal +5.4 · Untapped.gg Run Impact +1.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/banshees_cry.webp" alt="Banshee&#x27;s Cry" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Banshee&#x27;s Cry</span>
-  <span class="sub">Spire Codex Lift -0.5 · STS2.fun Causal +5.4 · Untapped.gg Run Impact +1.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 25.8% · A5 to A7: 30.1% · A8 to A9: 28.6% · A10+: 31.9%</span>
+     data-stats="Avg impact +2.0 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/banshees_cry.webp" alt="Banshee&#x27;s Cry" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Banshee&#x27;s Cry</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -0.5 pp, STS2.fun Causal +5.4 pp, Untapped.gg Run Impact +1.0 pp">Avg impact +2.0 pp</p>
+  <p class="tier-pick" data-tier-pick>20.3% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/squeeze" target="_blank" rel="noopener"
-   data-cname="Squeeze" data-normal="https://cdn.spire-codex.com/cards-full/stable/squeeze.webp" data-desc="[gold]Osty[/gold] deals 25 damage.
+<div class="consensus-tile" data-consensus-item data-lift-all="-1.4" data-lift-a10="" data-causal="5.95" data-run-impact="2" data-pick-all="26.8" data-tip-all="Spire Codex Lift -1.4 pp, STS2.fun Causal +6.0 pp, Untapped.gg Run Impact +2.0 pp" data-tip-a10="STS2.fun Causal +6.0 pp, Untapped.gg Run Impact +2.0 pp" data-pick-a0-a4="29.7903" data-pick-a5-a7="28.1857" data-pick-a8-a9="27.451" data-pick-a10="25.9858">
+  <a class="card-tilt" href="https://spire-codex.com/cards/squeeze" target="_blank" rel="noopener"
+     data-cname="Squeeze" data-normal="https://cdn.spire-codex.com/cards-full/stable/squeeze.webp" data-desc="[gold]Osty[/gold] deals 25 damage.
 Deals 5 additional damage for ALL your other [gold]Osty[/gold] Attacks."
-   data-stats="Spire Codex Lift -1.4 · STS2.fun Causal +6.0 · Untapped.gg Run Impact +2.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/squeeze.webp" alt="Squeeze" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Squeeze</span>
-  <span class="sub">Spire Codex Lift -1.4 · STS2.fun Causal +6.0 · Untapped.gg Run Impact +2.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 29.8% · A5 to A7: 28.2% · A8 to A9: 27.5% · A10+: 26.0%</span>
+     data-stats="Avg impact +2.2 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/squeeze.webp" alt="Squeeze" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Squeeze</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -1.4 pp, STS2.fun Causal +6.0 pp, Untapped.gg Run Impact +2.0 pp">Avg impact +2.2 pp</p>
+  <p class="tier-pick" data-tier-pick>26.8% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/oblivion" target="_blank" rel="noopener"
-   data-cname="Oblivion" data-normal="https://cdn.spire-codex.com/cards-full/stable/oblivion.webp" data-desc="Whenever you play a card this turn, apply 3 [gold]Doom[/gold] to the enemy."
-   data-stats="Spire Codex Lift -2.2 · STS2.fun Causal +0.5 · Untapped.gg Run Impact +1.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/oblivion.webp" alt="Oblivion" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Oblivion</span>
-  <span class="sub">Spire Codex Lift -2.2 · STS2.fun Causal +0.5 · Untapped.gg Run Impact +1.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 38.4% · A5 to A7: 33.9% · A8 to A9: 34.3% · A10+: 36.0%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-2.2" data-lift-a10="" data-causal="0.51" data-run-impact="1" data-pick-all="37.6" data-tip-all="Spire Codex Lift -2.2 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp" data-tip-a10="STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp" data-pick-a0-a4="38.3603" data-pick-a5-a7="33.9378" data-pick-a8-a9="34.2536" data-pick-a10="35.9703">
+  <a class="card-tilt" href="https://spire-codex.com/cards/oblivion" target="_blank" rel="noopener"
+     data-cname="Oblivion" data-normal="https://cdn.spire-codex.com/cards-full/stable/oblivion.webp" data-desc="Whenever you play a card this turn, apply 3 [gold]Doom[/gold] to the enemy."
+     data-stats="Avg impact -0.2 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/oblivion.webp" alt="Oblivion" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Oblivion</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -2.2 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp">Avg impact -0.2 pp</p>
+  <p class="tier-pick" data-tier-pick>37.6% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/enfeebling-touch" target="_blank" rel="noopener"
-   data-cname="Enfeebling Touch" data-normal="https://cdn.spire-codex.com/cards-full/stable/enfeebling_touch.webp" data-desc="Enemy loses 8 [gold]Strength[/gold] this turn."
-   data-stats="Spire Codex Lift -2.7 · STS2.fun Causal +1.6 · Untapped.gg Run Impact +1.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/enfeebling_touch.webp" alt="Enfeebling Touch" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Enfeebling Touch</span>
-  <span class="sub">Spire Codex Lift -2.7 · STS2.fun Causal +1.6 · Untapped.gg Run Impact +1.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 43.9% · A5 to A7: 51.8% · A8 to A9: 57.8% · A10+: 66.6%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-2.7" data-lift-a10="6.7" data-causal="1.61" data-run-impact="1" data-pick-all="36.7" data-tip-all="Spire Codex Lift -2.7 pp, STS2.fun Causal +1.6 pp, Untapped.gg Run Impact +1.0 pp" data-tip-a10="Spire Codex Lift +6.7 pp, STS2.fun Causal +1.6 pp, Untapped.gg Run Impact +1.0 pp" data-pick-a0-a4="43.9316" data-pick-a5-a7="51.7906" data-pick-a8-a9="57.7885" data-pick-a10="66.6132">
+  <a class="card-tilt" href="https://spire-codex.com/cards/enfeebling-touch" target="_blank" rel="noopener"
+     data-cname="Enfeebling Touch" data-normal="https://cdn.spire-codex.com/cards-full/stable/enfeebling_touch.webp" data-desc="Enemy loses 8 [gold]Strength[/gold] this turn."
+     data-stats="Avg impact -0.0 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/enfeebling_touch.webp" alt="Enfeebling Touch" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Enfeebling Touch</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -2.7 pp, STS2.fun Causal +1.6 pp, Untapped.gg Run Impact +1.0 pp">Avg impact -0.0 pp</p>
+  <p class="tier-pick" data-tier-pick>36.7% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/the-scythe" target="_blank" rel="noopener"
-   data-cname="The Scythe" data-normal="https://cdn.spire-codex.com/cards-full/stable/the_scythe.webp" data-desc="Deal 13 damage.
+<div class="consensus-tile" data-consensus-item data-lift-all="-2.7" data-lift-a10="" data-causal="1.29" data-run-impact="2" data-pick-all="25.1" data-tip-all="Spire Codex Lift -2.7 pp, STS2.fun Causal +1.3 pp, Untapped.gg Run Impact +2.0 pp" data-tip-a10="STS2.fun Causal +1.3 pp, Untapped.gg Run Impact +2.0 pp" data-pick-a0-a4="23.1913" data-pick-a5-a7="20.9059" data-pick-a8-a9="18.0991" data-pick-a10="18.1724">
+  <a class="card-tilt" href="https://spire-codex.com/cards/the-scythe" target="_blank" rel="noopener"
+     data-cname="The Scythe" data-normal="https://cdn.spire-codex.com/cards-full/stable/the_scythe.webp" data-desc="Deal 13 damage.
 Permanently increase this card&#x27;s damage by 5."
-   data-stats="Spire Codex Lift -2.7 · STS2.fun Causal +1.3 · Untapped.gg Run Impact +2.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/the_scythe.webp" alt="The Scythe" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">The Scythe</span>
-  <span class="sub">Spire Codex Lift -2.7 · STS2.fun Causal +1.3 · Untapped.gg Run Impact +2.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 23.2% · A5 to A7: 20.9% · A8 to A9: 18.1% · A10+: 18.2%</span>
+     data-stats="Avg impact +0.2 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/the_scythe.webp" alt="The Scythe" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">The Scythe</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -2.7 pp, STS2.fun Causal +1.3 pp, Untapped.gg Run Impact +2.0 pp">Avg impact +0.2 pp</p>
+  <p class="tier-pick" data-tier-pick>25.1% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/reanimate" target="_blank" rel="noopener"
-   data-cname="Reanimate" data-normal="https://cdn.spire-codex.com/cards-full/stable/reanimate.webp" data-desc="[gold]Summon[/gold] 20."
-   data-stats="Spire Codex Lift -3.1 · STS2.fun Causal +4.9 · Untapped.gg Run Impact +4.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/reanimate.webp" alt="Reanimate" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Reanimate</span>
-  <span class="sub">Spire Codex Lift -3.1 · STS2.fun Causal +4.9 · Untapped.gg Run Impact +4.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 41.4% · A5 to A7: 43.8% · A8 to A9: 42.3% · A10+: 46.0%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-3.1" data-lift-a10="" data-causal="4.9" data-run-impact="4" data-pick-all="35.6" data-tip-all="Spire Codex Lift -3.1 pp, STS2.fun Causal +4.9 pp, Untapped.gg Run Impact +4.0 pp" data-tip-a10="STS2.fun Causal +4.9 pp, Untapped.gg Run Impact +4.0 pp" data-pick-a0-a4="41.4249" data-pick-a5-a7="43.7607" data-pick-a8-a9="42.3395" data-pick-a10="45.995">
+  <a class="card-tilt" href="https://spire-codex.com/cards/reanimate" target="_blank" rel="noopener"
+     data-cname="Reanimate" data-normal="https://cdn.spire-codex.com/cards-full/stable/reanimate.webp" data-desc="[gold]Summon[/gold] 20."
+     data-stats="Avg impact +1.9 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/reanimate.webp" alt="Reanimate" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Reanimate</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -3.1 pp, STS2.fun Causal +4.9 pp, Untapped.gg Run Impact +4.0 pp">Avg impact +1.9 pp</p>
+  <p class="tier-pick" data-tier-pick>35.6% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/spirit-of-ash" target="_blank" rel="noopener"
-   data-cname="Spirit of Ash" data-normal="https://cdn.spire-codex.com/cards-full/stable/spirit_of_ash.webp" data-desc="Whenever you play an [gold]Ethereal[/gold] card, gain 4 [gold]Block[/gold]."
-   data-stats="Spire Codex Lift -3.2 · STS2.fun Causal +0.5 · Untapped.gg Run Impact +1.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/spirit_of_ash.webp" alt="Spirit of Ash" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Spirit of Ash</span>
-  <span class="sub">Spire Codex Lift -3.2 · STS2.fun Causal +0.5 · Untapped.gg Run Impact +1.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 25.5% · A5 to A7: 29.3% · A8 to A9: 31.3% · A10+: 38.5%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-3.2" data-lift-a10="8.3" data-causal="0.49" data-run-impact="1" data-pick-all="19.4" data-tip-all="Spire Codex Lift -3.2 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp" data-tip-a10="Spire Codex Lift +8.3 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp" data-pick-a0-a4="25.4749" data-pick-a5-a7="29.2724" data-pick-a8-a9="31.2877" data-pick-a10="38.4898">
+  <a class="card-tilt" href="https://spire-codex.com/cards/spirit-of-ash" target="_blank" rel="noopener"
+     data-cname="Spirit of Ash" data-normal="https://cdn.spire-codex.com/cards-full/stable/spirit_of_ash.webp" data-desc="Whenever you play an [gold]Ethereal[/gold] card, gain 4 [gold]Block[/gold]."
+     data-stats="Avg impact -0.6 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/spirit_of_ash.webp" alt="Spirit of Ash" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Spirit of Ash</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -3.2 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp">Avg impact -0.6 pp</p>
+  <p class="tier-pick" data-tier-pick>19.4% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/debilitate" target="_blank" rel="noopener"
-   data-cname="Debilitate" data-normal="https://cdn.spire-codex.com/cards-full/stable/debilitate.webp" data-desc="Deal 10 damage.
+<div class="consensus-tile" data-consensus-item data-lift-all="-3.5" data-lift-a10="11.1" data-causal="0.52" data-run-impact="1" data-pick-all="21.1" data-tip-all="Spire Codex Lift -3.5 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp" data-tip-a10="Spire Codex Lift +11.1 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp" data-pick-a0-a4="24.6382" data-pick-a5-a7="29.2975" data-pick-a8-a9="31.2897" data-pick-a10="38.6973">
+  <a class="card-tilt" href="https://spire-codex.com/cards/debilitate" target="_blank" rel="noopener"
+     data-cname="Debilitate" data-normal="https://cdn.spire-codex.com/cards-full/stable/debilitate.webp" data-desc="Deal 10 damage.
 [gold]Vulnerable[/gold] and [gold]Weak[/gold] are twice as effective against the enemy for the next 2 turns."
-   data-stats="Spire Codex Lift -3.5 · STS2.fun Causal +0.5 · Untapped.gg Run Impact +1.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/debilitate.webp" alt="Debilitate" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Debilitate</span>
-  <span class="sub">Spire Codex Lift -3.5 · STS2.fun Causal +0.5 · Untapped.gg Run Impact +1.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 24.6% · A5 to A7: 29.3% · A8 to A9: 31.3% · A10+: 38.7%</span>
+     data-stats="Avg impact -0.7 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/debilitate.webp" alt="Debilitate" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Debilitate</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -3.5 pp, STS2.fun Causal +0.5 pp, Untapped.gg Run Impact +1.0 pp">Avg impact -0.7 pp</p>
+  <p class="tier-pick" data-tier-pick>21.1% pick (All Ascensions)</p>
 </div>
 </div></div>
     <h3 class="section-sub reveal">Consensus trap cards</h3>
     <div class="reveal"><div class="face-row consensus-row tilt-scene">
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/drain-power" target="_blank" rel="noopener"
-   data-cname="Drain Power" data-normal="https://cdn.spire-codex.com/cards-full/stable/drain_power.webp" data-desc="Deal 10 damage.
+<div class="consensus-tile" data-consensus-item data-lift-all="-12.4" data-lift-a10="" data-causal="-4.12" data-run-impact="-4" data-pick-all="15" data-tip-all="Spire Codex Lift -12.4 pp, STS2.fun Causal -4.1 pp, Untapped.gg Run Impact -4.0 pp" data-tip-a10="STS2.fun Causal -4.1 pp, Untapped.gg Run Impact -4.0 pp" data-pick-a0-a4="15.8159" data-pick-a5-a7="13.2448" data-pick-a8-a9="16.6769" data-pick-a10="12.069">
+  <a class="card-tilt" href="https://spire-codex.com/cards/drain-power" target="_blank" rel="noopener"
+     data-cname="Drain Power" data-normal="https://cdn.spire-codex.com/cards-full/stable/drain_power.webp" data-desc="Deal 10 damage.
 [gold]Upgrade[/gold] 2 random cards in your [gold]Discard Pile[/gold]."
-   data-stats="Spire Codex Lift -12.4 · STS2.fun Causal -4.1 · Untapped.gg Run Impact -4.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/drain_power.webp" alt="Drain Power" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Drain Power</span>
-  <span class="sub">Spire Codex Lift -12.4 · STS2.fun Causal -4.1 · Untapped.gg Run Impact -4.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 15.8% · A5 to A7: 13.2% · A8 to A9: 16.7% · A10+: 12.1%</span>
+     data-stats="Avg impact -6.8 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/drain_power.webp" alt="Drain Power" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Drain Power</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -12.4 pp, STS2.fun Causal -4.1 pp, Untapped.gg Run Impact -4.0 pp">Avg impact -6.8 pp</p>
+  <p class="tier-pick" data-tier-pick>15.0% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/sow" target="_blank" rel="noopener"
-   data-cname="Sow" data-normal="https://cdn.spire-codex.com/cards-full/stable/sow.webp" data-desc="Deal 8 damage to ALL enemies."
-   data-stats="Spire Codex Lift -12.4 · STS2.fun Causal -4.1 · Untapped.gg Run Impact -5.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sow.webp" alt="Sow" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Sow</span>
-  <span class="sub">Spire Codex Lift -12.4 · STS2.fun Causal -4.1 · Untapped.gg Run Impact -5.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 16.7% · A5 to A7: 16.2% · A8 to A9: 19.8% · A10+: 15.0%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-12.4" data-lift-a10="" data-causal="-4.13" data-run-impact="-5" data-pick-all="10.4" data-tip-all="Spire Codex Lift -12.4 pp, STS2.fun Causal -4.1 pp, Untapped.gg Run Impact -5.0 pp" data-tip-a10="STS2.fun Causal -4.1 pp, Untapped.gg Run Impact -5.0 pp" data-pick-a0-a4="16.6709" data-pick-a5-a7="16.2345" data-pick-a8-a9="19.8187" data-pick-a10="14.9707">
+  <a class="card-tilt" href="https://spire-codex.com/cards/sow" target="_blank" rel="noopener"
+     data-cname="Sow" data-normal="https://cdn.spire-codex.com/cards-full/stable/sow.webp" data-desc="Deal 8 damage to ALL enemies."
+     data-stats="Avg impact -7.2 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sow.webp" alt="Sow" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Sow</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -12.4 pp, STS2.fun Causal -4.1 pp, Untapped.gg Run Impact -5.0 pp">Avg impact -7.2 pp</p>
+  <p class="tier-pick" data-tier-pick>10.4% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/rattle" target="_blank" rel="noopener"
-   data-cname="Rattle" data-normal="https://cdn.spire-codex.com/cards-full/stable/rattle.webp" data-desc="[gold]Osty[/gold] deals 7 damage.
+<div class="consensus-tile" data-consensus-item data-lift-all="-11.6" data-lift-a10="" data-causal="-2.44" data-run-impact="-3" data-pick-all="20" data-tip-all="Spire Codex Lift -11.6 pp, STS2.fun Causal -2.4 pp, Untapped.gg Run Impact -3.0 pp" data-tip-a10="STS2.fun Causal -2.4 pp, Untapped.gg Run Impact -3.0 pp" data-pick-a0-a4="20.948" data-pick-a5-a7="18.3152" data-pick-a8-a9="18.989" data-pick-a10="15.0207">
+  <a class="card-tilt" href="https://spire-codex.com/cards/rattle" target="_blank" rel="noopener"
+     data-cname="Rattle" data-normal="https://cdn.spire-codex.com/cards-full/stable/rattle.webp" data-desc="[gold]Osty[/gold] deals 7 damage.
 Hits an additional time for each other time he has attacked this turn."
-   data-stats="Spire Codex Lift -11.6 · STS2.fun Causal -2.4 · Untapped.gg Run Impact -3.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/rattle.webp" alt="Rattle" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Rattle</span>
-  <span class="sub">Spire Codex Lift -11.6 · STS2.fun Causal -2.4 · Untapped.gg Run Impact -3.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 20.9% · A5 to A7: 18.3% · A8 to A9: 19.0% · A10+: 15.0%</span>
+     data-stats="Avg impact -5.7 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/rattle.webp" alt="Rattle" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Rattle</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -11.6 pp, STS2.fun Causal -2.4 pp, Untapped.gg Run Impact -3.0 pp">Avg impact -5.7 pp</p>
+  <p class="tier-pick" data-tier-pick>20.0% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/calcify" target="_blank" rel="noopener"
-   data-cname="Calcify" data-normal="https://cdn.spire-codex.com/cards-full/stable/calcify.webp" data-desc="[gold]Osty&#x27;s[/gold] attacks deal 4 additional damage."
-   data-stats="Spire Codex Lift -10.7 · STS2.fun Causal -3.0 · Untapped.gg Run Impact -2.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/calcify.webp" alt="Calcify" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Calcify</span>
-  <span class="sub">Spire Codex Lift -10.7 · STS2.fun Causal -3.0 · Untapped.gg Run Impact -2.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 26.6% · A5 to A7: 20.7% · A8 to A9: 21.5% · A10+: 17.6%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-10.7" data-lift-a10="-0.7" data-causal="-2.98" data-run-impact="-2" data-pick-all="22.8" data-tip-all="Spire Codex Lift -10.7 pp, STS2.fun Causal -3.0 pp, Untapped.gg Run Impact -2.0 pp" data-tip-a10="Spire Codex Lift -0.7 pp, STS2.fun Causal -3.0 pp, Untapped.gg Run Impact -2.0 pp" data-pick-a0-a4="26.5631" data-pick-a5-a7="20.7368" data-pick-a8-a9="21.4907" data-pick-a10="17.593">
+  <a class="card-tilt" href="https://spire-codex.com/cards/calcify" target="_blank" rel="noopener"
+     data-cname="Calcify" data-normal="https://cdn.spire-codex.com/cards-full/stable/calcify.webp" data-desc="[gold]Osty&#x27;s[/gold] attacks deal 4 additional damage."
+     data-stats="Avg impact -5.2 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/calcify.webp" alt="Calcify" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Calcify</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -10.7 pp, STS2.fun Causal -3.0 pp, Untapped.gg Run Impact -2.0 pp">Avg impact -5.2 pp</p>
+  <p class="tier-pick" data-tier-pick>22.8% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/blight-strike" target="_blank" rel="noopener"
-   data-cname="Blight Strike" data-normal="https://cdn.spire-codex.com/cards-full/stable/blight_strike.webp" data-desc="Deal 8 damage.
+<div class="consensus-tile" data-consensus-item data-lift-all="-10.3" data-lift-a10="" data-causal="-3.06" data-run-impact="-4" data-pick-all="15.9" data-tip-all="Spire Codex Lift -10.3 pp, STS2.fun Causal -3.1 pp, Untapped.gg Run Impact -4.0 pp" data-tip-a10="STS2.fun Causal -3.1 pp, Untapped.gg Run Impact -4.0 pp" data-pick-a0-a4="14.135" data-pick-a5-a7="11.4418" data-pick-a8-a9="11.5818" data-pick-a10="8.97747">
+  <a class="card-tilt" href="https://spire-codex.com/cards/blight-strike" target="_blank" rel="noopener"
+     data-cname="Blight Strike" data-normal="https://cdn.spire-codex.com/cards-full/stable/blight_strike.webp" data-desc="Deal 8 damage.
 Apply [gold]Doom[/gold] equal to damage dealt."
-   data-stats="Spire Codex Lift -10.3 · STS2.fun Causal -3.1 · Untapped.gg Run Impact -4.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blight_strike.webp" alt="Blight Strike" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Blight Strike</span>
-  <span class="sub">Spire Codex Lift -10.3 · STS2.fun Causal -3.1 · Untapped.gg Run Impact -4.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 14.1% · A5 to A7: 11.4% · A8 to A9: 11.6% · A10+: 9.0%</span>
+     data-stats="Avg impact -5.8 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/blight_strike.webp" alt="Blight Strike" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Blight Strike</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -10.3 pp, STS2.fun Causal -3.1 pp, Untapped.gg Run Impact -4.0 pp">Avg impact -5.8 pp</p>
+  <p class="tier-pick" data-tier-pick>15.9% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/sic-em" target="_blank" rel="noopener"
-   data-cname="Sic &#x27;Em" data-normal="https://cdn.spire-codex.com/cards-full/stable/sic_em.webp" data-desc="[gold]Osty[/gold] deals 5 damage.
+<div class="consensus-tile" data-consensus-item data-lift-all="-10.1" data-lift-a10="" data-causal="-6.58" data-run-impact="-3" data-pick-all="23.8" data-tip-all="Spire Codex Lift -10.1 pp, STS2.fun Causal -6.6 pp, Untapped.gg Run Impact -3.0 pp" data-tip-a10="STS2.fun Causal -6.6 pp, Untapped.gg Run Impact -3.0 pp" data-pick-a0-a4="23.6915" data-pick-a5-a7="18.5922" data-pick-a8-a9="18.9775" data-pick-a10="13.7212">
+  <a class="card-tilt" href="https://spire-codex.com/cards/sic-em" target="_blank" rel="noopener"
+     data-cname="Sic &#x27;Em" data-normal="https://cdn.spire-codex.com/cards-full/stable/sic_em.webp" data-desc="[gold]Osty[/gold] deals 5 damage.
 Whenever [gold]Osty[/gold] hits this enemy this turn, [gold]Summon[/gold] 3."
-   data-stats="Spire Codex Lift -10.1 · STS2.fun Causal -6.6 · Untapped.gg Run Impact -3.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sic_em.webp" alt="Sic &#x27;Em" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Sic &#x27;Em</span>
-  <span class="sub">Spire Codex Lift -10.1 · STS2.fun Causal -6.6 · Untapped.gg Run Impact -3.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 23.7% · A5 to A7: 18.6% · A8 to A9: 19.0% · A10+: 13.7%</span>
+     data-stats="Avg impact -6.6 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/sic_em.webp" alt="Sic &#x27;Em" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Sic &#x27;Em</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -10.1 pp, STS2.fun Causal -6.6 pp, Untapped.gg Run Impact -3.0 pp">Avg impact -6.6 pp</p>
+  <p class="tier-pick" data-tier-pick>23.8% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/poke" target="_blank" rel="noopener"
-   data-cname="Poke" data-normal="https://cdn.spire-codex.com/cards-full/stable/poke.webp" data-desc="[gold]Osty[/gold] deals 6 damage."
-   data-stats="Spire Codex Lift -9.9 · STS2.fun Causal -0.8 · Untapped.gg Run Impact -3.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/poke.webp" alt="Poke" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Poke</span>
-  <span class="sub">Spire Codex Lift -9.9 · STS2.fun Causal -0.8 · Untapped.gg Run Impact -3.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 19.7% · A5 to A7: 16.3% · A8 to A9: 16.9% · A10+: 14.5%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-9.9" data-lift-a10="" data-causal="-0.83" data-run-impact="-3" data-pick-all="22.8" data-tip-all="Spire Codex Lift -9.9 pp, STS2.fun Causal -0.8 pp, Untapped.gg Run Impact -3.0 pp" data-tip-a10="STS2.fun Causal -0.8 pp, Untapped.gg Run Impact -3.0 pp" data-pick-a0-a4="19.7485" data-pick-a5-a7="16.2616" data-pick-a8-a9="16.8768" data-pick-a10="14.4895">
+  <a class="card-tilt" href="https://spire-codex.com/cards/poke" target="_blank" rel="noopener"
+     data-cname="Poke" data-normal="https://cdn.spire-codex.com/cards-full/stable/poke.webp" data-desc="[gold]Osty[/gold] deals 6 damage."
+     data-stats="Avg impact -4.6 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/poke.webp" alt="Poke" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Poke</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -9.9 pp, STS2.fun Causal -0.8 pp, Untapped.gg Run Impact -3.0 pp">Avg impact -4.6 pp</p>
+  <p class="tier-pick" data-tier-pick>22.8% pick (All Ascensions)</p>
 </div>
 
-<div class="consensus-tile">
-  
-<a class="card-tilt" href="https://spire-codex.com/cards/afterlife" target="_blank" rel="noopener"
-   data-cname="Afterlife" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterlife.webp" data-desc="[gold]Summon[/gold] 6."
-   data-stats="Spire Codex Lift -9.9 · STS2.fun Causal -0.9 · Untapped.gg Run Impact -3.0">
-  <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterlife.webp" alt="Afterlife" loading="lazy" decoding="async" width="244" height="340"/></span>
-  <span class="cap">Afterlife</span>
-  <span class="sub">Spire Codex Lift -9.9 · STS2.fun Causal -0.9 · Untapped.gg Run Impact -3.0</span>
-</a>
-
-  <span class="asc-mini">STS2.fun pick rates: A0 to A4: 18.9% · A5 to A7: 16.9% · A8 to A9: 16.9% · A10+: 15.5%</span>
+<div class="consensus-tile" data-consensus-item data-lift-all="-9.9" data-lift-a10="" data-causal="-0.86" data-run-impact="-3" data-pick-all="18.5" data-tip-all="Spire Codex Lift -9.9 pp, STS2.fun Causal -0.9 pp, Untapped.gg Run Impact -3.0 pp" data-tip-a10="STS2.fun Causal -0.9 pp, Untapped.gg Run Impact -3.0 pp" data-pick-a0-a4="18.9159" data-pick-a5-a7="16.8923" data-pick-a8-a9="16.9289" data-pick-a10="15.4802">
+  <a class="card-tilt" href="https://spire-codex.com/cards/afterlife" target="_blank" rel="noopener"
+     data-cname="Afterlife" data-normal="https://cdn.spire-codex.com/cards-full/stable/afterlife.webp" data-desc="[gold]Summon[/gold] 6."
+     data-stats="Avg impact -4.6 pp">
+    <span class="foil"><img src="https://cdn.spire-codex.com/cards-full/stable/afterlife.webp" alt="Afterlife" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">Afterlife</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="Spire Codex Lift -9.9 pp, STS2.fun Causal -0.9 pp, Untapped.gg Run Impact -3.0 pp">Avg impact -4.6 pp</p>
+  <p class="tier-pick" data-tier-pick>18.5% pick (All Ascensions)</p>
 </div>
 </div></div>
     <h3 class="section-sub reveal">Consensus key relics</h3>
     <div class="reveal"><div class="relic-list">
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/funerary-mask" target="_blank" rel="noopener" data-cname="Funerary Mask" data-normal="https://spire-codex.com/static/images/relics/funerary_mask.webp" data-desc="At the start of each combat, add [blue]3[/blue] [gold]Souls[/gold] into your [gold]Draw Pile[/gold].">
+<article class="consensus-relic" data-consensus-item data-lift-all="2.3" data-lift-a10="" data-causal="3.4" data-run-impact="4" data-pick-all="0" data-tip-all="Spire Codex Lift +2.3 pp, STS2.fun Causal +3.4 pp, Untapped.gg Run Impact +4.0 pp" data-tip-a10="STS2.fun Causal +3.4 pp, Untapped.gg Run Impact +4.0 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/funerary-mask" target="_blank" rel="noopener"
+     data-cname="Funerary Mask" data-normal="https://spire-codex.com/static/images/relics/funerary_mask.webp"
+     data-desc="At the start of each combat, add [blue]3[/blue] [gold]Souls[/gold] into your [gold]Draw Pile[/gold]." data-stats="Avg impact +3.2 pp">
     <img src="https://spire-codex.com/static/images/relics/funerary_mask.webp" alt="Funerary Mask" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/funerary-mask" target="_blank" rel="noopener">Funerary Mask</a></h3>
     <p class="line">At the start of each combat, add [blue]3[/blue] [gold]Souls[/gold] into your [gold]Draw Pile[/gold].</p>
-    <p class="sub">Lift +2.3 · Win 46.8%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +2.3 pp, STS2.fun Causal +3.4 pp, Untapped.gg Run Impact +4.0 pp">Avg impact +3.2 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +2.3 · STS2.fun Causal +3.4 · Untapped.gg Run Impact +4.0</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/ivory-tile" target="_blank" rel="noopener" data-cname="Ivory Tile" data-normal="https://spire-codex.com/static/images/relics/ivory_tile.webp" data-desc="Whenever you play a card that costs [energy:3] or more, gain [energy:1].">
+<article class="consensus-relic" data-consensus-item data-lift-all="1.6" data-lift-a10="" data-causal="1.67" data-run-impact="8" data-pick-all="0" data-tip-all="Spire Codex Lift +1.6 pp, STS2.fun Causal +1.7 pp, Untapped.gg Run Impact +8.0 pp" data-tip-a10="STS2.fun Causal +1.7 pp, Untapped.gg Run Impact +8.0 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/ivory-tile" target="_blank" rel="noopener"
+     data-cname="Ivory Tile" data-normal="https://spire-codex.com/static/images/relics/ivory_tile.webp"
+     data-desc="Whenever you play a card that costs [energy:3] or more, gain [energy:1]." data-stats="Avg impact +3.8 pp">
     <img src="https://spire-codex.com/static/images/relics/ivory_tile.webp" alt="Ivory Tile" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/ivory-tile" target="_blank" rel="noopener">Ivory Tile</a></h3>
     <p class="line">Whenever you play a card that costs [energy:3] or more, gain [energy:1].</p>
-    <p class="sub">Lift +1.6 · Win 47.1%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +1.6 pp, STS2.fun Causal +1.7 pp, Untapped.gg Run Impact +8.0 pp">Avg impact +3.8 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +1.6 · STS2.fun Causal +1.7 · Untapped.gg Run Impact +8.0</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/bone-flute" target="_blank" rel="noopener" data-cname="Bone Flute" data-normal="https://spire-codex.com/static/images/relics/bone_flute.webp" data-desc="Whenever [gold]Osty[/gold] attacks, gain [blue]2[/blue] [gold]Block[/gold].">
+<article class="consensus-relic" data-consensus-item data-lift-all="-1.5" data-lift-a10="" data-causal="2.13" data-run-impact="5" data-pick-all="0" data-tip-all="Spire Codex Lift -1.5 pp, STS2.fun Causal +2.1 pp, Untapped.gg Run Impact +5.0 pp" data-tip-a10="STS2.fun Causal +2.1 pp, Untapped.gg Run Impact +5.0 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/bone-flute" target="_blank" rel="noopener"
+     data-cname="Bone Flute" data-normal="https://spire-codex.com/static/images/relics/bone_flute.webp"
+     data-desc="Whenever [gold]Osty[/gold] attacks, gain [blue]2[/blue] [gold]Block[/gold]." data-stats="Avg impact +1.9 pp">
     <img src="https://spire-codex.com/static/images/relics/bone_flute.webp" alt="Bone Flute" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/bone-flute" target="_blank" rel="noopener">Bone Flute</a></h3>
     <p class="line">Whenever [gold]Osty[/gold] attacks, gain [blue]2[/blue] [gold]Block[/gold].</p>
-    <p class="sub">Lift -1.5 · Win 43.5%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift -1.5 pp, STS2.fun Causal +2.1 pp, Untapped.gg Run Impact +5.0 pp">Avg impact +1.9 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift -1.5 · STS2.fun Causal +2.1 · Untapped.gg Run Impact +5.0</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/big-hat" target="_blank" rel="noopener" data-cname="Big Hat" data-normal="https://spire-codex.com/static/images/relics/big_hat.webp" data-desc="At the start of each combat, add [blue]2[/blue] random [gold]Ethereal[/gold] cards into your [gold]Hand[/gold].">
+<article class="consensus-relic" data-consensus-item data-lift-all="-2.4" data-lift-a10="" data-causal="3.06" data-run-impact="9" data-pick-all="33.33" data-tip-all="Spire Codex Lift -2.4 pp, STS2.fun Causal +3.1 pp, Untapped.gg Run Impact +9.0 pp" data-tip-a10="STS2.fun Causal +3.1 pp, Untapped.gg Run Impact +9.0 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/big-hat" target="_blank" rel="noopener"
+     data-cname="Big Hat" data-normal="https://spire-codex.com/static/images/relics/big_hat.webp"
+     data-desc="At the start of each combat, add [blue]2[/blue] random [gold]Ethereal[/gold] cards into your [gold]Hand[/gold]." data-stats="Avg impact +3.2 pp">
     <img src="https://spire-codex.com/static/images/relics/big_hat.webp" alt="Big Hat" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/big-hat" target="_blank" rel="noopener">Big Hat</a></h3>
     <p class="line">At the start of each combat, add [blue]2[/blue] random [gold]Ethereal[/gold] cards into your [gold]Hand[/gold].</p>
-    <p class="sub">Lift -2.4 · Win 38.6%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift -2.4 pp, STS2.fun Causal +3.1 pp, Untapped.gg Run Impact +9.0 pp">Avg impact +3.2 pp</p>
+    <p class="tier-pick" data-tier-pick>33.3% pick (All Ascensions)</p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift -2.4 · STS2.fun Causal +3.1 · Untapped.gg Run Impact +9.0</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/cloak-clasp" target="_blank" rel="noopener" data-cname="Cloak Clasp" data-normal="https://spire-codex.com/static/images/relics/cloak_clasp.webp" data-desc="At the end of your turn, gain [blue]1[/blue] [gold]Block[/gold] for each card in your [gold]Hand[/gold].">
+<article class="consensus-relic" data-consensus-item data-lift-all="5.5" data-lift-a10="13.2" data-causal="6.98" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +5.5 pp, STS2.fun Causal +7.0 pp" data-tip-a10="Spire Codex Lift +13.2 pp, STS2.fun Causal +7.0 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/cloak-clasp" target="_blank" rel="noopener"
+     data-cname="Cloak Clasp" data-normal="https://spire-codex.com/static/images/relics/cloak_clasp.webp"
+     data-desc="At the end of your turn, gain [blue]1[/blue] [gold]Block[/gold] for each card in your [gold]Hand[/gold]." data-stats="Avg impact +6.2 pp">
     <img src="https://spire-codex.com/static/images/relics/cloak_clasp.webp" alt="Cloak Clasp" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/cloak-clasp" target="_blank" rel="noopener">Cloak Clasp</a></h3>
     <p class="line">At the end of your turn, gain [blue]1[/blue] [gold]Block[/gold] for each card in your [gold]Hand[/gold].</p>
-    <p class="sub">Lift +5.5 · Win 48.5%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +5.5 pp, STS2.fun Causal +7.0 pp">Avg impact +6.2 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +5.5 · STS2.fun Causal +7.0</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/pocketwatch" target="_blank" rel="noopener" data-cname="Pocketwatch" data-normal="https://spire-codex.com/static/images/relics/pocketwatch.webp" data-desc="Whenever you play [blue]3[/blue] or fewer cards during your turn, draw [blue]3[/blue] additional cards at the start of your next turn.">
+<article class="consensus-relic" data-consensus-item data-lift-all="5.2" data-lift-a10="12.9" data-causal="8.4" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +5.2 pp, STS2.fun Causal +8.4 pp" data-tip-a10="Spire Codex Lift +12.9 pp, STS2.fun Causal +8.4 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/pocketwatch" target="_blank" rel="noopener"
+     data-cname="Pocketwatch" data-normal="https://spire-codex.com/static/images/relics/pocketwatch.webp"
+     data-desc="Whenever you play [blue]3[/blue] or fewer cards during your turn, draw [blue]3[/blue] additional cards at the start of your next turn." data-stats="Avg impact +6.8 pp">
     <img src="https://spire-codex.com/static/images/relics/pocketwatch.webp" alt="Pocketwatch" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/pocketwatch" target="_blank" rel="noopener">Pocketwatch</a></h3>
     <p class="line">Whenever you play [blue]3[/blue] or fewer cards during your turn, draw [blue]3[/blue] additional cards at the start of your next turn.</p>
-    <p class="sub">Lift +5.2 · Win 47.7%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +5.2 pp, STS2.fun Causal +8.4 pp">Avg impact +6.8 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +5.2 · STS2.fun Causal +8.4</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/toxic-egg" target="_blank" rel="noopener" data-cname="Toxic Egg" data-normal="https://spire-codex.com/static/images/relics/toxic_egg.webp" data-desc="Whenever you add a Skill into your [gold]Deck[/gold], [gold]Upgrade[/gold] it.">
+<article class="consensus-relic" data-consensus-item data-lift-all="4.4" data-lift-a10="" data-causal="6.33" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +4.4 pp, STS2.fun Causal +6.3 pp" data-tip-a10="STS2.fun Causal +6.3 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/toxic-egg" target="_blank" rel="noopener"
+     data-cname="Toxic Egg" data-normal="https://spire-codex.com/static/images/relics/toxic_egg.webp"
+     data-desc="Whenever you add a Skill into your [gold]Deck[/gold], [gold]Upgrade[/gold] it." data-stats="Avg impact +5.4 pp">
     <img src="https://spire-codex.com/static/images/relics/toxic_egg.webp" alt="Toxic Egg" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/toxic-egg" target="_blank" rel="noopener">Toxic Egg</a></h3>
     <p class="line">Whenever you add a Skill into your [gold]Deck[/gold], [gold]Upgrade[/gold] it.</p>
-    <p class="sub">Lift +4.4 · Win 42.0%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +4.4 pp, STS2.fun Causal +6.3 pp">Avg impact +5.4 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +4.4 · STS2.fun Causal +6.3</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/toolbox" target="_blank" rel="noopener" data-cname="Toolbox" data-normal="https://spire-codex.com/static/images/relics/toolbox.webp" data-desc="At the start of each combat, choose [blue]1[/blue] of [blue]3[/blue] random Colorless cards and add the chosen card into your [gold]Hand[/gold].">
+<article class="consensus-relic" data-consensus-item data-lift-all="4" data-lift-a10="" data-causal="1.55" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +4.0 pp, STS2.fun Causal +1.6 pp" data-tip-a10="STS2.fun Causal +1.6 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/toolbox" target="_blank" rel="noopener"
+     data-cname="Toolbox" data-normal="https://spire-codex.com/static/images/relics/toolbox.webp"
+     data-desc="At the start of each combat, choose [blue]1[/blue] of [blue]3[/blue] random Colorless cards and add the chosen card into your [gold]Hand[/gold]." data-stats="Avg impact +2.8 pp">
     <img src="https://spire-codex.com/static/images/relics/toolbox.webp" alt="Toolbox" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/toolbox" target="_blank" rel="noopener">Toolbox</a></h3>
     <p class="line">At the start of each combat, choose [blue]1[/blue] of [blue]3[/blue] random Colorless cards and add the chosen card into your [gold]Hand[/gold].</p>
-    <p class="sub">Lift +4.0 · Win 49.5%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +4.0 pp, STS2.fun Causal +1.6 pp">Avg impact +2.8 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +4.0 · STS2.fun Causal +1.6</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/lava-lamp" target="_blank" rel="noopener" data-cname="Lava Lamp" data-normal="https://spire-codex.com/static/images/relics/lava_lamp.webp" data-desc="At the end of combat, [gold]Upgrade[/gold] all card rewards if you took no damage.">
+<article class="consensus-relic" data-consensus-item data-lift-all="3.9" data-lift-a10="" data-causal="6.46" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +3.9 pp, STS2.fun Causal +6.5 pp" data-tip-a10="STS2.fun Causal +6.5 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/lava-lamp" target="_blank" rel="noopener"
+     data-cname="Lava Lamp" data-normal="https://spire-codex.com/static/images/relics/lava_lamp.webp"
+     data-desc="At the end of combat, [gold]Upgrade[/gold] all card rewards if you took no damage." data-stats="Avg impact +5.2 pp">
     <img src="https://spire-codex.com/static/images/relics/lava_lamp.webp" alt="Lava Lamp" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/lava-lamp" target="_blank" rel="noopener">Lava Lamp</a></h3>
     <p class="line">At the end of combat, [gold]Upgrade[/gold] all card rewards if you took no damage.</p>
-    <p class="sub">Lift +3.9 · Win 46.0%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +3.9 pp, STS2.fun Causal +6.5 pp">Avg impact +5.2 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +3.9 · STS2.fun Causal +6.5</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/mystic-lighter" target="_blank" rel="noopener" data-cname="Mystic Lighter" data-normal="https://spire-codex.com/static/images/relics/mystic_lighter.webp" data-desc="[gold]Enchanted[/gold] Attacks deal [blue]9[/blue] additional damage.">
+<article class="consensus-relic" data-consensus-item data-lift-all="3.2" data-lift-a10="" data-causal="4.77" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +3.2 pp, STS2.fun Causal +4.8 pp" data-tip-a10="STS2.fun Causal +4.8 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/mystic-lighter" target="_blank" rel="noopener"
+     data-cname="Mystic Lighter" data-normal="https://spire-codex.com/static/images/relics/mystic_lighter.webp"
+     data-desc="[gold]Enchanted[/gold] Attacks deal [blue]9[/blue] additional damage." data-stats="Avg impact +4.0 pp">
     <img src="https://spire-codex.com/static/images/relics/mystic_lighter.webp" alt="Mystic Lighter" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/mystic-lighter" target="_blank" rel="noopener">Mystic Lighter</a></h3>
     <p class="line">[gold]Enchanted[/gold] Attacks deal [blue]9[/blue] additional damage.</p>
-    <p class="sub">Lift +3.2 · Win 54.7%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +3.2 pp, STS2.fun Causal +4.8 pp">Avg impact +4.0 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +3.2 · STS2.fun Causal +4.8</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/mango" target="_blank" rel="noopener" data-cname="Mango" data-normal="https://spire-codex.com/static/images/relics/mango.webp" data-desc="Upon pickup, raise your Max HP by [blue]14[/blue].">
+<article class="consensus-relic" data-consensus-item data-lift-all="2.5" data-lift-a10="" data-causal="4.14" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +2.5 pp, STS2.fun Causal +4.1 pp" data-tip-a10="STS2.fun Causal +4.1 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/mango" target="_blank" rel="noopener"
+     data-cname="Mango" data-normal="https://spire-codex.com/static/images/relics/mango.webp"
+     data-desc="Upon pickup, raise your Max HP by [blue]14[/blue]." data-stats="Avg impact +3.3 pp">
     <img src="https://spire-codex.com/static/images/relics/mango.webp" alt="Mango" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/mango" target="_blank" rel="noopener">Mango</a></h3>
     <p class="line">Upon pickup, raise your Max HP by [blue]14[/blue].</p>
-    <p class="sub">Lift +2.5 · Win 47.3%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +2.5 pp, STS2.fun Causal +4.1 pp">Avg impact +3.3 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
 
-  <p class="sub source-metrics">Spire Codex Lift +2.5 · STS2.fun Causal +4.1</p>
-</div>
-
-<div class="consensus-relic">
-  
-<article class="relic-row">
-  <a class="relic-art" href="https://spire-codex.com/relics/mummified-hand" target="_blank" rel="noopener" data-cname="Mummified Hand" data-normal="https://spire-codex.com/static/images/relics/mummified_hand.webp" data-desc="Whenever you play a Power, a random card in your [gold]Hand[/gold] is free to play that turn.">
+<article class="consensus-relic" data-consensus-item data-lift-all="1.8" data-lift-a10="" data-causal="4.28" data-run-impact="" data-pick-all="0" data-tip-all="Spire Codex Lift +1.8 pp, STS2.fun Causal +4.3 pp" data-tip-a10="STS2.fun Causal +4.3 pp">
+  <a class="relic-art" href="https://spire-codex.com/relics/mummified-hand" target="_blank" rel="noopener"
+     data-cname="Mummified Hand" data-normal="https://spire-codex.com/static/images/relics/mummified_hand.webp"
+     data-desc="Whenever you play a Power, a random card in your [gold]Hand[/gold] is free to play that turn." data-stats="Avg impact +3.0 pp">
     <img src="https://spire-codex.com/static/images/relics/mummified_hand.webp" alt="Mummified Hand" loading="lazy" decoding="async" width="64" height="64"/>
   </a>
   <div>
     <h3><a href="https://spire-codex.com/relics/mummified-hand" target="_blank" rel="noopener">Mummified Hand</a></h3>
     <p class="line">Whenever you play a Power, a random card in your [gold]Hand[/gold] is free to play that turn.</p>
-    <p class="sub">Lift +1.8 · Win 45.5%</p>
+    <p class="avg-impact" data-avg-impact title="Spire Codex Lift +1.8 pp, STS2.fun Causal +4.3 pp">Avg impact +3.0 pp</p>
+    <p class="tier-pick" data-tier-pick hidden></p>
   </div>
 </article>
-
-  <p class="sub source-metrics">Spire Codex Lift +1.8 · STS2.fun Causal +4.3</p>
-</div>
 </div></div>
   </section>
 
   <section class="beat" id="ascension-strategy">
     <h2 class="reveal">Strategy by Ascension bracket</h2>
-    <p class="line reveal">Switch between All Ascensions (A0 to A10) and Ascension 10 below. Spire Codex does not publish separate A0 through A9 card or relic brackets.</p>
-    <div class="ascension-controls reveal" role="tablist" aria-label="Ascension view">
-      <button type="button" role="tab" id="tab-all_asc" data-ascension-view="all_asc" aria-controls="panel-all_asc" aria-selected="true">All Ascensions (A0 to A10)</button><button type="button" role="tab" id="tab-a10" data-ascension-view="a10" aria-controls="panel-a10" aria-selected="false">Ascension 10</button>
-    </div>
+    <p class="line reveal">Spire Codex drafting tables follow the Ascension filter above.</p>
     
 <div class="ascension-panel" role="tabpanel" id="panel-all_asc"
      aria-labelledby="tab-all_asc"
      data-ascension-panel="all_asc"
      >
+  <h3 class="section-sub">All Ascensions Spire Codex tables</h3>
   <p class="scope-note">Standard mode, Ascensions A0 to A10, patch v0.111.1. Upgrade smith metrics use the same Ascension and mode scope across all builds (Spire Codex rejects version parts on upgrade brackets).</p>
   <p class="scope-meta">Sample: 21322 The Necrobinder seats · card bracket <code>standard:v0.111.1</code> · baseline win rate 26.0%</p>
   
@@ -1259,6 +1201,7 @@ Deals additional damage equal to [gold]Osty&#x27;s[/gold] [gold]Max HP[/gold]."
      aria-labelledby="tab-a10"
      data-ascension-panel="a10"
      hidden>
+  <h3 class="section-sub">A10+ Spire Codex tables</h3>
   <p class="scope-note">Standard mode, Ascension 10 only, across all builds. Spire Codex exposes A10 as its only Ascension metrics key (no A0 through A9 card or relic brackets).</p>
   <p class="scope-meta">Sample: 166265 The Necrobinder seats · card bracket <code>standard:a10</code> · baseline win rate 28.8%</p>
   
@@ -1847,6 +1790,7 @@ Deals 5 additional damage for ALL your other [gold]Osty[/gold] Attacks."
     <ul>
       <li><a href="https://spire-codex.com/characters/necrobinder" target="_blank" rel="noopener">Spire Codex character page</a></li>
       <li>Default card bracket <code>standard:v0.111.1</code>; default upgrade bracket <code>standard</code>; data through 2026-12-24 12:19:02.908000.</li>
+      <li>Avg impact is the simple mean of available Spire Codex Lift, STS2.fun Causal, and Untapped.gg Run Impact scores in percentage points. Hover Avg impact for each source.</li>
     </ul>
   </section>
 </div>

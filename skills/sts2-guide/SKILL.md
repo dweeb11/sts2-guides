@@ -72,7 +72,7 @@ Refresh needs network access to Spire Codex and STS2.fun. Untapped.gg scrape nee
 | STS2.fun | Causal, Win%, Pick%, `data-asc-data` buckets | Card buckets A0 to A4, A5 to A7, A8 to A9, A10+ from server HTML |
 | Untapped.gg | Pick%, Run Impact (cards); Run Impact / Bought% / Offered (relics) | Ascension 7 to 10 hydrated pages |
 
-Character pages rank cards and relics by cross-source agreement without printing source-count badges. Missing sources are skipped. Never invent a value for a missing source.
+Character pages rank cards and relics by cross-source agreement. Each consensus tile shows one `Avg impact` line (simple mean of available Spire Codex Lift, STS2.fun Causal, and Untapped.gg Run Impact scores in percentage points; hover for per-source values) plus the pick rate for the selected Ascension filter tier. Missing sources are skipped. Never invent a value for a missing source.
 
 Cached raw extracts live under `docs/data/sources/` (`sts2fun.json`, `untapped.json`). Matching uses card/relic ids first, then normalized names.
 
@@ -120,13 +120,14 @@ Climbing A1 through A10 uses `/api/ascensions` names and descriptions plus plain
 2. Win rate by Ascension table from `ascension_matrix` (all builds, labeled)
 3. Climbing A1 through A10 modifier and strategy breakdown from `/api/ascensions`
 4. Core archetypes and win conditions (patch history, not Ascension-split)
-5. Highest-agreement cards, traps, and relics with per-source metrics (no source-count badges)
-6. In-page Ascension view selector (`all_asc` vs `a10`) for Spire Codex bracket tables
-7. Per view: Act 1 / Act 2 / Act 3+ drafting priorities
-8. Per view: Top cards by Lift and by Win% (tap/click preview)
-9. Per view: Trap cards to skip
-10. Per view: Key relics and Ancient (boss-style) relic picks
-11. Per view: Upgrade priorities
+5. One Ascension filter: All Ascensions, A0 to A4, A5 to A7, A8 to A9, A10+
+6. Highest-agreement cards, traps, and relics with Avg impact plus the selected-tier pick rate
+7. Spire Codex strategy tables follow the filter (`standard:v0.111.1` for All Ascensions and mid tiers; `standard:a10` for A10+)
+8. Per Codex bracket: Act 1 / Act 2 / Act 3+ drafting priorities
+9. Per Codex bracket: Top cards by Lift and by Win% (tap/click preview)
+10. Per Codex bracket: Trap cards to skip
+11. Per Codex bracket: Key relics and Ancient (boss-style) relic picks
+12. Per Codex bracket: Upgrade priorities
 
 ## Verification
 
@@ -141,5 +142,7 @@ Climbing A1 through A10 uses `/api/ascensions` names and descriptions plus plain
 - [ ] Sticky header uses an opaque background (no content bleed through nav)
 - [ ] Climbing A1 through A10 uses `/api/ascensions` names with no fabricated per-level card stats
 - [ ] Character intro copy has no literal markdown backticks around `a10`
-- [ ] Consensus ranking and Overview source method section are present (no source-count badges on cards)
+- [ ] Consensus ranking shows Avg impact with hover source tooltip and one tier pick-rate line
+- [ ] One Ascension filter row (All Ascensions, A0 to A4, A5 to A7, A8 to A9, A10+) controls page tables and captions
+- [ ] Overview source method section explains Avg impact
 - [ ] Fool / Blitz / Dread stay excluded from pages and source extracts

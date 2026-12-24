@@ -51,7 +51,7 @@ ASCENSION_VIEWS = (
         "id": "all_asc",
         "label": "All Ascensions",
         "short_label": "All Ascensions",
-        "button_label": "All Ascensions (A0 to A10)",
+        "button_label": "All Ascensions",
         "card_bracket": f"standard:{PATCH_VERSION}",
         "relic_bracket": f"standard:{PATCH_VERSION}",
         "upgrade_bracket": "standard",
@@ -63,9 +63,9 @@ ASCENSION_VIEWS = (
     },
     {
         "id": "a10",
-        "label": "Ascension 10",
-        "short_label": "A10",
-        "button_label": "Ascension 10",
+        "label": "A10+",
+        "short_label": "A10+",
+        "button_label": "A10+",
         "card_bracket": "standard:a10",
         "relic_bracket": "standard:a10",
         "upgrade_bracket": "standard:a10",
@@ -618,8 +618,9 @@ def build_character_bundle(
         "ascension_breakdown": {
             "default_view": DEFAULT_VIEW_ID,
             "note": (
-                "Switch between All Ascensions (A0 to A10) and Ascension 10 below. "
-                "Spire Codex does not publish separate A0 through A9 card or relic brackets."
+                "One Ascension filter controls consensus pick rates and Spire Codex tables. "
+                "All Ascensions, A0 to A4, A5 to A7, and A8 to A9 keep Spire Codex on All Ascensions. "
+                "A10+ switches Spire Codex to standard:a10."
             ),
             "views": views,
         },

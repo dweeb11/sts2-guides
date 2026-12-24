@@ -607,33 +607,45 @@ html[data-theme="light"] .climb-card { border-color: rgba(0, 0, 0, 0.08); }
 
 .consensus-tile {
   min-width: 0;
+  display: grid;
+  gap: 4px;
+  align-content: start;
 }
 .consensus-row {
   align-items: start;
 }
-.asc-mini {
-  display: block;
-  margin-top: 6px;
-  font-size: 11px;
+.avg-impact {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--cyan);
+  cursor: help;
+}
+.tier-pick {
+  margin: 0;
+  font-size: 0.82rem;
   color: var(--mute);
   line-height: 1.35;
 }
+.tier-pick[hidden] {
+  display: none !important;
+}
 .consensus-relic {
   display: grid;
-  gap: 6px;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 10px 12px;
+  align-items: start;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(138, 155, 176, 0.25);
 }
-.consensus-relic .relic-row {
-  border-bottom: 0;
-  padding-bottom: 0;
-}
-.source-metrics {
-  margin: 0 0 10px 76px !important;
+.consensus-relic .avg-impact,
+.consensus-relic .tier-pick {
+  margin-top: 2px;
 }
 
 @media (max-width: 640px) {
   .cine-nav nav { width: 100%; margin-left: 0; gap: 10px; }
   .theme-controls { margin-left: auto; }
-  .source-metrics { margin-left: 0 !important; }
 }
 
 @media print {

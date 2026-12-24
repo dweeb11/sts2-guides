@@ -37,10 +37,10 @@
   </section>
 
   <section class="beat" id="ascension-framing">
-    <h2 class="reveal">Ascension brackets used on character pages</h2>
-    <p class="line reveal">Spire Codex card and relic metrics support All Ascensions (A0 to A10) and Ascension 10 (<code>a10</code>). There are no A0 through A9 card or relic brackets. Each character page switches card priorities, trap cards, relics, and upgrades between those two scopes.</p>
+    <h2 class="reveal">Ascension filter on character pages</h2>
+    <p class="line reveal">Each character page has one Ascension filter: All Ascensions, A0 to A4, A5 to A7, A8 to A9, and A10+. Spire Codex only publishes All Ascensions and Ascension 10 (<code>a10</code>) card or relic brackets. Mid-tier filters keep Spire Codex on All Ascensions and change the STS2.fun pick-rate line under consensus tiles.</p>
     <ul class="plain-list reveal">
-      <li><strong>All Ascensions</strong>: cards and relics on <code>standard:v0.111.1</code>; upgrades on <code>standard</code>. Standard mode, Ascensions A0 to A10, patch v0.111.1. Upgrade smith metrics use the same Ascension and mode scope across all builds (Spire Codex rejects version parts on upgrade brackets).</li><li><strong>Ascension 10</strong>: cards and relics on <code>standard:a10</code>; upgrades on <code>standard:a10</code>. Standard mode, Ascension 10 only, across all builds. Spire Codex exposes A10 as its only Ascension metrics key (no A0 through A9 card or relic brackets).</li>
+      <li><strong>All Ascensions</strong>, <strong>A0 to A4</strong>, <strong>A5 to A7</strong>, and <strong>A8 to A9</strong>: Spire Codex cards and relics on <code>standard:v0.111.1</code>; upgrades on <code>standard</code>. Pick rates under consensus tiles use the selected STS2.fun Ascension tier (or overall pick rate for All Ascensions).</li><li><strong>A10+</strong>: Spire Codex cards, relics, and upgrades on <code>standard:a10</code>. Consensus pick rates use the STS2.fun A10+ bucket. Standard mode, Ascension 10 only, across all builds. Spire Codex exposes A10 as its only Ascension metrics key (no A0 through A9 card or relic brackets).</li>
     </ul>
   </section>
 
@@ -208,8 +208,9 @@
   <section class="beat sources" id="sources">
     <h2>Sources and agreement method</h2>
     <p class="line">Character pages rank highest-agreement cards and relics across Spire Codex, STS2.fun, and Untapped.gg. Missing sources are skipped. No values are invented.</p>
+    <p class="line">Avg impact is the simple mean of the available win-rate impact scores in percentage points from Spire Codex Lift, STS2.fun Causal, and Untapped.gg Run Impact. Those three metrics use slightly different baselines and samples. Hover the Avg impact line to see each source value. When A10+ is selected, Spire Codex Lift inside that mean uses the <code>standard:a10</code> bracket when available.</p>
     <ul>
-      <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a>: Lift / Win% / Pick% on <code>standard:v0.111.1</code> (All Ascensions) and <code>standard:a10</code> (Ascension 10).</li>
+      <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a>: Lift / Win% / Pick% on <code>standard:v0.111.1</code> (All Ascensions) and <code>standard:a10</code> (A10+).</li>
       <li><a href="https://sts2.fun/cards" target="_blank" rel="noopener">STS2.fun</a>: Causal / Win% / Pick% from server-rendered HTML, plus card pick-rate buckets A0 to A4, A5 to A7, A8 to A9, and A10+.</li>
       <li><a href="https://sts2.untapped.gg/en/cards" target="_blank" rel="noopener">Untapped.gg</a>: Pick% and Run Impact from hydrated pages, scoped to Ascension 7 to 10.</li>
       <li>OpenAPI: <a href="https://spire-codex.com/openapi.json" target="_blank" rel="noopener">spire-codex.com/openapi.json</a>.</li>

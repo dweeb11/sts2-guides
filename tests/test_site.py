@@ -14,7 +14,9 @@ SKILL = ROOT / "skills" / "sts2-guide" / "SKILL.md"
 
 MAIN = {"ironclad", "silent", "regent", "necrobinder", "defect"}
 BETA = {"fool", "blitz", "dread"}
-EM_DASH = re.compile(r"(?:—)|(?:–)|(?:&#8212;)|(?:&mdash;)|(?:&#x2014;)|(?<!\S)--(?!\S)")
+EM_DASH = re.compile(
+    r"(?:\u2014)|(?:\u2013)|(?:&#8212;)|(?:&mdash;)|(?:&#x2014;)|(?<!\S)--(?!\S)"
+)
 HREF = re.compile(r'href="([^"]+)"')
 SRC = re.compile(r'src="([^"]+)"')
 
@@ -53,18 +55,35 @@ class SiteTests(unittest.TestCase):
             self.assertGreaterEqual(len(series), 11, slug)
 
     def test_zero_em_dashes(self):
-        paths = list(DOCS.rglob("*")) + [SKILL, ROOT / "README.md"]
+        paths = (
+            list(DOCS.rglob("*"))
+            + list((ROOT / "scripts").rglob("*"))
+            + list((ROOT / "tests").rglob("*"))
+            + [SKILL, ROOT / "README.md"]
+        )
         for path in paths:
             if not path.is_file():
                 continue
-            if path.suffix.lower() not in {".html", ".md", ".css", ".js", ".json", ".txt"}:
+            if path.suffix.lower() not in {
+                ".html",
+                ".md",
+                ".css",
+                ".js",
+                ".json",
+                ".txt",
+                ".py",
+            }:
                 continue
             if "node_modules" in path.parts:
                 continue
             text = path.read_text(encoding="utf-8")
-            # Allow CSS/JS decrement operators and HTML comments elsewhere; ban dash punctuation.
-            if path.suffix.lower() in {".css", ".js"}:
-                bad = re.search(r"(?:—)|(?:–)|(?:&mdash;)|(?:&#8212;)|(?:&#x2014;)", text)
+            # Allow CSS/JS decrement operators. Python scrubbers may mention HTML
+            # entity names when stripping them from upstream data.
+            suffix = path.suffix.lower()
+            if suffix in {".css", ".js"}:
+                bad = re.search(r"[\u2014\u2013]", text)
+            elif suffix == ".py":
+                bad = re.search(r"[\u2014\u2013]|(?<!\S)--(?!\S)", text)
             else:
                 bad = EM_DASH.search(text)
             self.assertIsNone(bad, f"em dash-like token in {path.relative_to(ROOT)}")
@@ -93,8 +112,12 @@ class SiteTests(unittest.TestCase):
         self.assertNotIn("(`a10`)", overview)
         self.assertIn("<code>a10</code>", overview)
         self.assertIn("Sources and agreement method", overview)
+        self.assertIn("Avg impact", overview)
+        self.assertIn("simple mean", overview)
         self.assertIn("STS2.fun", overview)
         self.assertIn("Untapped.gg", overview)
+        self.assertIn("A0 to A4", overview)
+        self.assertIn("A10+", overview)
 
         asc = json.loads((DOCS / "data" / "ascensions.json").read_text(encoding="utf-8"))
         climbing = asc.get("climbing") or []
@@ -117,29 +140,35 @@ class SiteTests(unittest.TestCase):
             self.assertTrue(bundle["consensus"]["cards"]["top_cards"], slug)
             self.assertIn('id="consensus"', text)
             self.assertIn("Highest-agreement picks", text)
-            self.assertIn(
-                "Top cards, traps, and relics ranked by agreement across Spire Codex, STS2.fun, and Untapped.gg.",
-                text,
-            )
+            self.assertIn("Avg impact", text)
+            self.assertIn("data-avg-impact", text)
+            self.assertIn("data-tier-pick", text)
+            self.assertIn('id="ascension-filter"', text)
+            self.assertIn('aria-label="Ascension filter"', text)
+            self.assertIn('data-ascension-view="all_asc"', text)
+            self.assertIn('data-ascension-view="a0_a4"', text)
+            self.assertIn('data-ascension-view="a5_a7"', text)
+            self.assertIn('data-ascension-view="a8_a9"', text)
+            self.assertIn('data-ascension-view="a10"', text)
+            self.assertIn(">All Ascensions<", text)
+            self.assertIn(">A0 to A4<", text)
+            self.assertIn(">A5 to A7<", text)
+            self.assertIn(">A8 to A9<", text)
+            self.assertIn(">A10+<", text)
             self.assertNotIn("agree-badge", text)
             self.assertNotIn("/3 sources", text)
             self.assertNotIn("/2 sources", text)
             self.assertNotIn("Badges show exact sources", text)
+            self.assertNotIn("STS2.fun pick rates:", text)
+            self.assertNotIn(" · STS2.fun Causal ", text)
             self.assertIn('id="ascension-strategy"', text)
-            self.assertIn('role="tablist"', text)
-            self.assertIn('aria-label="Ascension view"', text)
-            self.assertIn('data-ascension-view="all_asc"', text)
-            self.assertIn('data-ascension-view="a10"', text)
-            self.assertIn("All Ascensions (A0 to A10)", text)
-            self.assertIn(">Ascension 10<", text)
+            self.assertEqual(text.count('role="tablist"'), 1, slug)
             self.assertIn('id="climbing"', text)
             self.assertIn("Swarming Elites", text)
             self.assertNotIn("(`a10`)", text)
             self.assertNotIn("They are page filters, not site navigation.", text)
-            self.assertIn(
-                "Switch between All Ascensions (A0 to A10) and Ascension 10 below.",
-                text,
-            )
+            self.assertNotIn("All Ascensions (A0 to A10)", text)
+            self.assertNotIn(">Ascension 10<", text)
             # Ascension controls must not live inside the site destination nav.
             nav_chunk = text.split("<nav aria-label=\"Site\">", 1)[1].split("</nav>", 1)[0]
             self.assertNotIn("data-ascension-view", nav_chunk)

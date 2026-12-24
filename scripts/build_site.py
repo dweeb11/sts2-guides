@@ -14,7 +14,61 @@ DATA = ROOT / "docs" / "data"
 DOCS = ROOT / "docs"
 
 MAIN_CHARACTERS = ("ironclad", "silent", "regent", "necrobinder", "defect")
-FORBIDDEN = re.compile(r"(?:—)|(?:–)|(?:&#8212;)|(?:&mdash;)|(?:&#x2014;)", re.I)
+FORBIDDEN = re.compile(
+    r"(?:\u2014)|(?:\u2013)|(?:&#8212;)|(?:&mdash;)|(?:&#x2014;)",
+    re.I,
+)
+
+# Page Ascension filter. Mid tiers reuse Spire Codex All Ascensions metrics and
+# only change the STS2.fun pick-rate caption. A10+ switches Codex to standard:a10.
+ASCENSION_FILTERS = (
+    {
+        "id": "all_asc",
+        "label": "All Ascensions",
+        "codex_view": "all_asc",
+        "pick_key": "all",
+        "pick_label": "All Ascensions",
+    },
+    {
+        "id": "a0_a4",
+        "label": "A0 to A4",
+        "codex_view": "all_asc",
+        "pick_key": "a0_a4",
+        "pick_label": "A0 to A4",
+        "sts2fun_label": "A0 to A4",
+    },
+    {
+        "id": "a5_a7",
+        "label": "A5 to A7",
+        "codex_view": "all_asc",
+        "pick_key": "a5_a7",
+        "pick_label": "A5 to A7",
+        "sts2fun_label": "A5 to A7",
+    },
+    {
+        "id": "a8_a9",
+        "label": "A8 to A9",
+        "codex_view": "all_asc",
+        "pick_key": "a8_a9",
+        "pick_label": "A8 to A9",
+        "sts2fun_label": "A8 to A9",
+    },
+    {
+        "id": "a10",
+        "label": "A10+",
+        "codex_view": "a10",
+        "pick_key": "a10",
+        "pick_label": "A10+",
+        "sts2fun_label": "A10+",
+    },
+)
+DEFAULT_FILTER_ID = "all_asc"
+STS2FUN_LABEL_TO_KEY = {
+    "A0 to A4": "a0_a4",
+    "A5 to A7": "a5_a7",
+    "A8 to A9": "a8_a9",
+    "A10+": "a10",
+}
 
 
 def load(path: Path):
@@ -130,71 +184,272 @@ def list_cards(items: list, empty: str) -> str:
     return f'<div class="face-row tilt-scene">{tiles}</div>'
 
 
-def source_metric_bits(sources: dict) -> str:
-    bits = []
-    for key in ("spire_codex", "sts2fun", "untapped"):
-        src = (sources or {}).get(key)
-        if not src:
-            continue
-        label = src.get("label") or key
-        metric = src.get("metric") or ""
-        value = src.get("value")
-        if value is None:
-            bits.append(f"{label}: n/a")
-            continue
-        if metric.lower() == "lift" or metric.lower() == "causal" or metric.lower() == "run impact":
-            bits.append(f"{label} {metric} {float(value):+.1f}")
-        else:
-            bits.append(f"{label} {metric} {value}")
-    return " · ".join(bits)
+def fmt_pp(value: float) -> str:
+    return f"{float(value):+.1f} pp"
 
 
-def consensus_card_tile(card: dict, *, trap: bool = False) -> str:
-    # trap is kept for call-site clarity; ranking already selected trap vs top lists.
-    _ = trap
-    metrics = source_metric_bits(card.get("sources") or {})
-    asc = card.get("sts2fun_asc_pick_rates") or []
-    asc_line = ""
-    if asc:
-        parts = []
-        for bucket in asc:
-            rate = bucket.get("pick_rate")
-            if rate is None:
+def mean_impact(values: list[float]) -> float | None:
+    nums = [float(v) for v in values if v is not None]
+    if not nums:
+        return None
+    return sum(nums) / len(nums)
+
+
+def impact_tooltip(parts: list[tuple[str, float]]) -> str:
+    return ", ".join(f"{label} {fmt_pp(value)}" for label, value in parts)
+
+
+def view_metric_index(view: dict, *, relics: bool = False) -> dict[str, dict]:
+    """Map entity id -> {lift, pick_rate} from Spire Codex view lists."""
+    out: dict[str, dict] = {}
+
+    def eat(rows):
+        for row in rows or []:
+            rid = row.get("id")
+            if not rid:
                 continue
-            parts.append(f"{bucket.get('label')}: {pct(rate)}")
-        if parts:
-            asc_line = f'<span class="asc-mini">STS2.fun pick rates: {esc(" · ".join(parts))}</span>'
-    base = card_tile(card, caption=metrics or None)
+            slot = out.setdefault(rid, {})
+            if row.get("lift") is not None:
+                slot["lift"] = row.get("lift")
+            if row.get("pick_rate") is not None:
+                slot["pick_rate"] = row.get("pick_rate")
+
+    if relics:
+        eat(view.get("key_relics"))
+        eat(view.get("boss_relics"))
+    else:
+        eat(view.get("top_cards_by_lift"))
+        eat(view.get("top_cards_by_win_rate"))
+        eat(view.get("trap_cards"))
+        for act_rows in (view.get("act_priorities") or {}).values():
+            eat(act_rows)
+    return out
+
+
+def consensus_impact_fields(
+    item: dict,
+    *,
+    lift_a10: float | None = None,
+    pick_a10: float | None = None,
+) -> dict:
+    sources = item.get("sources") or {}
+    codex = sources.get("spire_codex") or {}
+    fun = sources.get("sts2fun") or {}
+    unt = sources.get("untapped") or {}
+
+    lift_all = codex.get("value")
+    if lift_all is None:
+        lift_all = item.get("lift")
+    if lift_a10 is None:
+        lift_a10 = codex.get("value_a10")
+    causal = fun.get("value")
+    run_impact = unt.get("value")
+
+    pick_all = codex.get("pick_rate")
+    if pick_all is None:
+        pick_all = item.get("pick_rate")
+    if pick_all is None:
+        pick_all = fun.get("pick_rate")
+    if pick_a10 is None:
+        pick_a10 = codex.get("pick_rate_a10")
+
+    tier_picks: dict[str, float] = {}
+    for bucket in item.get("sts2fun_asc_pick_rates") or fun.get("asc_pick_rates") or []:
+        key = STS2FUN_LABEL_TO_KEY.get(bucket.get("label") or "")
+        if key and bucket.get("pick_rate") is not None:
+            tier_picks[key] = float(bucket["pick_rate"])
+
+    avg_all = mean_impact([lift_all, causal, run_impact])
+    avg_a10 = mean_impact([lift_a10 if lift_a10 is not None else None, causal, run_impact])
+    # If A10 Lift is missing, average the non-Codex sources only when A10+ is selected.
+    if avg_a10 is None:
+        avg_a10 = mean_impact([causal, run_impact])
+
+    tip_all_parts = []
+    tip_a10_parts = []
+    if lift_all is not None:
+        tip_all_parts.append(("Spire Codex Lift", float(lift_all)))
+    if lift_a10 is not None:
+        tip_a10_parts.append(("Spire Codex Lift", float(lift_a10)))
+    if causal is not None:
+        tip_all_parts.append(("STS2.fun Causal", float(causal)))
+        tip_a10_parts.append(("STS2.fun Causal", float(causal)))
+    if run_impact is not None:
+        tip_all_parts.append(("Untapped.gg Run Impact", float(run_impact)))
+        tip_a10_parts.append(("Untapped.gg Run Impact", float(run_impact)))
+
+    return {
+        "lift_all": lift_all,
+        "lift_a10": lift_a10,
+        "causal": causal,
+        "run_impact": run_impact,
+        "pick_all": pick_all,
+        "pick_a10_codex": pick_a10,
+        "tier_picks": tier_picks,
+        "avg_all": avg_all,
+        "avg_a10": avg_a10 if tip_a10_parts else avg_all,
+        "tip_all": impact_tooltip(tip_all_parts),
+        "tip_a10": impact_tooltip(tip_a10_parts) if tip_a10_parts else impact_tooltip(tip_all_parts),
+    }
+
+
+def attr_num(value) -> str:
+    if value is None:
+        return ""
+    return f"{float(value):.6g}"
+
+
+def consensus_card_tile(
+    card: dict,
+    *,
+    trap: bool = False,
+    lift_a10: float | None = None,
+    pick_a10: float | None = None,
+) -> str:
+    _ = trap
+    fields = consensus_impact_fields(card, lift_a10=lift_a10, pick_a10=pick_a10)
+    name = card.get("name") or card.get("id")
+    src = card.get("image_url_card") or card.get("image_url") or ""
+    href = card.get("codex_url") or "#"
+    desc = card.get("description") or ""
+    avg_text = (
+        f"Avg impact {fmt_pp(fields['avg_all'])}"
+        if fields["avg_all"] is not None
+        else "Avg impact n/a"
+    )
+    pick_text = ""
+    if fields["pick_all"] is not None:
+        pick_text = f"{pct(fields['pick_all'])} pick (All Ascensions)"
+
+    data_attrs = [
+        f'data-lift-all="{esc(attr_num(fields["lift_all"]))}"',
+        f'data-lift-a10="{esc(attr_num(fields["lift_a10"]))}"',
+        f'data-causal="{esc(attr_num(fields["causal"]))}"',
+        f'data-run-impact="{esc(attr_num(fields["run_impact"]))}"',
+        f'data-pick-all="{esc(attr_num(fields["pick_all"]))}"',
+        f'data-tip-all="{esc(fields["tip_all"])}"',
+        f'data-tip-a10="{esc(fields["tip_a10"])}"',
+    ]
+    for key, rate in fields["tier_picks"].items():
+        data_attrs.append(f'data-pick-{key.replace("_", "-")}="{esc(attr_num(rate))}"')
+
+    pick_html = (
+        f'<p class="tier-pick" data-tier-pick>{esc(pick_text)}</p>'
+        if pick_text
+        else '<p class="tier-pick" data-tier-pick hidden></p>'
+    )
     return f"""
-<div class="consensus-tile">
-  {base}
-  {asc_line}
+<div class="consensus-tile" data-consensus-item {" ".join(data_attrs)}>
+  <a class="card-tilt" href="{esc(href)}" target="_blank" rel="noopener"
+     data-cname="{esc(name)}" data-normal="{esc(src)}" data-desc="{esc(desc)}"
+     data-stats="{esc(avg_text)}">
+    <span class="foil"><img src="{esc(src)}" alt="{esc(name)}" loading="lazy" decoding="async" width="244" height="340"/></span>
+    <span class="cap">{esc(name)}</span>
+  </a>
+  <p class="avg-impact" data-avg-impact title="{esc(fields['tip_all'])}">{esc(avg_text)}</p>
+  {pick_html}
 </div>
 """
 
 
-def consensus_card_list(items: list, empty: str, *, trap: bool = False) -> str:
+def consensus_card_list(
+    items: list,
+    empty: str,
+    *,
+    trap: bool = False,
+    a10_index: dict | None = None,
+) -> str:
     if not items:
         return f'<p class="line">{esc(empty)}</p>'
-    tiles = "".join(consensus_card_tile(c, trap=trap) for c in items)
-    return f'<div class="face-row consensus-row tilt-scene">{tiles}</div>'
+    a10_index = a10_index or {}
+    tiles = []
+    for card in items:
+        meta = a10_index.get(card.get("id") or "") or {}
+        tiles.append(
+            consensus_card_tile(
+                card,
+                trap=trap,
+                lift_a10=meta.get("lift"),
+                pick_a10=meta.get("pick_rate"),
+            )
+        )
+    return f'<div class="face-row consensus-row tilt-scene">{"".join(tiles)}</div>'
 
 
-def consensus_relic_list(items: list, empty: str) -> str:
+def consensus_relic_list(items: list, empty: str, *, a10_index: dict | None = None) -> str:
     if not items:
         return f'<p class="line">{esc(empty)}</p>'
+    a10_index = a10_index or {}
     blocks = []
     for relic in items:
-        metrics = source_metric_bits(relic.get("sources") or {})
+        meta = a10_index.get(relic.get("id") or "") or {}
+        fields = consensus_impact_fields(
+            relic,
+            lift_a10=meta.get("lift"),
+            pick_a10=meta.get("pick_rate"),
+        )
+        name = relic.get("name") or relic.get("id")
+        src = relic.get("image_url") or ""
+        href = relic.get("codex_url") or "#"
+        avg_text = (
+            f"Avg impact {fmt_pp(fields['avg_all'])}"
+            if fields["avg_all"] is not None
+            else "Avg impact n/a"
+        )
+        data_attrs = [
+            f'data-lift-all="{esc(attr_num(fields["lift_all"]))}"',
+            f'data-lift-a10="{esc(attr_num(fields["lift_a10"]))}"',
+            f'data-causal="{esc(attr_num(fields["causal"]))}"',
+            f'data-run-impact="{esc(attr_num(fields["run_impact"]))}"',
+            f'data-pick-all="{esc(attr_num(fields["pick_all"]))}"',
+            f'data-tip-all="{esc(fields["tip_all"])}"',
+            f'data-tip-a10="{esc(fields["tip_a10"])}"',
+        ]
+        for key, rate in fields["tier_picks"].items():
+            data_attrs.append(f'data-pick-{key.replace("_", "-")}="{esc(attr_num(rate))}"')
+        pick_html = '<p class="tier-pick" data-tier-pick hidden></p>'
+        if fields["pick_all"] is not None and float(fields["pick_all"]) > 0:
+            pick_html = (
+                f'<p class="tier-pick" data-tier-pick>'
+                f'{esc(pct(fields["pick_all"]))} pick (All Ascensions)</p>'
+            )
         blocks.append(
             f"""
-<div class="consensus-relic">
-  {relic_row(relic)}
-  <p class="sub source-metrics">{esc(metrics)}</p>
-</div>
+<article class="consensus-relic" data-consensus-item {" ".join(data_attrs)}>
+  <a class="relic-art" href="{esc(href)}" target="_blank" rel="noopener"
+     data-cname="{esc(name)}" data-normal="{esc(src)}"
+     data-desc="{esc(relic.get('description') or '')}" data-stats="{esc(avg_text)}">
+    <img src="{esc(src)}" alt="{esc(name)}" loading="lazy" decoding="async" width="64" height="64"/>
+  </a>
+  <div>
+    <h3><a href="{esc(href)}" target="_blank" rel="noopener">{esc(name)}</a></h3>
+    <p class="line">{esc(relic.get("description") or "")}</p>
+    <p class="avg-impact" data-avg-impact title="{esc(fields['tip_all'])}">{esc(avg_text)}</p>
+    {pick_html}
+  </div>
+</article>
 """
         )
     return f'<div class="relic-list">{"".join(blocks)}</div>'
+
+
+def ascension_filter_controls(default_id: str = DEFAULT_FILTER_ID) -> str:
+    buttons = []
+    for filt in ASCENSION_FILTERS:
+        selected = filt["id"] == default_id
+        buttons.append(
+            f'<button type="button" role="tab" id="tab-{esc(filt["id"])}" '
+            f'data-ascension-view="{esc(filt["id"])}" '
+            f'data-codex-view="{esc(filt["codex_view"])}" '
+            f'aria-controls="panel-{esc(filt["codex_view"])}" '
+            f'aria-selected="{"true" if selected else "false"}">'
+            f'{esc(filt["label"])}</button>'
+        )
+    return (
+        '<div class="ascension-controls reveal" role="tablist" '
+        'aria-label="Ascension filter">'
+        f'{"".join(buttons)}</div>'
+    )
 
 
 def act_block(title: str, items: list) -> str:
@@ -331,13 +586,25 @@ def build_overview(meta: dict, characters: list, community: dict, chart: dict, a
     assert_no_em_dash(chart_json, "chart json")
 
     views = meta.get("ascension_views") or []
-    view_lis = []
-    for view in views:
-        view_lis.append(
-            f"<li><strong>{esc(view.get('label'))}</strong>: cards and relics on "
-            f"<code>{esc(view.get('card_bracket'))}</code>; upgrades on "
-            f"<code>{esc(view.get('upgrade_bracket'))}</code>. {esc(view.get('scope_summary'))}</li>"
-        )
+    by_codex = {v.get("id"): v for v in views}
+    all_view = by_codex.get("all_asc") or {}
+    a10_view = by_codex.get("a10") or {}
+    view_lis = [
+        (
+            "<li><strong>All Ascensions</strong>, <strong>A0 to A4</strong>, "
+            "<strong>A5 to A7</strong>, and <strong>A8 to A9</strong>: Spire Codex cards and relics on "
+            f"<code>{esc(all_view.get('card_bracket') or 'standard:v0.111.1')}</code>; upgrades on "
+            f"<code>{esc(all_view.get('upgrade_bracket') or 'standard')}</code>. "
+            "Pick rates under consensus tiles use the selected STS2.fun Ascension tier "
+            "(or overall pick rate for All Ascensions).</li>"
+        ),
+        (
+            "<li><strong>A10+</strong>: Spire Codex cards, relics, and upgrades on "
+            f"<code>{esc(a10_view.get('card_bracket') or 'standard:a10')}</code>. "
+            "Consensus pick rates use the STS2.fun A10+ bucket. "
+            f"{esc(a10_view.get('scope_summary') or '')}</li>"
+        ),
+    ]
 
     by_asc = community.get("by_ascension") or []
     asc_scope = community.get("by_ascension_scope") or (
@@ -362,8 +629,8 @@ def build_overview(meta: dict, characters: list, community: dict, chart: dict, a
   </section>
 
   <section class="beat" id="ascension-framing">
-    <h2 class="reveal">Ascension brackets used on character pages</h2>
-    <p class="line reveal">Spire Codex card and relic metrics support All Ascensions (A0 to A10) and Ascension 10 (<code>a10</code>). There are no A0 through A9 card or relic brackets. Each character page switches card priorities, trap cards, relics, and upgrades between those two scopes.</p>
+    <h2 class="reveal">Ascension filter on character pages</h2>
+    <p class="line reveal">Each character page has one Ascension filter: All Ascensions, A0 to A4, A5 to A7, A8 to A9, and A10+. Spire Codex only publishes All Ascensions and Ascension 10 (<code>a10</code>) card or relic brackets. Mid-tier filters keep Spire Codex on All Ascensions and change the STS2.fun pick-rate line under consensus tiles.</p>
     <ul class="plain-list reveal">
       {''.join(view_lis) or '<li>No Ascension views configured in meta.json.</li>'}
     </ul>
@@ -395,8 +662,9 @@ def build_overview(meta: dict, characters: list, community: dict, chart: dict, a
   <section class="beat sources" id="sources">
     <h2>Sources and agreement method</h2>
     <p class="line">Character pages rank highest-agreement cards and relics across Spire Codex, STS2.fun, and Untapped.gg. Missing sources are skipped. No values are invented.</p>
+    <p class="line">Avg impact is the simple mean of the available win-rate impact scores in percentage points from Spire Codex Lift, STS2.fun Causal, and Untapped.gg Run Impact. Those three metrics use slightly different baselines and samples. Hover the Avg impact line to see each source value. When A10+ is selected, Spire Codex Lift inside that mean uses the <code>standard:a10</code> bracket when available.</p>
     <ul>
-      <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a>: Lift / Win% / Pick% on <code>standard:v0.111.1</code> (All Ascensions) and <code>standard:a10</code> (Ascension 10).</li>
+      <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a>: Lift / Win% / Pick% on <code>standard:v0.111.1</code> (All Ascensions) and <code>standard:a10</code> (A10+).</li>
       <li><a href="https://sts2.fun/cards" target="_blank" rel="noopener">STS2.fun</a>: Causal / Win% / Pick% from server-rendered HTML, plus card pick-rate buckets A0 to A4, A5 to A7, A8 to A9, and A10+.</li>
       <li><a href="https://sts2.untapped.gg/en/cards" target="_blank" rel="noopener">Untapped.gg</a>: Pick% and Run Impact from hydrated pages, scoped to Ascension 7 to 10.</li>
       <li>OpenAPI: <a href="https://spire-codex.com/openapi.json" target="_blank" rel="noopener">spire-codex.com/openapi.json</a>.</li>
@@ -473,12 +741,14 @@ def build_character_page(meta: dict, bundle: dict, ascensions: dict) -> str:
     slug = char["slug"]
     breakdown = bundle.get("ascension_breakdown") or {}
     views = breakdown.get("views") or []
-    default_id = breakdown.get("default_view") or (views[0]["id"] if views else "all_asc")
-    default_view = next((v for v in views if v["id"] == default_id), views[0] if views else {})
+    default_id = DEFAULT_FILTER_ID
+    default_view = next((v for v in views if v["id"] == "all_asc"), views[0] if views else {})
     m = default_view.get("metrics_meta") or bundle.get("metrics_meta") or {}
-    strategy_intro = breakdown.get("note") or (
-        "Switch between All Ascensions (A0 to A10) and Ascension 10 below. "
-        "Spire Codex does not publish separate A0 through A9 card or relic brackets."
+    strategy_intro = (
+        "One Ascension filter controls consensus pick rates and Spire Codex strategy tables. "
+        "All Ascensions, A0 to A4, A5 to A7, and A8 to A9 keep Spire Codex on "
+        f"<code>{esc(m.get('card_bracket') or 'standard:v0.111.1')}</code>. "
+        "A10+ switches Spire Codex to <code>standard:a10</code>."
     )
 
     arch_html = []
@@ -502,30 +772,37 @@ def build_character_page(meta: dict, bundle: dict, ascensions: dict) -> str:
     asc_series = (bundle.get("ascension_win_rates") or {}).get("series") or []
     asc_scope = (bundle.get("ascension_win_rates") or {}).get("scope") or ""
 
-    tab_buttons = []
+    views_by_id = {v["id"]: v for v in views}
+    a10_cards = view_metric_index(views_by_id.get("a10") or {})
+    a10_relics = view_metric_index(views_by_id.get("a10") or {}, relics=True)
+
     panels = []
     for view in views:
-        selected = view["id"] == default_id
+        selected = view["id"] == "all_asc"
         vm = view.get("metrics_meta") or {}
-        tab_buttons.append(
-            f'<button type="button" role="tab" id="tab-{esc(view["id"])}" '
-            f'data-ascension-view="{esc(view["id"])}" '
-            f'aria-controls="panel-{esc(view["id"])}" '
-            f'aria-selected="{"true" if selected else "false"}">'
-            f'{esc(view.get("button_label") or view.get("label"))}</button>'
-        )
+        label = "A10+" if view["id"] == "a10" else (view.get("label") or view["id"])
         panels.append(
             f"""
 <div class="ascension-panel" role="tabpanel" id="panel-{esc(view['id'])}"
-     aria-labelledby="tab-{esc(view['id'])}"
+     aria-labelledby="tab-{esc(view['id'] if view['id'] != 'all_asc' else 'all_asc')}"
      data-ascension-panel="{esc(view['id'])}"
      {"hidden" if not selected else ""}>
+  <h3 class="section-sub">{esc(label)} Spire Codex tables</h3>
   <p class="scope-note">{esc(view.get("scope_summary"))}</p>
   <p class="scope-meta">Sample: {esc(vm.get("character_runs") or 0)} {esc(char.get("name"))} seats · card bracket <code>{esc(vm.get("card_bracket"))}</code> · baseline win rate {esc(pct(vm.get("baseline_win_rate")))}</p>
   {view_strategy_blocks(char, view)}
 </div>
 """
         )
+
+    consensus = bundle.get("consensus") or {}
+    filter_bar = f"""
+  <section class="beat" id="ascension-filter">
+    <h2 class="reveal">Ascension filter</h2>
+    <p class="line reveal">{strategy_intro}</p>
+    {ascension_filter_controls(default_id)}
+  </section>
+"""
 
     body = f"""
 <section class="cine-hero short" id="top">
@@ -568,23 +845,22 @@ def build_character_page(meta: dict, bundle: dict, ascensions: dict) -> str:
     <div class="arch-stack">{''.join(arch_html) or '<p class="line">No archetype clusters available for this patch sample.</p>'}</div>
   </section>
 
+  {filter_bar}
+
   <section class="beat" id="consensus">
     <h2 class="reveal">Highest-agreement picks</h2>
-    <p class="line reveal">Top cards, traps, and relics ranked by agreement across Spire Codex, STS2.fun, and Untapped.gg.</p>
+    <p class="line reveal">Top cards, traps, and relics ranked by agreement across Spire Codex, STS2.fun, and Untapped.gg. Each tile shows Avg impact and the pick rate for the Ascension filter above.</p>
     <h3 class="section-sub reveal">Consensus top cards</h3>
-    <div class="reveal">{consensus_card_list(((bundle.get('consensus') or {}).get('cards') or {}).get('top_cards') or [], 'No multi-source card agreement sample.')}</div>
+    <div class="reveal">{consensus_card_list((consensus.get('cards') or {}).get('top_cards') or [], 'No multi-source card agreement sample.', a10_index=a10_cards)}</div>
     <h3 class="section-sub reveal">Consensus trap cards</h3>
-    <div class="reveal">{consensus_card_list(((bundle.get('consensus') or {}).get('cards') or {}).get('trap_cards') or [], 'No multi-source trap agreement sample.', trap=True)}</div>
+    <div class="reveal">{consensus_card_list((consensus.get('cards') or {}).get('trap_cards') or [], 'No multi-source trap agreement sample.', trap=True, a10_index=a10_cards)}</div>
     <h3 class="section-sub reveal">Consensus key relics</h3>
-    <div class="reveal">{consensus_relic_list(((bundle.get('consensus') or {}).get('relics') or {}).get('top_relics') or [], 'No multi-source relic agreement sample.')}</div>
+    <div class="reveal">{consensus_relic_list((consensus.get('relics') or {}).get('top_relics') or [], 'No multi-source relic agreement sample.', a10_index=a10_relics)}</div>
   </section>
 
   <section class="beat" id="ascension-strategy">
     <h2 class="reveal">Strategy by Ascension bracket</h2>
-    <p class="line reveal">{esc(strategy_intro)}</p>
-    <div class="ascension-controls reveal" role="tablist" aria-label="Ascension view">
-      {''.join(tab_buttons)}
-    </div>
+    <p class="line reveal">Spire Codex drafting tables follow the Ascension filter above.</p>
     {''.join(panels)}
   </section>
 
@@ -593,6 +869,7 @@ def build_character_page(meta: dict, bundle: dict, ascensions: dict) -> str:
     <ul>
       <li><a href="{esc(char.get('codex_url'))}" target="_blank" rel="noopener">Spire Codex character page</a></li>
       <li>Default card bracket <code>{esc(m.get('card_bracket'))}</code>; default upgrade bracket <code>{esc(m.get('upgrade_bracket'))}</code>; data through {esc(m.get('data_through'))}.</li>
+      <li>Avg impact is the simple mean of available Spire Codex Lift, STS2.fun Causal, and Untapped.gg Run Impact scores in percentage points. Hover Avg impact for each source.</li>
     </ul>
   </section>
 </div>
