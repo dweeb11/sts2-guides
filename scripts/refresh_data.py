@@ -627,10 +627,8 @@ def build_character_bundle(
             "cards": card_consensus,
             "relics": relic_consensus,
             "sources_note": (
-                "Spire Codex brackets stay All Ascensions vs Ascension 10. "
-                "STS2.fun adds Causal plus A0 to A4 / A5 to A7 / A8 to A9 / A10+ pick rates. "
-                "Untapped.gg adds Ascension 7 to 10 Run Impact. "
-                "Badges show exact sources present for each card or relic."
+                "Top cards, traps, and relics ranked by agreement across "
+                "Spire Codex, STS2.fun, and Untapped.gg."
             ),
         },
         # Default view mirrored at top level for older readers and smoke tests.

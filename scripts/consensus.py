@@ -118,8 +118,6 @@ def build_card_consensus(
             "present": present,
             "up": up,
             "down": down,
-            "badge": f"{up}/{present} sources" if present else "0/0 sources",
-            "trap_badge": f"{down}/{present} sources" if present else "0/0 sources",
         }
         return item
 
@@ -169,9 +167,9 @@ def build_card_consensus(
 
     return {
         "methodology": (
-            "Agreement counts how many of Spire Codex (Lift), STS2.fun (Causal), and "
-            "Untapped.gg (Run Impact, Ascension 7 to 10) point the same direction for a card. "
-            "Missing sources are omitted from the denominator. No values are invented."
+            "Cards are ranked by how often Spire Codex (Lift), STS2.fun (Causal), and "
+            "Untapped.gg (Run Impact, Ascension 7 to 10) point the same direction. "
+            "Missing sources are skipped. No values are invented."
         ),
         "top_cards": consensus_top,
         "trap_cards": consensus_traps,
@@ -292,7 +290,6 @@ def build_relic_consensus(
             "present": present,
             "up": up,
             "down": sum(1 for s in signals if s == "down"),
-            "badge": f"{up}/{present} sources" if present else "0/0 sources",
         }
         items.append(item)
 
@@ -303,8 +300,8 @@ def build_relic_consensus(
 
     return {
         "methodology": (
-            "Relic agreement uses Spire Codex Lift, STS2.fun Causal, and Untapped.gg Run Impact "
-            "where each source has the relic. Missing sources are omitted from the denominator."
+            "Relics are ranked by Spire Codex Lift, STS2.fun Causal, and Untapped.gg Run Impact "
+            "where each source has the relic. Missing sources are skipped. No values are invented."
         ),
         "top_relics": top,
     }

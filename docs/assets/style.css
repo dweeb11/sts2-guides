@@ -605,16 +605,6 @@ html[data-theme="light"] .climb-card { border-color: rgba(0, 0, 0, 0.08); }
 }
 .climb-note { color: var(--ink); }
 
-.agree-badge {
-  display: inline-block;
-  margin: 0 0 8px;
-  padding: 4px 8px;
-  border: 1px solid rgba(79, 208, 224, 0.4);
-  color: var(--cyan);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
-}
 .consensus-tile {
   min-width: 0;
 }

@@ -117,7 +117,14 @@ class SiteTests(unittest.TestCase):
             self.assertTrue(bundle["consensus"]["cards"]["top_cards"], slug)
             self.assertIn('id="consensus"', text)
             self.assertIn("Highest-agreement picks", text)
-            self.assertIn("agree-badge", text)
+            self.assertIn(
+                "Top cards, traps, and relics ranked by agreement across Spire Codex, STS2.fun, and Untapped.gg.",
+                text,
+            )
+            self.assertNotIn("agree-badge", text)
+            self.assertNotIn("/3 sources", text)
+            self.assertNotIn("/2 sources", text)
+            self.assertNotIn("Badges show exact sources", text)
             self.assertIn('id="ascension-strategy"', text)
             self.assertIn('role="tablist"', text)
             self.assertIn('aria-label="Ascension view"', text)

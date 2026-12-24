@@ -150,9 +150,8 @@ def source_metric_bits(sources: dict) -> str:
 
 
 def consensus_card_tile(card: dict, *, trap: bool = False) -> str:
-    agreement = card.get("agreement") or {}
-    badge = agreement.get("trap_badge" if trap else "badge") or ""
-    present = agreement.get("present") or 0
+    # trap is kept for call-site clarity; ranking already selected trap vs top lists.
+    _ = trap
     metrics = source_metric_bits(card.get("sources") or {})
     asc = card.get("sts2fun_asc_pick_rates") or []
     asc_line = ""
@@ -168,7 +167,6 @@ def consensus_card_tile(card: dict, *, trap: bool = False) -> str:
     base = card_tile(card, caption=metrics or None)
     return f"""
 <div class="consensus-tile">
-  <p class="agree-badge" data-present="{esc(present)}">{esc(badge)}</p>
   {base}
   {asc_line}
 </div>
@@ -187,13 +185,10 @@ def consensus_relic_list(items: list, empty: str) -> str:
         return f'<p class="line">{esc(empty)}</p>'
     blocks = []
     for relic in items:
-        agreement = relic.get("agreement") or {}
-        badge = agreement.get("badge") or ""
         metrics = source_metric_bits(relic.get("sources") or {})
         blocks.append(
             f"""
 <div class="consensus-relic">
-  <p class="agree-badge">{esc(badge)}</p>
   {relic_row(relic)}
   <p class="sub source-metrics">{esc(metrics)}</p>
 </div>
@@ -399,7 +394,7 @@ def build_overview(meta: dict, characters: list, community: dict, chart: dict, a
   </section>
   <section class="beat sources" id="sources">
     <h2>Sources and agreement method</h2>
-    <p class="line">Character pages rank highest-agreement cards and relics across independent sources. Missing sources are omitted from the badge denominator. No values are invented.</p>
+    <p class="line">Character pages rank highest-agreement cards and relics across Spire Codex, STS2.fun, and Untapped.gg. Missing sources are skipped. No values are invented.</p>
     <ul>
       <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a>: Lift / Win% / Pick% on <code>standard:v0.111.1</code> (All Ascensions) and <code>standard:a10</code> (Ascension 10).</li>
       <li><a href="https://sts2.fun/cards" target="_blank" rel="noopener">STS2.fun</a>: Causal / Win% / Pick% from server-rendered HTML, plus card pick-rate buckets A0 to A4, A5 to A7, A8 to A9, and A10+.</li>
@@ -575,8 +570,7 @@ def build_character_page(meta: dict, bundle: dict, ascensions: dict) -> str:
 
   <section class="beat" id="consensus">
     <h2 class="reveal">Highest-agreement picks</h2>
-    <p class="line reveal">{esc((bundle.get('consensus') or {}).get('sources_note') or 'Cross-source agreement across Spire Codex, STS2.fun, and Untapped.gg.')}</p>
-    <p class="line reveal">{esc(((bundle.get('consensus') or {}).get('cards') or {}).get('methodology') or '')}</p>
+    <p class="line reveal">Top cards, traps, and relics ranked by agreement across Spire Codex, STS2.fun, and Untapped.gg.</p>
     <h3 class="section-sub reveal">Consensus top cards</h3>
     <div class="reveal">{consensus_card_list(((bundle.get('consensus') or {}).get('cards') or {}).get('top_cards') or [], 'No multi-source card agreement sample.')}</div>
     <h3 class="section-sub reveal">Consensus trap cards</h3>
