@@ -86,9 +86,38 @@ class SiteTests(unittest.TestCase):
         self.assertIn("standard:a10", overview)
         self.assertIn('id="community-ascension"', overview)
         self.assertIn('id="ascension-chart"', overview)
+        self.assertIn('id="climbing"', overview)
+        self.assertIn("Climbing A1 through A10", overview)
+        self.assertIn("Swarming Elites", overview)
+        self.assertIn("Double Boss", overview)
+        self.assertNotIn("(`a10`)", overview)
+        self.assertIn("<code>a10</code>", overview)
+        self.assertIn("Sources and agreement method", overview)
+        self.assertIn("STS2.fun", overview)
+        self.assertIn("Untapped.gg", overview)
+
+        asc = json.loads((DOCS / "data" / "ascensions.json").read_text(encoding="utf-8"))
+        climbing = asc.get("climbing") or []
+        self.assertEqual(len(climbing), 10)
+        self.assertEqual(climbing[0].get("level"), 1)
+        self.assertEqual(climbing[-1].get("level"), 10)
+        for row in climbing:
+            self.assertTrue(row.get("name"))
+            self.assertTrue(row.get("description"))
+            self.assertTrue(row.get("climbing_note"))
+            self.assertNotIn("[gold]", row.get("description") or "")
+
+        self.assertTrue((DOCS / "data" / "sources" / "sts2fun.json").is_file())
+        self.assertTrue((DOCS / "data" / "sources" / "untapped.json").is_file())
 
         for slug in MAIN:
             text = (DOCS / slug / "index.html").read_text(encoding="utf-8")
+            bundle = json.loads((DOCS / "data" / "characters" / f"{slug}.json").read_text(encoding="utf-8"))
+            self.assertIn("consensus", bundle)
+            self.assertTrue(bundle["consensus"]["cards"]["top_cards"], slug)
+            self.assertIn('id="consensus"', text)
+            self.assertIn("Highest-agreement picks", text)
+            self.assertIn("agree-badge", text)
             self.assertIn('id="ascension-strategy"', text)
             self.assertIn('role="tablist"', text)
             self.assertIn('aria-label="Ascension view"', text)
@@ -96,10 +125,23 @@ class SiteTests(unittest.TestCase):
             self.assertIn('data-ascension-view="a10"', text)
             self.assertIn("All Ascensions (A0 to A10)", text)
             self.assertIn(">Ascension 10<", text)
+            self.assertIn('id="climbing"', text)
+            self.assertIn("Swarming Elites", text)
+            self.assertNotIn("(`a10`)", text)
+            self.assertNotIn("They are page filters, not site navigation.", text)
+            self.assertIn(
+                "Switch between All Ascensions (A0 to A10) and Ascension 10 below.",
+                text,
+            )
             # Ascension controls must not live inside the site destination nav.
             nav_chunk = text.split("<nav aria-label=\"Site\">", 1)[1].split("</nav>", 1)[0]
             self.assertNotIn("data-ascension-view", nav_chunk)
             self.assertIn('id="char-ascension-wr"', text)
+
+    def test_sticky_header_is_opaque(self):
+        css = (DOCS / "assets" / "style.css").read_text(encoding="utf-8")
+        self.assertIn("background: var(--bg);", css)
+        self.assertNotIn("background: var(--nav-fade);", css)
 
     def test_nav_and_local_asset_links(self):
         for page in [DOCS / "index.html"] + [DOCS / s / "index.html" for s in MAIN]:

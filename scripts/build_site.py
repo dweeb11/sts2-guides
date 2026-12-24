@@ -130,6 +130,78 @@ def list_cards(items: list, empty: str) -> str:
     return f'<div class="face-row tilt-scene">{tiles}</div>'
 
 
+def source_metric_bits(sources: dict) -> str:
+    bits = []
+    for key in ("spire_codex", "sts2fun", "untapped"):
+        src = (sources or {}).get(key)
+        if not src:
+            continue
+        label = src.get("label") or key
+        metric = src.get("metric") or ""
+        value = src.get("value")
+        if value is None:
+            bits.append(f"{label}: n/a")
+            continue
+        if metric.lower() == "lift" or metric.lower() == "causal" or metric.lower() == "run impact":
+            bits.append(f"{label} {metric} {float(value):+.1f}")
+        else:
+            bits.append(f"{label} {metric} {value}")
+    return " · ".join(bits)
+
+
+def consensus_card_tile(card: dict, *, trap: bool = False) -> str:
+    agreement = card.get("agreement") or {}
+    badge = agreement.get("trap_badge" if trap else "badge") or ""
+    present = agreement.get("present") or 0
+    metrics = source_metric_bits(card.get("sources") or {})
+    asc = card.get("sts2fun_asc_pick_rates") or []
+    asc_line = ""
+    if asc:
+        parts = []
+        for bucket in asc:
+            rate = bucket.get("pick_rate")
+            if rate is None:
+                continue
+            parts.append(f"{bucket.get('label')}: {pct(rate)}")
+        if parts:
+            asc_line = f'<span class="asc-mini">STS2.fun pick rates: {esc(" · ".join(parts))}</span>'
+    base = card_tile(card, caption=metrics or None)
+    return f"""
+<div class="consensus-tile">
+  <p class="agree-badge" data-present="{esc(present)}">{esc(badge)}</p>
+  {base}
+  {asc_line}
+</div>
+"""
+
+
+def consensus_card_list(items: list, empty: str, *, trap: bool = False) -> str:
+    if not items:
+        return f'<p class="line">{esc(empty)}</p>'
+    tiles = "".join(consensus_card_tile(c, trap=trap) for c in items)
+    return f'<div class="face-row consensus-row tilt-scene">{tiles}</div>'
+
+
+def consensus_relic_list(items: list, empty: str) -> str:
+    if not items:
+        return f'<p class="line">{esc(empty)}</p>'
+    blocks = []
+    for relic in items:
+        agreement = relic.get("agreement") or {}
+        badge = agreement.get("badge") or ""
+        metrics = source_metric_bits(relic.get("sources") or {})
+        blocks.append(
+            f"""
+<div class="consensus-relic">
+  <p class="agree-badge">{esc(badge)}</p>
+  {relic_row(relic)}
+  <p class="sub source-metrics">{esc(metrics)}</p>
+</div>
+"""
+        )
+    return f'<div class="relic-list">{"".join(blocks)}</div>'
+
+
 def act_block(title: str, items: list) -> str:
     if not items:
         return f'<div class="hit"><h3>{esc(title)}</h3><p>No sampled priorities for this act.</p></div>'
@@ -202,7 +274,46 @@ def ascension_table_rows(rows: list[dict]) -> str:
     return "".join(cells)
 
 
-def build_overview(meta: dict, characters: list, community: dict, chart: dict) -> str:
+def climbing_breakdown_html(ascensions: dict, *, section_id: str = "climbing") -> str:
+    climbing = ascensions.get("climbing") or []
+    if not climbing:
+        return ""
+    scope = ascensions.get("scope_note") or (
+        "Modifier names and descriptions from Spire Codex /api/ascensions. "
+        "Card and relic Lift / Win% / Pick% tables stay on the All Ascensions and Ascension 10 brackets only."
+    )
+    cards = []
+    for row in climbing:
+        wr_bits = []
+        if row.get("community_win_rate") is not None:
+            wr_bits.append(f"Community win rate {pct(row.get('community_win_rate'))}")
+        if row.get("community_runs") is not None:
+            wr_bits.append(f"{row.get('community_runs')} runs")
+        wr_line = f'<p class="climb-meta">{esc(" · ".join(wr_bits))}</p>' if wr_bits else ""
+        note = row.get("climbing_note") or ""
+        cards.append(
+            f"""
+<article class="climb-card reveal">
+  <p class="climb-level">A{esc(row.get('level'))}</p>
+  <h3>{esc(row.get('name'))}</h3>
+  <p class="climb-mod">{esc(row.get('description'))}</p>
+  {wr_line}
+  <p class="climb-note">{esc(note)}</p>
+</article>
+"""
+        )
+    return f"""
+  <section class="beat" id="{esc(section_id)}">
+    <h2 class="reveal">Climbing A1 through A10</h2>
+    <p class="line reveal">{esc(scope)}</p>
+    <div class="climb-grid">
+      {''.join(cards)}
+    </div>
+  </section>
+"""
+
+
+def build_overview(meta: dict, characters: list, community: dict, chart: dict, ascensions: dict) -> str:
     cards = []
     for char in characters:
         slug = char["slug"]
@@ -257,11 +368,13 @@ def build_overview(meta: dict, characters: list, community: dict, chart: dict) -
 
   <section class="beat" id="ascension-framing">
     <h2 class="reveal">Ascension brackets used on character pages</h2>
-    <p class="line reveal">Spire Codex card and relic metrics support All Ascensions (A0 to A10) and Ascension 10 (<code>a10</code>). There are no A0 through A9 card or relic brackets. Each character page has an in-page Ascension selector (separate from the top site nav) that switches card priorities, trap cards, relics, and upgrades between these two scopes.</p>
+    <p class="line reveal">Spire Codex card and relic metrics support All Ascensions (A0 to A10) and Ascension 10 (<code>a10</code>). There are no A0 through A9 card or relic brackets. Each character page switches card priorities, trap cards, relics, and upgrades between those two scopes.</p>
     <ul class="plain-list reveal">
       {''.join(view_lis) or '<li>No Ascension views configured in meta.json.</li>'}
     </ul>
   </section>
+
+  {climbing_breakdown_html(ascensions, section_id="climbing")}
 
   <section class="beat" id="community-ascension">
     <h2 class="reveal">Community win rate by Ascension</h2>
@@ -285,9 +398,12 @@ def build_overview(meta: dict, characters: list, community: dict, chart: dict) -
     <div class="char-grid reveal">{''.join(cards)}</div>
   </section>
   <section class="beat sources" id="sources">
-    <h2>Sources</h2>
+    <h2>Sources and agreement method</h2>
+    <p class="line">Character pages rank highest-agreement cards and relics across independent sources. Missing sources are omitted from the badge denominator. No values are invented.</p>
     <ul>
-      <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a> public API and community run stats.</li>
+      <li><a href="https://spire-codex.com/" target="_blank" rel="noopener">Spire Codex</a>: Lift / Win% / Pick% on <code>standard:v0.111.1</code> (All Ascensions) and <code>standard:a10</code> (Ascension 10).</li>
+      <li><a href="https://sts2.fun/cards" target="_blank" rel="noopener">STS2.fun</a>: Causal / Win% / Pick% from server-rendered HTML, plus card pick-rate buckets A0 to A4, A5 to A7, A8 to A9, and A10+.</li>
+      <li><a href="https://sts2.untapped.gg/en/cards" target="_blank" rel="noopener">Untapped.gg</a>: Pick% and Run Impact from hydrated pages, scoped to Ascension 7 to 10.</li>
       <li>OpenAPI: <a href="https://spire-codex.com/openapi.json" target="_blank" rel="noopener">spire-codex.com/openapi.json</a>.</li>
     </ul>
   </section>
@@ -357,7 +473,7 @@ def view_strategy_blocks(char: dict, view: dict) -> str:
 """
 
 
-def build_character_page(meta: dict, bundle: dict) -> str:
+def build_character_page(meta: dict, bundle: dict, ascensions: dict) -> str:
     char = bundle["character"]
     slug = char["slug"]
     breakdown = bundle.get("ascension_breakdown") or {}
@@ -365,6 +481,10 @@ def build_character_page(meta: dict, bundle: dict) -> str:
     default_id = breakdown.get("default_view") or (views[0]["id"] if views else "all_asc")
     default_view = next((v for v in views if v["id"] == default_id), views[0] if views else {})
     m = default_view.get("metrics_meta") or bundle.get("metrics_meta") or {}
+    strategy_intro = breakdown.get("note") or (
+        "Switch between All Ascensions (A0 to A10) and Ascension 10 below. "
+        "Spire Codex does not publish separate A0 through A9 card or relic brackets."
+    )
 
     arch_html = []
     for arch in bundle.get("archetypes") or []:
@@ -445,15 +565,29 @@ def build_character_page(meta: dict, bundle: dict) -> str:
     </div>
   </section>
 
+  {climbing_breakdown_html(ascensions, section_id="climbing")}
+
   <section class="beat" id="archetypes">
     <h2 class="reveal">Core archetypes</h2>
     <p class="line reveal">{esc(bundle.get('archetypes_note') or 'Community archetypes from Spire Codex for this character. Win conditions follow the defining cards.')}</p>
     <div class="arch-stack">{''.join(arch_html) or '<p class="line">No archetype clusters available for this patch sample.</p>'}</div>
   </section>
 
+  <section class="beat" id="consensus">
+    <h2 class="reveal">Highest-agreement picks</h2>
+    <p class="line reveal">{esc((bundle.get('consensus') or {}).get('sources_note') or 'Cross-source agreement across Spire Codex, STS2.fun, and Untapped.gg.')}</p>
+    <p class="line reveal">{esc(((bundle.get('consensus') or {}).get('cards') or {}).get('methodology') or '')}</p>
+    <h3 class="section-sub reveal">Consensus top cards</h3>
+    <div class="reveal">{consensus_card_list(((bundle.get('consensus') or {}).get('cards') or {}).get('top_cards') or [], 'No multi-source card agreement sample.')}</div>
+    <h3 class="section-sub reveal">Consensus trap cards</h3>
+    <div class="reveal">{consensus_card_list(((bundle.get('consensus') or {}).get('cards') or {}).get('trap_cards') or [], 'No multi-source trap agreement sample.', trap=True)}</div>
+    <h3 class="section-sub reveal">Consensus key relics</h3>
+    <div class="reveal">{consensus_relic_list(((bundle.get('consensus') or {}).get('relics') or {}).get('top_relics') or [], 'No multi-source relic agreement sample.')}</div>
+  </section>
+
   <section class="beat" id="ascension-strategy">
     <h2 class="reveal">Strategy by Ascension bracket</h2>
-    <p class="line reveal">{esc(breakdown.get('note') or 'Compare All Ascensions and Ascension 10 using Spire Codex brackets.')} Use the Ascension view buttons below. They are page filters, not site navigation.</p>
+    <p class="line reveal">{esc(strategy_intro)}</p>
     <div class="ascension-controls reveal" role="tablist" aria-label="Ascension view">
       {''.join(tab_buttons)}
     </div>
@@ -488,13 +622,14 @@ def main() -> int:
 
     community = load(DATA / "community_stats.json")
     chart = load(DATA / "winrate_by_ascension.json")
+    ascensions = load(DATA / "ascensions.json")
 
-    overview = build_overview(meta, characters, community, chart)
+    overview = build_overview(meta, characters, community, chart, ascensions)
     (DOCS / "index.html").write_text(overview, encoding="utf-8")
 
     for slug in MAIN_CHARACTERS:
         bundle = load(DATA / "characters" / f"{slug}.json")
-        page = build_character_page(meta, bundle)
+        page = build_character_page(meta, bundle, ascensions)
         out = DOCS / slug / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page, encoding="utf-8")

@@ -1,0 +1,218 @@
+{
+  "source": "https://spire-codex.com/api/ascensions",
+  "scope_note": "Modifier names and descriptions from Spire Codex /api/ascensions. Climbing notes are plain strategy adjustments for each modifier. Community win rates (when present) come from community-stats by_ascension across all builds and modes. Card and relic Lift / Win% / Pick% tables stay on the All Ascensions and Ascension 10 brackets only.",
+  "levels": [
+    {
+      "id": "LEVEL_00",
+      "level": 0,
+      "name": "No Ascension",
+      "description": "Play without any Ascension modifiers.",
+      "description_raw": "Play without any Ascension modifiers.",
+      "climbing_note": null,
+      "community_win_rate": 21.8,
+      "community_runs": 671899
+    },
+    {
+      "id": "LEVEL_01",
+      "level": 1,
+      "name": "Swarming Elites",
+      "description": "Elites spawn more often.",
+      "description_raw": "[gold]Elites[/gold] spawn more often.",
+      "climbing_note": "Elites spawn more often. Path for fights you can win cleanly, keep early block and damage online, and leave HP for the denser Elite schedule.",
+      "community_win_rate": 35.7,
+      "community_runs": 372718
+    },
+    {
+      "id": "LEVEL_02",
+      "level": 2,
+      "name": "Weary Traveler",
+      "description": "Ancients only heal 80% of your missing HP.",
+      "description_raw": "Ancients only heal [blue]80%[/blue] of your missing HP.",
+      "climbing_note": "Ancients heal only 80% of missing HP. Treat boss and Ancient floors as smaller recoveries. Use rest sites and safer pathing when you are already low.",
+      "community_win_rate": 32.9,
+      "community_runs": 252818
+    },
+    {
+      "id": "LEVEL_03",
+      "level": 3,
+      "name": "Poverty",
+      "description": "Enemies and Treasure Chests drop 25% less Gold.",
+      "description_raw": "Enemies and Treasure Chests drop [blue]25%[/blue] less [gold]Gold[/gold].",
+      "climbing_note": "Gold drops fall by 25%. Spend on deck fixes first. Do not plan around late shop spikes, and value gold relics and efficient removes more than luxury buys.",
+      "community_win_rate": 34.1,
+      "community_runs": 214812
+    },
+    {
+      "id": "LEVEL_04",
+      "level": 4,
+      "name": "Tight Belt",
+      "description": "Start each run with 1 less potion slot.",
+      "description_raw": "Start each run with 1 less potion slot.",
+      "climbing_note": "You start with one fewer potion slot. Keep only potions that cover a real fight. Do not hold weak potions that block a better combat save.",
+      "community_win_rate": 33.4,
+      "community_runs": 192303
+    },
+    {
+      "id": "LEVEL_05",
+      "level": 5,
+      "name": "Ascender's Bane",
+      "description": "Start each run Cursed.",
+      "description_raw": "Start each run [red]Cursed[/red].",
+      "climbing_note": "You start Cursed with Ascender's Bane. Draft early answers for the curse, or bank gold for a remove when the deck cannot absorb the dead draw.",
+      "community_win_rate": 31.4,
+      "community_runs": 208978
+    },
+    {
+      "id": "LEVEL_06",
+      "level": 6,
+      "name": "Inflation",
+      "description": "Removing cards from your deck at the Merchant is more expensive.",
+      "description_raw": "Removing cards from your deck at the Merchant is more expensive.",
+      "climbing_note": "Merchant card removes cost more. Be stricter about what enters the deck. Prefer cards that stay useful later so you need fewer paid removes.",
+      "community_win_rate": 33.5,
+      "community_runs": 166395
+    },
+    {
+      "id": "LEVEL_07",
+      "level": 7,
+      "name": "Scarcity",
+      "description": "Rare and Upgraded cards appear less often.",
+      "description_raw": "Rare and Upgraded cards appear less often.",
+      "climbing_note": "Rare and upgraded cards appear less often. Lean on commons and uncommons that scale, and upgrade your own key cards at smiths instead of waiting for upgraded rewards.",
+      "community_win_rate": 32.0,
+      "community_runs": 158473
+    },
+    {
+      "id": "LEVEL_08",
+      "level": 8,
+      "name": "Tough Enemies",
+      "description": "All enemies are harder to kill.",
+      "description_raw": "All enemies are harder to kill.",
+      "climbing_note": "Enemies are harder to kill. Prefer efficient damage, focus fire, and plans that shorten fights before chip damage stacks up.",
+      "community_win_rate": 26.3,
+      "community_runs": 173256
+    },
+    {
+      "id": "LEVEL_09",
+      "level": 9,
+      "name": "Deadly Enemies",
+      "description": "All enemies have deadlier attacks.",
+      "description_raw": "All enemies have deadlier attacks.",
+      "climbing_note": "Enemy attacks hit harder. Front-loaded block and HP buffers matter more than slow setups that need several turns to come online.",
+      "community_win_rate": 11.9,
+      "community_runs": 318078
+    },
+    {
+      "id": "LEVEL_10",
+      "level": 10,
+      "name": "Double Boss",
+      "description": "Fight two bosses at the end of Act 3.",
+      "description_raw": "Fight two bosses at the end of Act 3.",
+      "climbing_note": "Act 3 ends with two bosses. Build for a second hard fight: conserve potions through the first boss, and keep block, exhaust, and damage plans intact for the double finish.",
+      "community_win_rate": 19.1,
+      "community_runs": 1065051
+    }
+  ],
+  "climbing": [
+    {
+      "id": "LEVEL_01",
+      "level": 1,
+      "name": "Swarming Elites",
+      "description": "Elites spawn more often.",
+      "description_raw": "[gold]Elites[/gold] spawn more often.",
+      "climbing_note": "Elites spawn more often. Path for fights you can win cleanly, keep early block and damage online, and leave HP for the denser Elite schedule.",
+      "community_win_rate": 35.7,
+      "community_runs": 372718
+    },
+    {
+      "id": "LEVEL_02",
+      "level": 2,
+      "name": "Weary Traveler",
+      "description": "Ancients only heal 80% of your missing HP.",
+      "description_raw": "Ancients only heal [blue]80%[/blue] of your missing HP.",
+      "climbing_note": "Ancients heal only 80% of missing HP. Treat boss and Ancient floors as smaller recoveries. Use rest sites and safer pathing when you are already low.",
+      "community_win_rate": 32.9,
+      "community_runs": 252818
+    },
+    {
+      "id": "LEVEL_03",
+      "level": 3,
+      "name": "Poverty",
+      "description": "Enemies and Treasure Chests drop 25% less Gold.",
+      "description_raw": "Enemies and Treasure Chests drop [blue]25%[/blue] less [gold]Gold[/gold].",
+      "climbing_note": "Gold drops fall by 25%. Spend on deck fixes first. Do not plan around late shop spikes, and value gold relics and efficient removes more than luxury buys.",
+      "community_win_rate": 34.1,
+      "community_runs": 214812
+    },
+    {
+      "id": "LEVEL_04",
+      "level": 4,
+      "name": "Tight Belt",
+      "description": "Start each run with 1 less potion slot.",
+      "description_raw": "Start each run with 1 less potion slot.",
+      "climbing_note": "You start with one fewer potion slot. Keep only potions that cover a real fight. Do not hold weak potions that block a better combat save.",
+      "community_win_rate": 33.4,
+      "community_runs": 192303
+    },
+    {
+      "id": "LEVEL_05",
+      "level": 5,
+      "name": "Ascender's Bane",
+      "description": "Start each run Cursed.",
+      "description_raw": "Start each run [red]Cursed[/red].",
+      "climbing_note": "You start Cursed with Ascender's Bane. Draft early answers for the curse, or bank gold for a remove when the deck cannot absorb the dead draw.",
+      "community_win_rate": 31.4,
+      "community_runs": 208978
+    },
+    {
+      "id": "LEVEL_06",
+      "level": 6,
+      "name": "Inflation",
+      "description": "Removing cards from your deck at the Merchant is more expensive.",
+      "description_raw": "Removing cards from your deck at the Merchant is more expensive.",
+      "climbing_note": "Merchant card removes cost more. Be stricter about what enters the deck. Prefer cards that stay useful later so you need fewer paid removes.",
+      "community_win_rate": 33.5,
+      "community_runs": 166395
+    },
+    {
+      "id": "LEVEL_07",
+      "level": 7,
+      "name": "Scarcity",
+      "description": "Rare and Upgraded cards appear less often.",
+      "description_raw": "Rare and Upgraded cards appear less often.",
+      "climbing_note": "Rare and upgraded cards appear less often. Lean on commons and uncommons that scale, and upgrade your own key cards at smiths instead of waiting for upgraded rewards.",
+      "community_win_rate": 32.0,
+      "community_runs": 158473
+    },
+    {
+      "id": "LEVEL_08",
+      "level": 8,
+      "name": "Tough Enemies",
+      "description": "All enemies are harder to kill.",
+      "description_raw": "All enemies are harder to kill.",
+      "climbing_note": "Enemies are harder to kill. Prefer efficient damage, focus fire, and plans that shorten fights before chip damage stacks up.",
+      "community_win_rate": 26.3,
+      "community_runs": 173256
+    },
+    {
+      "id": "LEVEL_09",
+      "level": 9,
+      "name": "Deadly Enemies",
+      "description": "All enemies have deadlier attacks.",
+      "description_raw": "All enemies have deadlier attacks.",
+      "climbing_note": "Enemy attacks hit harder. Front-loaded block and HP buffers matter more than slow setups that need several turns to come online.",
+      "community_win_rate": 11.9,
+      "community_runs": 318078
+    },
+    {
+      "id": "LEVEL_10",
+      "level": 10,
+      "name": "Double Boss",
+      "description": "Fight two bosses at the end of Act 3.",
+      "description_raw": "Fight two bosses at the end of Act 3.",
+      "climbing_note": "Act 3 ends with two bosses. Build for a second hard fight: conserve potions through the first boss, and keep block, exhaust, and damage plans intact for the double finish.",
+      "community_win_rate": 19.1,
+      "community_runs": 1065051
+    }
+  ]
+}

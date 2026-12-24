@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:15:12.949411+00:00",
+  "generated_at": "2026-12-24T17:59:35.130173+00:00",
   "patch": "v0.111.1",
   "patch_label": "v0.111.1 main branch (Major Update #3)",
   "source": "https://spire-codex.com",
@@ -27,6 +27,7 @@
     "/api/characters",
     "/api/cards",
     "/api/relics",
+    "/api/ascensions",
     "/api/runs/community-stats",
     "/api/runs/metrics/cards",
     "/api/runs/metrics/relics",
@@ -35,6 +36,28 @@
     "/api/charts/winrate-by-ascension",
     "/api/beta/version",
     "/api/runs/versions"
+  ],
+  "external_sources": [
+    {
+      "id": "spire_codex",
+      "label": "Spire Codex",
+      "url": "https://spire-codex.com",
+      "notes": "All Ascensions (standard:v0.111.1) and Ascension 10 (standard:a10) card/relic metrics."
+    },
+    {
+      "id": "sts2fun",
+      "label": "STS2.fun",
+      "url": "https://sts2.fun",
+      "notes": "Causal / Win% / Pick% from server-rendered HTML. Card asc buckets: A0 to A4, A5 to A7, A8 to A9, A10+."
+    },
+    {
+      "id": "untapped",
+      "label": "Untapped.gg",
+      "url": "https://sts2.untapped.gg",
+      "notes": "Pick% and Run Impact from hydrated card/relic pages. Scoped to Ascension 7 to 10. Requires Playwright during refresh.",
+      "available": true,
+      "error": null
+    }
   ],
   "excluded": {
     "characters": [

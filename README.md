@@ -10,6 +10,7 @@ Live site: https://dweeb11.github.io/sts2-guides/
 - Characters: Ironclad, Silent, Regent, Necrobinder, Defect
 - Excluded until main: The Fool, Blitz, Dread
 - Ascension strategy views: All Ascensions (`standard:v0.111.1`) and Ascension 10 (`standard:a10`). Spire Codex has no A0 through A9 card or relic brackets.
+- Multi-source agreement: Spire Codex + STS2.fun + Untapped.gg (Ascension 7 to 10). Refresh uses Playwright for Untapped.
 
 ## Build
 

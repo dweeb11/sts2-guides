@@ -62,6 +62,20 @@ python3 scripts/build_site.py
 python3 -m unittest tests.test_site -v
 ```
 
+Refresh needs network access to Spire Codex and STS2.fun. Untapped.gg scrape needs Playwright Chromium (`pip install playwright && python3 -m playwright install chromium`). If Playwright is missing, refresh still completes with Spire Codex + STS2.fun and records the Untapped gap in `docs/data/sources/untapped.json`.
+
+### Multi-source agreement
+
+| Source | What we use | Scope label |
+|---|---|---|
+| Spire Codex | Lift, Win%, Pick%, act picks, upgrades, archetypes, A0 to A10 win charts | All Ascensions `standard:v0.111.1` and Ascension 10 `standard:a10` |
+| STS2.fun | Causal, Win%, Pick%, `data-asc-data` buckets | Card buckets A0 to A4, A5 to A7, A8 to A9, A10+ from server HTML |
+| Untapped.gg | Pick%, Run Impact (cards); Run Impact / Bought% / Offered (relics) | Ascension 7 to 10 hydrated pages |
+
+Consensus badges show `up/present` sources (for example `2/3 sources`). Missing sources are omitted from the denominator. Never invent a value for a missing source.
+
+Cached raw extracts live under `docs/data/sources/` (`sts2fun.json`, `untapped.json`). Matching uses card/relic ids first, then normalized names.
+
 ### Spire Codex endpoints used
 
 | Endpoint | Use |
@@ -69,6 +83,7 @@ python3 -m unittest tests.test_site -v
 | `/api/characters` | HP, starting relic, descriptions, images |
 | `/api/cards` | Card text, rarity, color, `image_url_card` CDN faces |
 | `/api/relics` | Relic text, rarity, images |
+| `/api/ascensions` | A0 to A10 modifier names and descriptions for the climbing guide |
 | `/api/runs/community-stats` | Overall and per-character run counts / win rates, `by_ascension`, `ascension_matrix` |
 | `/api/runs/metrics/cards?character=&bracket=` | Lift, Win%, Pick%, act pick rates |
 | `/api/runs/metrics/relics?character=&bracket=` | Relic Lift / Win% |
@@ -97,17 +112,21 @@ Guide views (standard mode excludes Blitz and Dread):
 
 Always print the exact bracket string and sample size next to strategy sections. Do not invent mid-Ascension card tables.
 
+Climbing A1 through A10 uses `/api/ascensions` names and descriptions plus plain strategy notes (pathing, economy, healing, elites, drafting). Attach community win rates from `by_ascension` when available. Never invent per-level card or relic Lift / Win% / Pick% numbers.
+
 ### Character page sections
 
 1. One-sentence overview with starting HP and relic
 2. Win rate by Ascension table from `ascension_matrix` (all builds, labeled)
-3. Core archetypes and win conditions (patch history, not Ascension-split)
-4. In-page Ascension view selector (`all_asc` vs `a10`)
-5. Per view: Act 1 / Act 2 / Act 3+ drafting priorities
-6. Per view: Top cards by Lift and by Win% (tap/click preview)
-7. Per view: Trap cards to skip
-8. Per view: Key relics and Ancient (boss-style) relic picks
-9. Per view: Upgrade priorities
+3. Climbing A1 through A10 modifier and strategy breakdown from `/api/ascensions`
+4. Core archetypes and win conditions (patch history, not Ascension-split)
+5. Highest-agreement cards, traps, and relics with source badges and per-source metrics
+6. In-page Ascension view selector (`all_asc` vs `a10`) for Spire Codex bracket tables
+7. Per view: Act 1 / Act 2 / Act 3+ drafting priorities
+8. Per view: Top cards by Lift and by Win% (tap/click preview)
+9. Per view: Trap cards to skip
+10. Per view: Key relics and Ancient (boss-style) relic picks
+11. Per view: Upgrade priorities
 
 ## Verification
 
@@ -119,3 +138,8 @@ Always print the exact bracket string and sample size next to strategy sections.
 - [ ] Card tiles show real art without black bleed
 - [ ] Site nav stays separate from Ascension view controls
 - [ ] Each Ascension view labels its Spire Codex bracket and sample scope
+- [ ] Sticky header uses an opaque background (no content bleed through nav)
+- [ ] Climbing A1 through A10 uses `/api/ascensions` names with no fabricated per-level card stats
+- [ ] Character intro copy has no literal markdown backticks around `a10`
+- [ ] Consensus badges and Overview source method section are present
+- [ ] Fool / Blitz / Dread stay excluded from pages and source extracts

@@ -54,7 +54,8 @@ a:hover { color: var(--gold); }
   position: fixed; top: 0; left: 0; right: 0; z-index: 40;
   display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
   padding: 12px var(--gutter);
-  background: var(--nav-fade);
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
 }
 .cine-nav .brand {
   font-family: var(--display);
@@ -558,15 +559,91 @@ html[data-theme="light"] .foot {
   width: min(300px, 86vw);
 }
 
+.climb-grid {
+  display: grid;
+  gap: 12px;
+}
+@media (min-width: 720px) {
+  .climb-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 980px) {
+  .climb-grid { grid-template-columns: repeat(2, 1fr); }
+}
+.climb-card {
+  background: var(--panel);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 14px 16px 16px;
+}
+html[data-theme="light"] .climb-card { border-color: rgba(0, 0, 0, 0.08); }
+.climb-level {
+  margin: 0 0 4px;
+  font-family: var(--display);
+  font-size: 12px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+.climb-card h3 {
+  margin: 0 0 6px;
+  font-family: var(--display);
+  font-size: 1.05rem;
+  letter-spacing: 0.01em;
+  text-transform: uppercase;
+}
+.climb-mod,
+.climb-note,
+.climb-meta {
+  margin: 0;
+  color: var(--mute);
+  font-size: 0.95rem;
+}
+.climb-mod { margin-bottom: 8px; }
+.climb-meta {
+  margin-bottom: 8px;
+  font-size: 0.85rem;
+  color: var(--gold);
+}
+.climb-note { color: var(--ink); }
+
+.agree-badge {
+  display: inline-block;
+  margin: 0 0 8px;
+  padding: 4px 8px;
+  border: 1px solid rgba(79, 208, 224, 0.4);
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.consensus-tile {
+  min-width: 0;
+}
+.consensus-row {
+  align-items: start;
+}
+.asc-mini {
+  display: block;
+  margin-top: 6px;
+  font-size: 11px;
+  color: var(--mute);
+  line-height: 1.35;
+}
+.consensus-relic {
+  display: grid;
+  gap: 6px;
+}
+.consensus-relic .relic-row {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.source-metrics {
+  margin: 0 0 10px 76px !important;
+}
+
 @media (max-width: 640px) {
-  .cine-nav {
-    background: rgba(5, 5, 5, 0.96);
-  }
-  html[data-theme="light"] .cine-nav {
-    background: rgba(238, 242, 246, 0.96);
-  }
   .cine-nav nav { width: 100%; margin-left: 0; gap: 10px; }
   .theme-controls { margin-left: auto; }
+  .source-metrics { margin-left: 0 !important; }
 }
 
 @media print {

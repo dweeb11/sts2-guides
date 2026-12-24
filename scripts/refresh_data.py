@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
-"""Fetch Spire Codex public API data and cache JSON under docs/data/.
+"""Fetch multi-source STS2 stats and cache JSON under docs/data/.
+
+Sources:
+  - Spire Codex public API (All Ascensions + Ascension 10 brackets)
+  - STS2.fun server-rendered HTML (Causal / Win% / per-Ascension pick buckets)
+  - Untapped.gg hydrated pages via Playwright (Ascension 7 to 10 Run Impact)
 
 Main branch only (PATCH_VERSION). Excludes beta-only content (Fool, Blitz, Dread).
-
-Spire Codex card/relic metrics expose one Ascension key (`a10`) plus all-Ascension
-slices (A0 through A10). There are no A0-A9 card or relic brackets. This script
-caches both views so the site can compare them honestly.
 """
 
 from __future__ import annotations
 
 import json
+import re
 import sys
 import time
 import urllib.error
@@ -20,12 +22,20 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+SCRIPTS = Path(__file__).resolve().parent
+sys.path.insert(0, str(SCRIPTS))
+
+import consensus as consensus_lib  # noqa: E402
+import sts2fun as sts2fun_lib  # noqa: E402
+
 DATA_DIR = ROOT / "docs" / "data"
 CHAR_DIR = DATA_DIR / "characters"
+SOURCE_DIR = DATA_DIR / "sources"
 
 API = "https://spire-codex.com"
 CDN = "https://cdn.spire-codex.com"
-UA = "sts2-guides/1.0 (+https://github.com/dweeb11/sts2-guides; data refresh)"
+STS2FUN = "https://sts2.fun"
+UA = "sts2-guides/1.1 (+https://github.com/dweeb11/sts2-guides; data refresh)"
 
 PATCH_VERSION = "v0.111.1"
 MAIN_CHARACTERS = ("ironclad", "silent", "regent", "necrobinder", "defect")
@@ -67,6 +77,53 @@ ASCENSION_VIEWS = (
     },
 )
 DEFAULT_VIEW_ID = "all_asc"
+
+# Plain climbing notes grounded in each /api/ascensions modifier.
+# These are pathing / economy / drafting adjustments only. No card or relic stats.
+CLIMBING_NOTES = {
+    1: (
+        "Elites spawn more often. Path for fights you can win cleanly, keep early block and damage online, "
+        "and leave HP for the denser Elite schedule."
+    ),
+    2: (
+        "Ancients heal only 80% of missing HP. Treat boss and Ancient floors as smaller recoveries. "
+        "Use rest sites and safer pathing when you are already low."
+    ),
+    3: (
+        "Gold drops fall by 25%. Spend on deck fixes first. Do not plan around late shop spikes, "
+        "and value gold relics and efficient removes more than luxury buys."
+    ),
+    4: (
+        "You start with one fewer potion slot. Keep only potions that cover a real fight. "
+        "Do not hold weak potions that block a better combat save."
+    ),
+    5: (
+        "You start Cursed with Ascender's Bane. Draft early answers for the curse, "
+        "or bank gold for a remove when the deck cannot absorb the dead draw."
+    ),
+    6: (
+        "Merchant card removes cost more. Be stricter about what enters the deck. "
+        "Prefer cards that stay useful later so you need fewer paid removes."
+    ),
+    7: (
+        "Rare and upgraded cards appear less often. Lean on commons and uncommons that scale, "
+        "and upgrade your own key cards at smiths instead of waiting for upgraded rewards."
+    ),
+    8: (
+        "Enemies are harder to kill. Prefer efficient damage, focus fire, and plans that shorten fights "
+        "before chip damage stacks up."
+    ),
+    9: (
+        "Enemy attacks hit harder. Front-loaded block and HP buffers matter more than slow setups "
+        "that need several turns to come online."
+    ),
+    10: (
+        "Act 3 ends with two bosses. Build for a second hard fight: conserve potions through the first boss, "
+        "and keep block, exhaust, and damage plans intact for the double finish."
+    ),
+}
+
+BBCODE_RE = re.compile(r"\[/?[a-zA-Z]+\]")
 
 MIN_LIFT_N = 80
 MIN_RELIC_N = 40
@@ -115,9 +172,41 @@ def get_json(path: str, params: dict | None = None, retries: int = 4):
     raise RuntimeError(f"Failed {url}: {last_err}")
 
 
+def get_text(url: str, retries: int = 4) -> str:
+    last_err: Exception | None = None
+    for attempt in range(retries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html"})
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                return resp.read().decode("utf-8", "replace")
+        except Exception as err:  # noqa: BLE001
+            last_err = err
+            if attempt < retries - 1:
+                time.sleep(2 ** attempt)
+                continue
+            raise
+    raise RuntimeError(f"Failed {url}: {last_err}")
+
+
+def scrub_dashes(value):
+    """Replace em/en dashes in strings so docs/ stays dash-punctuation free."""
+    if isinstance(value, str):
+        return (
+            value.replace("\u2014", " - ")
+            .replace("\u2013", " - ")
+            .replace("&mdash;", " - ")
+            .replace("&ndash;", " - ")
+        )
+    if isinstance(value, list):
+        return [scrub_dashes(v) for v in value]
+    if isinstance(value, dict):
+        return {k: scrub_dashes(v) for k, v in value.items()}
+    return value
+
+
 def write_json(path: Path, payload) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    path.write_text(json.dumps(scrub_dashes(payload), indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def slim_card(card: dict) -> dict:
@@ -374,6 +463,47 @@ def build_view_slice(
     }
 
 
+def strip_bbcode(text: str | None) -> str:
+    return BBCODE_RE.sub("", text or "").strip()
+
+
+def build_ascensions_cache(raw_list: list, by_ascension: list | None) -> dict:
+    wr_by_level = {
+        int(row["ascension"]): row
+        for row in (by_ascension or [])
+        if row.get("ascension") is not None
+    }
+    levels = []
+    for row in raw_list:
+        level = int(row.get("level"))
+        community = wr_by_level.get(level) or {}
+        entry = {
+            "id": row.get("id"),
+            "level": level,
+            "name": row.get("name") or f"Ascension {level}",
+            "description": strip_bbcode(row.get("description")),
+            "description_raw": row.get("description") or "",
+            "climbing_note": CLIMBING_NOTES.get(level),
+            "community_win_rate": community.get("win_rate"),
+            "community_runs": community.get("runs"),
+        }
+        levels.append(entry)
+    levels.sort(key=lambda item: item["level"])
+    climbing = [item for item in levels if item["level"] >= 1]
+    return {
+        "source": f"{API}/api/ascensions",
+        "scope_note": (
+            "Modifier names and descriptions from Spire Codex /api/ascensions. "
+            "Climbing notes are plain strategy adjustments for each modifier. "
+            "Community win rates (when present) come from community-stats by_ascension "
+            "across all builds and modes. Card and relic Lift / Win% / Pick% tables stay "
+            "on the All Ascensions and Ascension 10 brackets only."
+        ),
+        "levels": levels,
+        "climbing": climbing,
+    }
+
+
 def ascension_series_for_char(matrix: dict, slug: str) -> list[dict]:
     raw = matrix.get(slug) or {}
     out = []
@@ -400,6 +530,10 @@ def build_character_bundle(
     archetypes_raw: dict,
     community_by_char: dict,
     ascension_matrix: dict,
+    sts2fun_cards: list[dict],
+    sts2fun_relics: list[dict],
+    untapped_cards: list[dict],
+    untapped_relics: list[dict],
 ) -> dict:
     slug = char["slug"]
     color = slug
@@ -431,6 +565,46 @@ def build_character_bundle(
     arch_key = char["id"].upper()
     arches = archetype_slice(archetypes_raw.get("characters", {}).get(arch_key) or [], PATCH_VERSION, ARCH_N)
 
+    # Use full filtered metric rows from the default view metrics for broader matching.
+    raw_default_cards = view_metrics[DEFAULT_VIEW_ID]["cards"].get("rows") or []
+    codex_card_rows = []
+    for row in raw_default_cards:
+        if row.get("id") not in color_card_ids:
+            continue
+        if row.get("lift") is None:
+            continue
+        if (row.get("lift_n") or 0) < MIN_LIFT_N:
+            continue
+        item = dict(row)
+        item["_bracket"] = default_view["metrics_meta"].get("card_bracket")
+        codex_card_rows.append(item)
+
+    raw_default_relics = view_metrics[DEFAULT_VIEW_ID]["relics"].get("rows") or []
+    codex_relic_rows = []
+    for row in raw_default_relics:
+        if row.get("lift") is None:
+            continue
+        if (row.get("lift_n") or 0) < MIN_RELIC_N:
+            continue
+        codex_relic_rows.append(row)
+
+    card_consensus = consensus_lib.build_card_consensus(
+        color_card_ids=color_card_ids,
+        cards_by_id=cards_by_id,
+        codex_rows=codex_card_rows,
+        sts2fun_cards=sts2fun_cards,
+        untapped_cards=untapped_cards,
+        top_n=TOP_N,
+        trap_n=TRAP_N,
+    )
+    relic_consensus = consensus_lib.build_relic_consensus(
+        relics_by_id=relics_by_id,
+        codex_rows=codex_relic_rows,
+        sts2fun_relics=sts2fun_relics,
+        untapped_relics=untapped_relics,
+        top_n=TOP_N,
+    )
+
     return {
         "character": {
             **char,
@@ -444,10 +618,20 @@ def build_character_bundle(
         "ascension_breakdown": {
             "default_view": DEFAULT_VIEW_ID,
             "note": (
-                "Spire Codex card and relic metrics support All Ascensions (A0 to A10) "
-                "and Ascension 10 (`a10`). There are no A0 through A9 card or relic brackets."
+                "Switch between All Ascensions (A0 to A10) and Ascension 10 below. "
+                "Spire Codex does not publish separate A0 through A9 card or relic brackets."
             ),
             "views": views,
+        },
+        "consensus": {
+            "cards": card_consensus,
+            "relics": relic_consensus,
+            "sources_note": (
+                "Spire Codex brackets stay All Ascensions vs Ascension 10. "
+                "STS2.fun adds Causal plus A0 to A4 / A5 to A7 / A8 to A9 / A10+ pick rates. "
+                "Untapped.gg adds Ascension 7 to 10 Run Impact. "
+                "Badges show exact sources present for each card or relic."
+            ),
         },
         # Default view mirrored at top level for older readers and smoke tests.
         "metrics_meta": default_view["metrics_meta"],
@@ -470,15 +654,79 @@ def build_character_bundle(
     }
 
 
+def fetch_sts2fun_bundle() -> dict:
+    print("  STS2.fun cards / relics / ancients...")
+    cards_by_char = {}
+    for slug in MAIN_CHARACTERS:
+        html = get_text(f"{STS2FUN}/cards?character={slug.upper()}")
+        cards_by_char[slug] = sts2fun_lib.parse_cards_html(html, slug)
+        time.sleep(0.1)
+    relics_html = get_text(f"{STS2FUN}/relics")
+    relics = [
+        row
+        for row in sts2fun_lib.parse_relics_html(relics_html)
+        if (row.get("character") or "").lower() not in BETA_CHARACTERS
+    ]
+    ancients_html = get_text(f"{STS2FUN}/ancients")
+    ancients = sts2fun_lib.parse_ancients_html(ancients_html)
+    return {
+        "source": STS2FUN,
+        "asc_bucket_labels": list(sts2fun_lib.ASC_BUCKET_LABELS),
+        "cards_by_character": cards_by_char,
+        "relics": relics,
+        "ancients": ancients,
+    }
+
+
+def fetch_untapped_bundle() -> dict:
+    try:
+        import untapped as untapped_lib
+    except Exception as err:  # noqa: BLE001
+        return {
+            "source": "https://sts2.untapped.gg",
+            "available": False,
+            "error": f"untapped module import failed: {err}",
+            "cards_by_character": {},
+            "relics_by_character": {},
+        }
+    try:
+        from playwright.sync_api import sync_playwright  # noqa: F401
+    except Exception as err:  # noqa: BLE001
+        return {
+            "source": "https://sts2.untapped.gg",
+            "available": False,
+            "error": f"Playwright not available: {err}",
+            "cards_by_character": {},
+            "relics_by_character": {},
+        }
+
+    print("  Untapped.gg cards / relics (Playwright)...")
+    cards_by_char = {}
+    relics_by_char = {}
+    for slug in MAIN_CHARACTERS:
+        print(f"    untapped {slug}...")
+        cards_by_char[slug] = untapped_lib.scrape_character_cards(slug)
+        relics_by_char[slug] = untapped_lib.scrape_character_relics(slug)
+    return {
+        "source": "https://sts2.untapped.gg",
+        "available": True,
+        "scope": untapped_lib.SCOPE_LABEL,
+        "cards_by_character": cards_by_char,
+        "relics_by_character": relics_by_char,
+    }
+
+
 def main() -> int:
-    print(f"Refreshing Spire Codex data for {PATCH_VERSION} (main branch characters only)")
+    print(f"Refreshing multi-source STS2 data for {PATCH_VERSION} (main branch characters only)")
     DATA_DIR.mkdir(parents=True, exist_ok=True)
     CHAR_DIR.mkdir(parents=True, exist_ok=True)
+    SOURCE_DIR.mkdir(parents=True, exist_ok=True)
 
     characters_raw = get_json("/api/characters")
     cards_raw = get_json("/api/cards")
     relics_raw = get_json("/api/relics")
     community = get_json("/api/runs/community-stats")
+    ascensions_raw = get_json("/api/ascensions")
     chart = get_json(
         "/api/charts/winrate-by-ascension",
         {"split": "character", "build_id": PATCH_VERSION, "game_mode": "standard"},
@@ -486,6 +734,12 @@ def main() -> int:
     archetypes = get_json("/api/runs/archetypes")
     beta = get_json("/api/beta/version")
     versions = get_json("/api/runs/versions")
+
+    ascensions = build_ascensions_cache(ascensions_raw, community.get("by_ascension"))
+    sts2fun_bundle = fetch_sts2fun_bundle()
+    untapped_bundle = fetch_untapped_bundle()
+    write_json(SOURCE_DIR / "sts2fun.json", sts2fun_bundle)
+    write_json(SOURCE_DIR / "untapped.json", untapped_bundle)
 
     characters = []
     for raw in characters_raw:
@@ -551,6 +805,7 @@ def main() -> int:
                 "/api/characters",
                 "/api/cards",
                 "/api/relics",
+                "/api/ascensions",
                 "/api/runs/community-stats",
                 "/api/runs/metrics/cards",
                 "/api/runs/metrics/relics",
@@ -559,6 +814,34 @@ def main() -> int:
                 "/api/charts/winrate-by-ascension",
                 "/api/beta/version",
                 "/api/runs/versions",
+            ],
+            "external_sources": [
+                {
+                    "id": "spire_codex",
+                    "label": "Spire Codex",
+                    "url": API,
+                    "notes": "All Ascensions (standard:v0.111.1) and Ascension 10 (standard:a10) card/relic metrics.",
+                },
+                {
+                    "id": "sts2fun",
+                    "label": "STS2.fun",
+                    "url": STS2FUN,
+                    "notes": (
+                        "Causal / Win% / Pick% from server-rendered HTML. "
+                        "Card asc buckets: A0 to A4, A5 to A7, A8 to A9, A10+."
+                    ),
+                },
+                {
+                    "id": "untapped",
+                    "label": "Untapped.gg",
+                    "url": "https://sts2.untapped.gg",
+                    "notes": (
+                        "Pick% and Run Impact from hydrated card/relic pages. "
+                        "Scoped to Ascension 7 to 10. Requires Playwright during refresh."
+                    ),
+                    "available": bool(untapped_bundle.get("available")),
+                    "error": untapped_bundle.get("error"),
+                },
             ],
             "excluded": {
                 "characters": sorted(BETA_CHARACTERS),
@@ -573,6 +856,7 @@ def main() -> int:
     write_json(DATA_DIR / "characters.json", characters)
     write_json(DATA_DIR / "cards.json", [slim_card(c) for c in cards])
     write_json(DATA_DIR / "relics.json", [slim_relic(r) for r in relics])
+    write_json(DATA_DIR / "ascensions.json", ascensions)
     write_json(
         DATA_DIR / "community_stats.json",
         {
@@ -649,6 +933,10 @@ def main() -> int:
                 "upgrades": upgrades,
             }
 
+        fun_cards = (sts2fun_bundle.get("cards_by_character") or {}).get(slug) or []
+        fun_relics = sts2fun_bundle.get("relics") or []
+        unt_cards = ((untapped_bundle.get("cards_by_character") or {}).get(slug) or {}).get("cards") or []
+        unt_relics = ((untapped_bundle.get("relics_by_character") or {}).get(slug) or {}).get("relics") or []
         bundle = build_character_bundle(
             char,
             cards,
@@ -657,6 +945,10 @@ def main() -> int:
             archetypes,
             community_by_char,
             ascension_matrix,
+            fun_cards,
+            fun_relics,
+            unt_cards,
+            unt_relics,
         )
         write_json(CHAR_DIR / f"{slug}.json", bundle)
 
