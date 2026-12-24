@@ -9,6 +9,8 @@ Live site: https://dweeb11.github.io/sts2-guides/
 - Patch: `v0.111.1` main branch (Major Update #3)
 - Characters: Ironclad, Silent, Regent, Necrobinder, Defect
 - Excluded until main: The Fool, Blitz, Dread
+- Ascension strategy views: All Ascensions (`standard:v0.111.1`) and Ascension 10 (`standard:a10`). Spire Codex has no A0 through A9 card or relic brackets.
+- Multi-source agreement: Spire Codex + STS2.fun + Untapped.gg (Ascension 7 to 10). Refresh uses Playwright for Untapped.
 
 ## Build
 
@@ -22,4 +24,4 @@ Static pages are generated under `docs/` for GitHub Pages. Cached Spire Codex JS
 
 ## Conventions
 
-See `skills/sts2-guide/SKILL.md` for Style D layout rules, copy rules (including zero em dashes), and the Spire Codex endpoint list.
+See `skills/sts2-guide/SKILL.md` for Style D layout rules, copy rules (including zero em dashes), Ascension bracket labels, and the Spire Codex endpoint list.

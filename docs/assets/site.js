@@ -109,6 +109,122 @@
     });
   }
 
+  /* One Ascension filter for consensus captions and Spire Codex panels. */
+  const filterRoot = document.getElementById("ascension-filter");
+  if (filterRoot) {
+    const tabs = Array.from(filterRoot.querySelectorAll("[data-ascension-view]"));
+    const panels = Array.from(
+      document.querySelectorAll("#ascension-strategy [data-ascension-panel]")
+    );
+    const items = Array.from(document.querySelectorAll("[data-consensus-item]"));
+
+    const PICK_LABELS = {
+      all_asc: "All Ascensions",
+      a0_a4: "A0 to A4",
+      a5_a7: "A5 to A7",
+      a8_a9: "A8 to A9",
+      a10: "A10+",
+    };
+    const PICK_ATTR = {
+      all_asc: "pickAll",
+      a0_a4: "pickA0A4",
+      a5_a7: "pickA5A7",
+      a8_a9: "pickA8A9",
+      a10: "pickA10",
+    };
+
+    function parseNum(value) {
+      if (value === undefined || value === null || value === "") return null;
+      const n = Number(value);
+      return Number.isFinite(n) ? n : null;
+    }
+
+    function fmtPp(value) {
+      const sign = value >= 0 ? "+" : "-";
+      return sign + Math.abs(value).toFixed(1) + " pp";
+    }
+
+    function fmtPct(value) {
+      return value.toFixed(1) + "%";
+    }
+
+    function mean(values) {
+      const nums = values.filter((v) => v !== null && v !== undefined);
+      if (!nums.length) return null;
+      return nums.reduce((a, b) => a + b, 0) / nums.length;
+    }
+
+    function updateConsensus(filterId) {
+      const useA10 = filterId === "a10";
+      items.forEach((el) => {
+        const lift = parseNum(useA10 ? el.dataset.liftA10 : el.dataset.liftAll);
+        const causal = parseNum(el.dataset.causal);
+        const runImpact = parseNum(el.dataset.runImpact);
+        const avg = mean([lift, causal, runImpact]);
+        const tip = useA10 ? el.dataset.tipA10 || el.dataset.tipAll : el.dataset.tipAll;
+        const avgEl = el.querySelector("[data-avg-impact]");
+        const pickEl = el.querySelector("[data-tier-pick]");
+        const avgText = avg === null ? "Avg impact n/a" : "Avg impact " + fmtPp(avg);
+        if (avgEl) {
+          avgEl.textContent = avgText;
+          if (tip) avgEl.setAttribute("title", tip);
+          else avgEl.removeAttribute("title");
+        }
+        const card = el.querySelector("a.card-tilt, a.relic-art");
+        if (card) card.setAttribute("data-stats", avgText);
+
+        if (pickEl) {
+          const attr = PICK_ATTR[filterId] || "pickAll";
+          const pick = parseNum(el.dataset[attr]);
+          const label = PICK_LABELS[filterId] || "All Ascensions";
+          if (pick === null) {
+            pickEl.textContent = "";
+            pickEl.setAttribute("hidden", "");
+          } else {
+            pickEl.textContent = fmtPct(pick) + " pick (" + label + ")";
+            pickEl.removeAttribute("hidden");
+          }
+        }
+      });
+    }
+
+    function selectView(filterId, codexView) {
+      tabs.forEach((tab) => {
+        const on = tab.getAttribute("data-ascension-view") === filterId;
+        tab.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      panels.forEach((panel) => {
+        const on = panel.getAttribute("data-ascension-panel") === codexView;
+        if (on) panel.removeAttribute("hidden");
+        else panel.setAttribute("hidden", "");
+      });
+      updateConsensus(filterId);
+    }
+
+    tabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        selectView(
+          tab.getAttribute("data-ascension-view"),
+          tab.getAttribute("data-codex-view") || "all_asc"
+        );
+      });
+      tab.addEventListener("keydown", (e) => {
+        if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+        e.preventDefault();
+        const idx = tabs.indexOf(tab);
+        const next =
+          e.key === "ArrowRight"
+            ? tabs[(idx + 1) % tabs.length]
+            : tabs[(idx - 1 + tabs.length) % tabs.length];
+        next.focus();
+        selectView(
+          next.getAttribute("data-ascension-view"),
+          next.getAttribute("data-codex-view") || "all_asc"
+        );
+      });
+    });
+  }
+
   /* Ascension win-rate chart */
   const host = document.getElementById("ascension-chart");
   if (!host) return;

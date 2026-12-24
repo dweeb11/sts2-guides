@@ -1,0 +1,4570 @@
+{
+  "source": "https://sts2.untapped.gg",
+  "available": true,
+  "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+  "cards_by_character": {
+    "ironclad": {
+      "character": "ironclad",
+      "url": "https://sts2.untapped.gg/en/cards/ironclad",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "cards": [
+        {
+          "id": "OFFERING",
+          "slug": "offering",
+          "name": "Offering",
+          "pick_rate": 78,
+          "run_impact": 5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DOMINATE",
+          "slug": "dominate",
+          "name": "Dominate",
+          "pick_rate": 70,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UNMOVABLE",
+          "slug": "unmovable",
+          "name": "Unmovable",
+          "pick_rate": 67,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BATTLE_TRANCE",
+          "slug": "battle-trance",
+          "name": "Battle Trance",
+          "pick_rate": 64,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COLOSSUS",
+          "slug": "colossus",
+          "name": "Colossus",
+          "pick_rate": 57,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CRIMSON_MANTLE",
+          "slug": "crimson-mantle",
+          "name": "Crimson Mantle",
+          "pick_rate": 54,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PYRE",
+          "slug": "pyre",
+          "name": "Pyre",
+          "pick_rate": 52,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UPPERCUT",
+          "slug": "uppercut",
+          "name": "Uppercut",
+          "pick_rate": 52,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MIDNIGHT",
+          "slug": "midnight",
+          "name": "Midnight",
+          "pick_rate": 48,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FLAME_BARRIER",
+          "slug": "flame-barrier",
+          "name": "Flame Barrier",
+          "pick_rate": 48,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "IMPERVIOUS",
+          "slug": "impervious",
+          "name": "Impervious",
+          "pick_rate": 47,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CRUELTY",
+          "slug": "cruelty",
+          "name": "Cruelty",
+          "pick_rate": 46,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TAUNT",
+          "slug": "taunt",
+          "name": "Taunt",
+          "pick_rate": 45,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STOKE",
+          "slug": "stoke",
+          "name": "Stoke",
+          "pick_rate": 44,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "POMMEL_STRIKE",
+          "slug": "pommel-strike",
+          "name": "Pommel Strike",
+          "pick_rate": 44,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "THRASH",
+          "slug": "thrash",
+          "name": "Thrash",
+          "pick_rate": 43,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CONFLAGRATION",
+          "slug": "conflagration",
+          "name": "Conflagration",
+          "pick_rate": 42,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLOODLETTING",
+          "slug": "bloodletting",
+          "name": "Bloodletting",
+          "pick_rate": 42,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FIGHT_ME",
+          "slug": "fight-me",
+          "name": "Fight Me!",
+          "pick_rate": 40,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RAGE",
+          "slug": "rage",
+          "name": "Rage",
+          "pick_rate": 38,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UNRELENTING",
+          "slug": "unrelenting",
+          "name": "Unrelenting",
+          "pick_rate": 38,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHRUG_IT_OFF",
+          "slug": "shrug-it-off",
+          "name": "Shrug It Off",
+          "pick_rate": 37,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "AGGRESSION",
+          "slug": "aggression",
+          "name": "Aggression",
+          "pick_rate": 37,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BULLY",
+          "slug": "bully",
+          "name": "Bully",
+          "pick_rate": 37,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FORGOTTEN_RITUAL",
+          "slug": "forgotten-ritual",
+          "name": "Forgotten Ritual",
+          "pick_rate": 37,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BRAND",
+          "slug": "brand",
+          "name": "Brand",
+          "pick_rate": 36,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STONE_ARMOR",
+          "slug": "stone-armor",
+          "name": "Stone Armor",
+          "pick_rate": 36,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BURNING_PACT",
+          "slug": "burning-pact",
+          "name": "Burning Pact",
+          "pick_rate": 35,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "EVIL_EYE",
+          "slug": "evil-eye",
+          "name": "Evil Eye",
+          "pick_rate": 35,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FEEL_NO_PAIN",
+          "slug": "feel-no-pain",
+          "name": "Feel No Pain",
+          "pick_rate": 33,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DISMANTLE",
+          "slug": "dismantle",
+          "name": "Dismantle",
+          "pick_rate": 32,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FIEND_FIRE",
+          "slug": "fiend-fire",
+          "name": "Fiend Fire",
+          "pick_rate": 31,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CASCADE",
+          "slug": "cascade",
+          "name": "Cascade",
+          "pick_rate": 30,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TREMBLE",
+          "slug": "tremble",
+          "name": "Tremble",
+          "pick_rate": 30,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BARRICADE",
+          "slug": "barricade",
+          "name": "Barricade",
+          "pick_rate": 30,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLUDGEON",
+          "slug": "bludgeon",
+          "name": "Bludgeon",
+          "pick_rate": 30,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DARK_EMBRACE",
+          "slug": "dark-embrace",
+          "name": "Dark Embrace",
+          "pick_rate": 30,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ASHEN_STRIKE",
+          "slug": "ashen-strike",
+          "name": "Ashen Strike",
+          "pick_rate": 30,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEMON_FORM",
+          "slug": "demon-form",
+          "name": "Demon Form",
+          "pick_rate": 29,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLAZE",
+          "slug": "blaze",
+          "name": "Blaze",
+          "pick_rate": 28,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STOMP",
+          "slug": "stomp",
+          "name": "Stomp",
+          "pick_rate": 27,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "VICIOUS",
+          "slug": "vicious",
+          "name": "Vicious",
+          "pick_rate": 27,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SECOND_WIND",
+          "slug": "second-wind",
+          "name": "Second Wind",
+          "pick_rate": 27,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PACTS_END",
+          "slug": "pacts-end",
+          "name": "Pact's End",
+          "pick_rate": 26,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "INFLAME",
+          "slug": "inflame",
+          "name": "Inflame",
+          "pick_rate": 26,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FEED",
+          "slug": "feed",
+          "name": "Feed",
+          "pick_rate": 26,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PERFECTED_STRIKE",
+          "slug": "perfected-strike",
+          "name": "Perfected Strike",
+          "pick_rate": 24,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MANGLE",
+          "slug": "mangle",
+          "name": "Mangle",
+          "pick_rate": 24,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "INFERNO",
+          "slug": "inferno",
+          "name": "Inferno",
+          "pick_rate": 23,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NOT_YET",
+          "slug": "not-yet",
+          "name": "Not Yet",
+          "pick_rate": 23,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STAMPEDE",
+          "slug": "stampede",
+          "name": "Stampede",
+          "pick_rate": 23,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "JUGGERNAUT",
+          "slug": "juggernaut",
+          "name": "Juggernaut",
+          "pick_rate": 23,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "WHIRLWIND",
+          "slug": "whirlwind",
+          "name": "Whirlwind",
+          "pick_rate": 23,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ANGER",
+          "slug": "anger",
+          "name": "Anger",
+          "pick_rate": 22,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ONE_TWO_PUNCH",
+          "slug": "one-two-punch",
+          "name": "One-Two Punch",
+          "pick_rate": 21,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HELLRAISER",
+          "slug": "hellraiser",
+          "name": "Hellraiser",
+          "pick_rate": 21,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TEAR_ASUNDER",
+          "slug": "tear-asunder",
+          "name": "Tear Asunder",
+          "pick_rate": 20,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RUPTURE",
+          "slug": "rupture",
+          "name": "Rupture",
+          "pick_rate": 19,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "OUTRAGE",
+          "slug": "outrage",
+          "name": "Outrage",
+          "pick_rate": 19,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "INFERNAL_BLADE",
+          "slug": "infernal-blade",
+          "name": "Infernal Blade",
+          "pick_rate": 19,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEMONIC_SHIELD",
+          "slug": "demonic-shield",
+          "name": "Demonic Shield",
+          "pick_rate": 19,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HEADBUTT",
+          "slug": "headbutt",
+          "name": "Headbutt",
+          "pick_rate": 19,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PILLAGE",
+          "slug": "pillage",
+          "name": "Pillage",
+          "pick_rate": 19,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TRUE_GRIT",
+          "slug": "true-grit",
+          "name": "True Grit",
+          "pick_rate": 18,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HOWL_FROM_BEYOND",
+          "slug": "howl-from-beyond",
+          "name": "Howl from Beyond",
+          "pick_rate": 18,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MOLTEN_FIST",
+          "slug": "molten-fist",
+          "name": "Molten Fist",
+          "pick_rate": 18,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "EXPECT_A_FIGHT",
+          "slug": "expect-a-fight",
+          "name": "Expect a Fight",
+          "pick_rate": 17,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLOOD_WALL",
+          "slug": "blood-wall",
+          "name": "Blood Wall",
+          "pick_rate": 17,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BREAKTHROUGH",
+          "slug": "breakthrough",
+          "name": "Breakthrough",
+          "pick_rate": 15,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PRIMAL_FORCE",
+          "slug": "primal-force",
+          "name": "Primal Force",
+          "pick_rate": 14,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ARMAMENTS",
+          "slug": "armaments",
+          "name": "Armaments",
+          "pick_rate": 14,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DRUM_OF_BATTLE",
+          "slug": "drum-of-battle",
+          "name": "Drum of Battle",
+          "pick_rate": 14,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HEMOKINESIS",
+          "slug": "hemokinesis",
+          "name": "Hemokinesis",
+          "pick_rate": 14,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TWIN_STRIKE",
+          "slug": "twin-strike",
+          "name": "Twin Strike",
+          "pick_rate": 12,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RAMPAGE",
+          "slug": "rampage",
+          "name": "Rampage",
+          "pick_rate": 12,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SPITE",
+          "slug": "spite",
+          "name": "Spite",
+          "pick_rate": 10,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SWORD_BOOMERANG",
+          "slug": "sword-boomerang",
+          "name": "Sword Boomerang",
+          "pick_rate": 9,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BODY_SLAM",
+          "slug": "body-slam",
+          "name": "Body Slam",
+          "pick_rate": 8,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SETUP_STRIKE",
+          "slug": "setup-strike",
+          "name": "Setup Strike",
+          "pick_rate": 8,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "IRON_WAVE",
+          "slug": "iron-wave",
+          "name": "Iron Wave",
+          "pick_rate": 8,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "THUNDERCLAP",
+          "slug": "thunderclap",
+          "name": "Thunderclap",
+          "pick_rate": 7,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "JUGGLING",
+          "slug": "juggling",
+          "name": "Juggling",
+          "pick_rate": 6,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TANK",
+          "slug": "tank",
+          "name": "Tank",
+          "pick_rate": 6,
+          "run_impact": 11,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CINDER",
+          "slug": "cinder",
+          "name": "Cinder",
+          "pick_rate": 5,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HAVOC",
+          "slug": "havoc",
+          "name": "Havoc",
+          "pick_rate": 3,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BASH",
+          "slug": "bash",
+          "name": "Bash",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BREAK",
+          "slug": "break",
+          "name": "Break",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CLASH",
+          "slug": "clash",
+          "name": "Clash",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CORRUPTION",
+          "slug": "corruption",
+          "name": "Corruption",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFEND_IRONCLAD",
+          "slug": "defend-ironclad",
+          "name": "Defend",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DUAL_WIELD",
+          "slug": "dual-wield",
+          "name": "Dual Wield",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ENTRENCH",
+          "slug": "entrench",
+          "name": "Entrench",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STRIKE_IRONCLAD",
+          "slug": "strike-ironclad",
+          "name": "Strike",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "silent": {
+      "character": "silent",
+      "url": "https://sts2.untapped.gg/en/cards/silent",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "cards": [
+        {
+          "id": "ADRENALINE",
+          "slug": "adrenaline",
+          "name": "Adrenaline",
+          "pick_rate": 82,
+          "run_impact": 5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FOOTWORK",
+          "slug": "footwork",
+          "name": "Footwork",
+          "pick_rate": 79,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "AFTERIMAGE",
+          "slug": "afterimage",
+          "name": "Afterimage",
+          "pick_rate": 77,
+          "run_impact": 7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NOXIOUS_FUMES",
+          "slug": "noxious-fumes",
+          "name": "Noxious Fumes",
+          "pick_rate": 59,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ABRASIVE",
+          "slug": "abrasive",
+          "name": "Abrasive",
+          "pick_rate": 57,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LEG_SWEEP",
+          "slug": "leg-sweep",
+          "name": "Leg Sweep",
+          "pick_rate": 57,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLADE_OF_INK",
+          "slug": "blade-of-ink",
+          "name": "Blade of Ink",
+          "pick_rate": 56,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HIDDEN_DAGGERS",
+          "slug": "hidden-daggers",
+          "name": "Hidden Daggers",
+          "pick_rate": 56,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TOOLS_OF_THE_TRADE",
+          "slug": "tools-of-the-trade",
+          "name": "Tools of the Trade",
+          "pick_rate": 54,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ESCAPE_PLAN",
+          "slug": "escape-plan",
+          "name": "Escape Plan",
+          "pick_rate": 53,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ACCURACY",
+          "slug": "accuracy",
+          "name": "Accuracy",
+          "pick_rate": 48,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CALCULATED_GAMBLE",
+          "slug": "calculated-gamble",
+          "name": "Calculated Gamble",
+          "pick_rate": 47,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ACROBATICS",
+          "slug": "acrobatics",
+          "name": "Acrobatics",
+          "pick_rate": 46,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLUR",
+          "slug": "blur",
+          "name": "Blur",
+          "pick_rate": 43,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "KNIFE_TRAP",
+          "slug": "knife-trap",
+          "name": "Knife Trap",
+          "pick_rate": 42,
+          "run_impact": 5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "WELL_LAID_PLANS",
+          "slug": "well-laid-plans",
+          "name": "Well-Laid Plans",
+          "pick_rate": 42,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BACKFLIP",
+          "slug": "backflip",
+          "name": "Backflip",
+          "pick_rate": 42,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FAN_OF_KNIVES",
+          "slug": "fan-of-knives",
+          "name": "Fan of Knives",
+          "pick_rate": 40,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "EXPOSE",
+          "slug": "expose",
+          "name": "Expose",
+          "pick_rate": 40,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ECHOING_SLASH",
+          "slug": "echoing-slash",
+          "name": "Echoing Slash",
+          "pick_rate": 40,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CONCOCT",
+          "slug": "concoct",
+          "name": "Concoct",
+          "pick_rate": 40,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SERPENT_FORM",
+          "slug": "serpent-form",
+          "name": "Serpent Form",
+          "pick_rate": 39,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MALAISE",
+          "slug": "malaise",
+          "name": "Malaise",
+          "pick_rate": 39,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SNEAKY",
+          "slug": "sneaky",
+          "name": "Sneaky",
+          "pick_rate": 38,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "INFINITE_BLADES",
+          "slug": "infinite-blades",
+          "name": "Infinite Blades",
+          "pick_rate": 38,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PHANTOM_BLADES",
+          "slug": "phantom-blades",
+          "name": "Phantom Blades",
+          "pick_rate": 37,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PREPARED",
+          "slug": "prepared",
+          "name": "Prepared",
+          "pick_rate": 37,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BOUNCING_FLASK",
+          "slug": "bouncing-flask",
+          "name": "Bouncing Flask",
+          "pick_rate": 36,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LEADING_STRIKE",
+          "slug": "leading-strike",
+          "name": "Leading Strike",
+          "pick_rate": 36,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ACCELERANT",
+          "slug": "accelerant",
+          "name": "Accelerant",
+          "pick_rate": 35,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ASSASSINATE",
+          "slug": "assassinate",
+          "name": "Assassinate",
+          "pick_rate": 34,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BACKSTAB",
+          "slug": "backstab",
+          "name": "Backstab",
+          "pick_rate": 33,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BURST",
+          "slug": "burst",
+          "name": "Burst",
+          "pick_rate": 33,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FLANKING",
+          "slug": "flanking",
+          "name": "Flanking",
+          "pick_rate": 33,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BUBBLE_BUBBLE",
+          "slug": "bubble-bubble",
+          "name": "Bubble Bubble",
+          "pick_rate": 32,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PIERCING_WAIL",
+          "slug": "piercing-wail",
+          "name": "Piercing Wail",
+          "pick_rate": 32,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CLOAK_AND_DAGGER",
+          "slug": "cloak-and-dagger",
+          "name": "Cloak and Dagger",
+          "pick_rate": 32,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "OUTBREAK",
+          "slug": "outbreak",
+          "name": "Outbreak",
+          "pick_rate": 31,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DASH",
+          "slug": "dash",
+          "name": "Dash",
+          "pick_rate": 31,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HAZE",
+          "slug": "haze",
+          "name": "Haze",
+          "pick_rate": 30,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLADE_SYMPHONY",
+          "slug": "blade-symphony",
+          "name": "Blade Symphony",
+          "pick_rate": 30,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SNAKEBITE",
+          "slug": "snakebite",
+          "name": "Snakebite",
+          "pick_rate": 30,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BULLET_TIME",
+          "slug": "bullet-time",
+          "name": "Bullet Time",
+          "pick_rate": 29,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLADE_DANCE",
+          "slug": "blade-dance",
+          "name": "Blade Dance",
+          "pick_rate": 29,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SIDESTEP",
+          "slug": "sidestep",
+          "name": "Sidestep",
+          "pick_rate": 29,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHADOWMELD",
+          "slug": "shadowmeld",
+          "name": "Shadowmeld",
+          "pick_rate": 29,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ENVENOM",
+          "slug": "envenom",
+          "name": "Envenom",
+          "pick_rate": 27,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TRACKING",
+          "slug": "tracking",
+          "name": "Tracking",
+          "pick_rate": 26,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TACTICIAN",
+          "slug": "tactician",
+          "name": "Tactician",
+          "pick_rate": 24,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HAND_TRICK",
+          "slug": "hand-trick",
+          "name": "Hand Trick",
+          "pick_rate": 22,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "POUNCE",
+          "slug": "pounce",
+          "name": "Pounce",
+          "pick_rate": 21,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FADE",
+          "slug": "fade",
+          "name": "Fade",
+          "pick_rate": 21,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UP_MY_SLEEVE",
+          "slug": "up-my-sleeve",
+          "name": "Up My Sleeve",
+          "pick_rate": 19,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REFLEX",
+          "slug": "reflex",
+          "name": "Reflex",
+          "pick_rate": 19,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FLECHETTES",
+          "slug": "flechettes",
+          "name": "Flechettes",
+          "pick_rate": 18,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MIRAGE",
+          "slug": "mirage",
+          "name": "Mirage",
+          "pick_rate": 18,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEADLY_POISON",
+          "slug": "deadly-poison",
+          "name": "Deadly Poison",
+          "pick_rate": 18,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CORROSIVE_WAVE",
+          "slug": "corrosive-wave",
+          "name": "Corrosive Wave",
+          "pick_rate": 17,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFLECT",
+          "slug": "deflect",
+          "name": "Deflect",
+          "pick_rate": 16,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STORM_OF_STEEL",
+          "slug": "storm-of-steel",
+          "name": "Storm of Steel",
+          "pick_rate": 16,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UNTOUCHABLE",
+          "slug": "untouchable",
+          "name": "Untouchable",
+          "pick_rate": 16,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DODGE_AND_ROLL",
+          "slug": "dodge-and-roll",
+          "name": "Dodge and Roll",
+          "pick_rate": 15,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "THE_HUNT",
+          "slug": "the-hunt",
+          "name": "The Hunt",
+          "pick_rate": 15,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MASTER_PLANNER",
+          "slug": "master-planner",
+          "name": "Master Planner",
+          "pick_rate": 15,
+          "run_impact": -10,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PINPOINT",
+          "slug": "pinpoint",
+          "name": "Pinpoint",
+          "pick_rate": 15,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FINISHER",
+          "slug": "finisher",
+          "name": "Finisher",
+          "pick_rate": 15,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STRANGLE",
+          "slug": "strangle",
+          "name": "Strangle",
+          "pick_rate": 14,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NIGHTMARE",
+          "slug": "nightmare",
+          "name": "Nightmare",
+          "pick_rate": 14,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHADOW_STEP",
+          "slug": "shadow-step",
+          "name": "Shadow Step",
+          "pick_rate": 14,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DAGGER_THROW",
+          "slug": "dagger-throw",
+          "name": "Dagger Throw",
+          "pick_rate": 14,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RICOCHET",
+          "slug": "ricochet",
+          "name": "Ricochet",
+          "pick_rate": 12,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PRECISE_CUT",
+          "slug": "precise-cut",
+          "name": "Precise Cut",
+          "pick_rate": 11,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DAGGER_SPRAY",
+          "slug": "dagger-spray",
+          "name": "Dagger Spray",
+          "pick_rate": 11,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FLICK_FLACK",
+          "slug": "flick-flack",
+          "name": "Flick-Flack",
+          "pick_rate": 10,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "POISONED_STAB",
+          "slug": "poisoned-stab",
+          "name": "Poisoned Stab",
+          "pick_rate": 10,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MURDER",
+          "slug": "murder",
+          "name": "Murder",
+          "pick_rate": 9,
+          "run_impact": -7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SPEEDSTER",
+          "slug": "speedster",
+          "name": "Speedster",
+          "pick_rate": 9,
+          "run_impact": -9,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PREDATOR",
+          "slug": "predator",
+          "name": "Predator",
+          "pick_rate": 8,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "EXPERTISE",
+          "slug": "expertise",
+          "name": "Expertise",
+          "pick_rate": 8,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MEMENTO_MORI",
+          "slug": "memento-mori",
+          "name": "Memento Mori",
+          "pick_rate": 7,
+          "run_impact": -7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SUCKER_PUNCH",
+          "slug": "sucker-punch",
+          "name": "Sucker Punch",
+          "pick_rate": 5,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SKEWER",
+          "slug": "skewer",
+          "name": "Skewer",
+          "pick_rate": 5,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ANTICIPATE",
+          "slug": "anticipate",
+          "name": "Anticipate",
+          "pick_rate": 4,
+          "run_impact": -8,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SLICE",
+          "slug": "slice",
+          "name": "Slice",
+          "pick_rate": 4,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GRAND_FINALE",
+          "slug": "grand-finale",
+          "name": "Grand Finale",
+          "pick_rate": 2,
+          "run_impact": -9,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CALTROPS",
+          "slug": "caltrops",
+          "name": "Caltrops",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFEND_SILENT",
+          "slug": "defend-silent",
+          "name": "Defend",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DISTRACTION",
+          "slug": "distraction",
+          "name": "Distraction",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NEUTRALIZE",
+          "slug": "neutralize",
+          "name": "Neutralize",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "OUTMANEUVER",
+          "slug": "outmaneuver",
+          "name": "Outmaneuver",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STRIKE_SILENT",
+          "slug": "strike-silent",
+          "name": "Strike",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SUPPRESS",
+          "slug": "suppress",
+          "name": "Suppress",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SURVIVOR",
+          "slug": "survivor",
+          "name": "Survivor",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "WRAITH_FORM",
+          "slug": "wraith-form",
+          "name": "Wraith Form",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "regent": {
+      "character": "regent",
+      "url": "https://sts2.untapped.gg/en/cards/regent",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "cards": [
+        {
+          "id": "BIG_BANG",
+          "slug": "big-bang",
+          "name": "Big Bang",
+          "pick_rate": 85,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REFLECT",
+          "slug": "reflect",
+          "name": "Reflect",
+          "pick_rate": 66,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BULWARK",
+          "slug": "bulwark",
+          "name": "Bulwark",
+          "pick_rate": 64,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "VOID_FORM",
+          "slug": "void-form",
+          "name": "Void Form",
+          "pick_rate": 59,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TYRANNY",
+          "slug": "tyranny",
+          "name": "Tyranny",
+          "pick_rate": 59,
+          "run_impact": 5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CHARGE",
+          "slug": "charge",
+          "name": "CHARGE!!",
+          "pick_rate": 58,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MANIFEST_AUTHORITY",
+          "slug": "manifest-authority",
+          "name": "Manifest Authority",
+          "pick_rate": 57,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ARSENAL",
+          "slug": "arsenal",
+          "name": "Arsenal",
+          "pick_rate": 56,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BOMBARDMENT",
+          "slug": "bombardment",
+          "name": "Bombardment",
+          "pick_rate": 55,
+          "run_impact": 5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SPECTRUM_SHIFT",
+          "slug": "spectrum-shift",
+          "name": "Spectrum Shift",
+          "pick_rate": 52,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GAMMA_BLAST",
+          "slug": "gamma-blast",
+          "name": "Gamma Blast",
+          "pick_rate": 48,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GUARDS",
+          "slug": "guards",
+          "name": "GUARDS!!!",
+          "pick_rate": 47,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ORBIT",
+          "slug": "orbit",
+          "name": "Orbit",
+          "pick_rate": 45,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COMET",
+          "slug": "comet",
+          "name": "Comet",
+          "pick_rate": 43,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GATHER_LIGHT",
+          "slug": "gather-light",
+          "name": "Gather Light",
+          "pick_rate": 41,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DECISIONS_DECISIONS",
+          "slug": "decisions-decisions",
+          "name": "Decisions, Decisions",
+          "pick_rate": 40,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MAKE_IT_SO",
+          "slug": "make-it-so",
+          "name": "Make It So",
+          "pick_rate": 40,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PILLAR_OF_CREATION",
+          "slug": "pillar-of-creation",
+          "name": "Pillar of Creation",
+          "pick_rate": 40,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CONVERGENCE",
+          "slug": "convergence",
+          "name": "Convergence",
+          "pick_rate": 38,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CHILD_OF_THE_STARS",
+          "slug": "child-of-the-stars",
+          "name": "Child of the Stars",
+          "pick_rate": 36,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CRASH_LANDING",
+          "slug": "crash-landing",
+          "name": "Crash Landing",
+          "pick_rate": 35,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "KNOW_THY_PLACE",
+          "slug": "know-thy-place",
+          "name": "Know Thy Place",
+          "pick_rate": 34,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SUPERMASSIVE",
+          "slug": "supermassive",
+          "name": "Supermassive",
+          "pick_rate": 33,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHINING_STRIKE",
+          "slug": "shining-strike",
+          "name": "Shining Strike",
+          "pick_rate": 32,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GLITTERSTREAM",
+          "slug": "glitterstream",
+          "name": "Glitterstream",
+          "pick_rate": 32,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PARTICLE_WALL",
+          "slug": "particle-wall",
+          "name": "Particle Wall",
+          "pick_rate": 32,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BUNDLE_OF_JOY",
+          "slug": "bundle-of-joy",
+          "name": "Bundle of Joy",
+          "pick_rate": 31,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLACK_HOLE",
+          "slug": "black-hole",
+          "name": "Black Hole",
+          "pick_rate": 31,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PLOT",
+          "slug": "plot",
+          "name": "Plot",
+          "pick_rate": 31,
+          "run_impact": 7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TUTOR",
+          "slug": "tutor",
+          "name": "Tutor",
+          "pick_rate": 31,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SWORD_SAGE",
+          "slug": "sword-sage",
+          "name": "Sword Sage",
+          "pick_rate": 30,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BEGONE",
+          "slug": "begone",
+          "name": "BEGONE!",
+          "pick_rate": 30,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HIDDEN_CACHE",
+          "slug": "hidden-cache",
+          "name": "Hidden Cache",
+          "pick_rate": 30,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DYING_STAR",
+          "slug": "dying-star",
+          "name": "Dying Star",
+          "pick_rate": 30,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HEAVENLY_DRILL",
+          "slug": "heavenly-drill",
+          "name": "Heavenly Drill",
+          "pick_rate": 29,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ROYAL_GAMBLE",
+          "slug": "royal-gamble",
+          "name": "Royal Gamble",
+          "pick_rate": 29,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GENESIS",
+          "slug": "genesis",
+          "name": "Genesis",
+          "pick_rate": 29,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SEEKING_EDGE",
+          "slug": "seeking-edge",
+          "name": "Seeking Edge",
+          "pick_rate": 28,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SUMMON_FORTH",
+          "slug": "summon-forth",
+          "name": "Summon Forth",
+          "pick_rate": 28,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COLLISION_COURSE",
+          "slug": "collision-course",
+          "name": "Collision Course",
+          "pick_rate": 27,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CONSTELLATION",
+          "slug": "constellation",
+          "name": "Constellation",
+          "pick_rate": 27,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "I_AM_INVINCIBLE",
+          "slug": "i-am-invincible",
+          "name": "I Am Invincible",
+          "pick_rate": 26,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LARGESSE",
+          "slug": "largesse",
+          "name": "Largesse",
+          "pick_rate": 26,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GLOW",
+          "slug": "glow",
+          "name": "Glow",
+          "pick_rate": 25,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FURNACE",
+          "slug": "furnace",
+          "name": "Furnace",
+          "pick_rate": 25,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "THE_SMITH",
+          "slug": "the-smith",
+          "name": "The Smith",
+          "pick_rate": 25,
+          "run_impact": -7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HAMMER_TIME",
+          "slug": "hammer-time",
+          "name": "Hammer Time",
+          "pick_rate": 24,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "KINGLY_KICK",
+          "slug": "kingly-kick",
+          "name": "Kingly Kick",
+          "pick_rate": 23,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "QUASAR",
+          "slug": "quasar",
+          "name": "Quasar",
+          "pick_rate": 23,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "KINGLY_PUNCH",
+          "slug": "kingly-punch",
+          "name": "Kingly Punch",
+          "pick_rate": 22,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COSMIC_INDIFFERENCE",
+          "slug": "cosmic-indifference",
+          "name": "Cosmic Indifference",
+          "pick_rate": 21,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SEVEN_STARS",
+          "slug": "seven-stars",
+          "name": "Seven Stars",
+          "pick_rate": 21,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REFINE_BLADE",
+          "slug": "refine-blade",
+          "name": "Refine Blade",
+          "pick_rate": 21,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PARRY",
+          "slug": "parry",
+          "name": "Parry",
+          "pick_rate": 21,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CONQUEROR",
+          "slug": "conqueror",
+          "name": "Conqueror",
+          "pick_rate": 18,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NEUTRON_AEGIS",
+          "slug": "neutron-aegis",
+          "name": "Neutron Aegis",
+          "pick_rate": 18,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ASTRAL_PULSE",
+          "slug": "astral-pulse",
+          "name": "Astral Pulse",
+          "pick_rate": 18,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HEIRLOOM_HAMMER",
+          "slug": "heirloom-hammer",
+          "name": "Heirloom Hammer",
+          "pick_rate": 17,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STARDUST",
+          "slug": "stardust",
+          "name": "Stardust",
+          "pick_rate": 17,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CRUSH_UNDER",
+          "slug": "crush-under",
+          "name": "Crush Under",
+          "pick_rate": 16,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RADIATE",
+          "slug": "radiate",
+          "name": "Radiate",
+          "pick_rate": 16,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PATTER",
+          "slug": "patter",
+          "name": "Patter",
+          "pick_rate": 16,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CLOAK_OF_STARS",
+          "slug": "cloak-of-stars",
+          "name": "Cloak of Stars",
+          "pick_rate": 15,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HEGEMONY",
+          "slug": "hegemony",
+          "name": "Hegemony",
+          "pick_rate": 15,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PALE_BLUE_DOT",
+          "slug": "pale-blue-dot",
+          "name": "Pale Blue Dot",
+          "pick_rate": 15,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GUIDING_STAR",
+          "slug": "guiding-star",
+          "name": "Guiding Star",
+          "pick_rate": 15,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ALIGNMENT",
+          "slug": "alignment",
+          "name": "Alignment",
+          "pick_rate": 14,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MONARCHS_GAZE",
+          "slug": "monarchs-gaze",
+          "name": "Monarch's Gaze",
+          "pick_rate": 13,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FOREGONE_CONCLUSION",
+          "slug": "foregone-conclusion",
+          "name": "Foregone Conclusion",
+          "pick_rate": 13,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ROYALTIES",
+          "slug": "royalties",
+          "name": "Royalties",
+          "pick_rate": 12,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BEAT_INTO_SHAPE",
+          "slug": "beat-into-shape",
+          "name": "Beat into Shape",
+          "pick_rate": 12,
+          "run_impact": -7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "WROUGHT_IN_WAR",
+          "slug": "wrought-in-war",
+          "name": "Wrought in War",
+          "pick_rate": 12,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GLIMMER",
+          "slug": "glimmer",
+          "name": "Glimmer",
+          "pick_rate": 10,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SOLAR_STRIKE",
+          "slug": "solar-strike",
+          "name": "Solar Strike",
+          "pick_rate": 10,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PHOTON_CUT",
+          "slug": "photon-cut",
+          "name": "Photon Cut",
+          "pick_rate": 10,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEVASTATE",
+          "slug": "devastate",
+          "name": "Devastate",
+          "pick_rate": 9,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TERRAFORMING",
+          "slug": "terraforming",
+          "name": "Terraforming",
+          "pick_rate": 9,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CELESTIAL_MIGHT",
+          "slug": "celestial-might",
+          "name": "Celestial Might",
+          "pick_rate": 9,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "KNOCKOUT_BLOW",
+          "slug": "knockout-blow",
+          "name": "Knockout Blow",
+          "pick_rate": 9,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RESONANCE",
+          "slug": "resonance",
+          "name": "Resonance",
+          "pick_rate": 9,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SPOILS_OF_BATTLE",
+          "slug": "spoils-of-battle",
+          "name": "Spoils of Battle",
+          "pick_rate": 8,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CRESCENT_SPEAR",
+          "slug": "crescent-spear",
+          "name": "Crescent Spear",
+          "pick_rate": 7,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LUNAR_BLAST",
+          "slug": "lunar-blast",
+          "name": "Lunar Blast",
+          "pick_rate": 6,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MONOLOGUE",
+          "slug": "monologue",
+          "name": "Monologue",
+          "pick_rate": 5,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PROPHESIZE",
+          "slug": "prophesize",
+          "name": "Prophesize",
+          "pick_rate": 5,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFEND_REGENT",
+          "slug": "defend-regent",
+          "name": "Defend",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FALLING_STAR",
+          "slug": "falling-star",
+          "name": "Falling Star",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "METEOR_SHOWER",
+          "slug": "meteor-shower",
+          "name": "Meteor Shower",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STRIKE_REGENT",
+          "slug": "strike-regent",
+          "name": "Strike",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "THE_SEALED_THRONE",
+          "slug": "the-sealed-throne",
+          "name": "The Sealed Throne",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "VENERATE",
+          "slug": "venerate",
+          "name": "Venerate",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "necrobinder": {
+      "character": "necrobinder",
+      "url": "https://sts2.untapped.gg/en/cards/necrobinder",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "cards": [
+        {
+          "id": "DEMESNE",
+          "slug": "demesne",
+          "name": "Demesne",
+          "pick_rate": 81,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NEUROSURGE",
+          "slug": "neurosurge",
+          "name": "Neurosurge",
+          "pick_rate": 67,
+          "run_impact": 7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ENFEEBLING_TOUCH",
+          "slug": "enfeebling-touch",
+          "name": "Enfeebling Touch",
+          "pick_rate": 65,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DELAY",
+          "slug": "delay",
+          "name": "Delay",
+          "pick_rate": 62,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFY",
+          "slug": "defy",
+          "name": "Defy",
+          "pick_rate": 61,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LETHALITY",
+          "slug": "lethality",
+          "name": "Lethality",
+          "pick_rate": 61,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEATHBRINGER",
+          "slug": "deathbringer",
+          "name": "Deathbringer",
+          "pick_rate": 57,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FRIENDSHIP",
+          "slug": "friendship",
+          "name": "Friendship",
+          "pick_rate": 55,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BORROWED_TIME",
+          "slug": "borrowed-time",
+          "name": "Borrowed Time",
+          "pick_rate": 55,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PUTREFY",
+          "slug": "putrefy",
+          "name": "Putrefy",
+          "pick_rate": 54,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SLEIGHT_OF_FLESH",
+          "slug": "sleight-of-flesh",
+          "name": "Sleight of Flesh",
+          "pick_rate": 54,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CALL_OF_THE_VOID",
+          "slug": "call-of-the-void",
+          "name": "Call of the Void",
+          "pick_rate": 51,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REANIMATE",
+          "slug": "reanimate",
+          "name": "Reanimate",
+          "pick_rate": 48,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FETCH",
+          "slug": "fetch",
+          "name": "Fetch",
+          "pick_rate": 47,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "END_OF_DAYS",
+          "slug": "end-of-days",
+          "name": "End of Days",
+          "pick_rate": 47,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ERADICATE",
+          "slug": "eradicate",
+          "name": "Eradicate",
+          "pick_rate": 45,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CACOPHONY",
+          "slug": "cacophony",
+          "name": "Cacophony",
+          "pick_rate": 44,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "OBLIVION",
+          "slug": "oblivion",
+          "name": "Oblivion",
+          "pick_rate": 43,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GLIMPSE_BEYOND",
+          "slug": "glimpse-beyond",
+          "name": "Glimpse Beyond",
+          "pick_rate": 42,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GRAVE_WARDEN",
+          "slug": "grave-warden",
+          "name": "Grave Warden",
+          "pick_rate": 41,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BONE_SHARDS",
+          "slug": "bone-shards",
+          "name": "Bone Shards",
+          "pick_rate": 39,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TRANSFIGURE",
+          "slug": "transfigure",
+          "name": "Transfigure",
+          "pick_rate": 39,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COUNTDOWN",
+          "slug": "countdown",
+          "name": "Countdown",
+          "pick_rate": 39,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HIGH_FIVE",
+          "slug": "high-five",
+          "name": "High Five",
+          "pick_rate": 38,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEATHS_DOOR",
+          "slug": "deaths-door",
+          "name": "Death's Door",
+          "pick_rate": 38,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SQUEEZE",
+          "slug": "squeeze",
+          "name": "Squeeze",
+          "pick_rate": 37,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LEGION_OF_BONE",
+          "slug": "legion-of-bone",
+          "name": "Legion of Bone",
+          "pick_rate": 37,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REAPER_FORM",
+          "slug": "reaper-form",
+          "name": "Reaper Form",
+          "pick_rate": 36,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DIRGE",
+          "slug": "dirge",
+          "name": "Dirge",
+          "pick_rate": 36,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NO_ESCAPE",
+          "slug": "no-escape",
+          "name": "No Escape",
+          "pick_rate": 36,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEBILITATE",
+          "slug": "debilitate",
+          "name": "Debilitate",
+          "pick_rate": 35,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DANSE_MACABRE",
+          "slug": "danse-macabre",
+          "name": "Danse Macabre",
+          "pick_rate": 35,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHARED_FATE",
+          "slug": "shared-fate",
+          "name": "Shared Fate",
+          "pick_rate": 35,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BANSHEES_CRY",
+          "slug": "banshees-cry",
+          "name": "Banshee's Cry",
+          "pick_rate": 34,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SPIRIT_OF_ASH",
+          "slug": "spirit-of-ash",
+          "name": "Spirit of Ash",
+          "pick_rate": 33,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SENTRY_MODE",
+          "slug": "sentry-mode",
+          "name": "Sentry Mode",
+          "pick_rate": 31,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HANG",
+          "slug": "hang",
+          "name": "Hang",
+          "pick_rate": 30,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UNDEATH",
+          "slug": "undeath",
+          "name": "Undeath",
+          "pick_rate": 29,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NEGATIVE_PULSE",
+          "slug": "negative-pulse",
+          "name": "Negative Pulse",
+          "pick_rate": 29,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DREDGE",
+          "slug": "dredge",
+          "name": "Dredge",
+          "pick_rate": 28,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NECRO_MASTERY",
+          "slug": "necro-mastery",
+          "name": "Necro Mastery",
+          "pick_rate": 28,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SEANCE",
+          "slug": "seance",
+          "name": "Seance",
+          "pick_rate": 27,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CAPTURE_SPIRIT",
+          "slug": "capture-spirit",
+          "name": "Capture Spirit",
+          "pick_rate": 27,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHROUD",
+          "slug": "shroud",
+          "name": "Shroud",
+          "pick_rate": 27,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UNDERWORLD",
+          "slug": "underworld",
+          "name": "Underworld",
+          "pick_rate": 26,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SPUR",
+          "slug": "spur",
+          "name": "Spur",
+          "pick_rate": 25,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "THE_SCYTHE",
+          "slug": "the-scythe",
+          "name": "The Scythe",
+          "pick_rate": 24,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SOULBOUND",
+          "slug": "soulbound",
+          "name": "Soulbound",
+          "pick_rate": 23,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MELANCHOLY",
+          "slug": "melancholy",
+          "name": "Melancholy",
+          "pick_rate": 23,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MISERY",
+          "slug": "misery",
+          "name": "Misery",
+          "pick_rate": 22,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CALCIFY",
+          "slug": "calcify",
+          "name": "Calcify",
+          "pick_rate": 22,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RIGHT_HAND_HAND",
+          "slug": "right-hand-hand",
+          "name": "Right Hand Hand",
+          "pick_rate": 21,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CLEANSE",
+          "slug": "cleanse",
+          "name": "Cleanse",
+          "pick_rate": 20,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "INVOKE",
+          "slug": "invoke",
+          "name": "Invoke",
+          "pick_rate": 19,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PULL_AGGRO",
+          "slug": "pull-aggro",
+          "name": "Pull Aggro",
+          "pick_rate": 19,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FLATTEN",
+          "slug": "flatten",
+          "name": "Flatten",
+          "pick_rate": 18,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SEVERANCE",
+          "slug": "severance",
+          "name": "Severance",
+          "pick_rate": 18,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SNAP",
+          "slug": "snap",
+          "name": "Snap",
+          "pick_rate": 18,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TIMES_UP",
+          "slug": "times-up",
+          "name": "Time's Up",
+          "pick_rate": 18,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RATTLE",
+          "slug": "rattle",
+          "name": "Rattle",
+          "pick_rate": 17,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "POKE",
+          "slug": "poke",
+          "name": "Poke",
+          "pick_rate": 17,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PULL_FROM_BELOW",
+          "slug": "pull-from-below",
+          "name": "Pull from Below",
+          "pick_rate": 16,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SIC_EM",
+          "slug": "sic-em",
+          "name": "Sic 'Em",
+          "pick_rate": 16,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REAP",
+          "slug": "reap",
+          "name": "Reap",
+          "pick_rate": 16,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "VEILPIERCER",
+          "slug": "veilpiercer",
+          "name": "Veilpiercer",
+          "pick_rate": 16,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEVOUR_LIFE",
+          "slug": "devour-life",
+          "name": "Devour Life",
+          "pick_rate": 15,
+          "run_impact": -10,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PAGESTORM",
+          "slug": "pagestorm",
+          "name": "Pagestorm",
+          "pick_rate": 14,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HAUNT",
+          "slug": "haunt",
+          "name": "Haunt",
+          "pick_rate": 14,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FEAR",
+          "slug": "fear",
+          "name": "Fear",
+          "pick_rate": 14,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SCOURGE",
+          "slug": "scourge",
+          "name": "Scourge",
+          "pick_rate": 14,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "AFTERLIFE",
+          "slug": "afterlife",
+          "name": "Afterlife",
+          "pick_rate": 13,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PARSE",
+          "slug": "parse",
+          "name": "Parse",
+          "pick_rate": 13,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SOUL_STORM",
+          "slug": "soul-storm",
+          "name": "Soul Storm",
+          "pick_rate": 12,
+          "run_impact": -7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFILE",
+          "slug": "defile",
+          "name": "Defile",
+          "pick_rate": 12,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BURY",
+          "slug": "bury",
+          "name": "Bury",
+          "pick_rate": 11,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SOW",
+          "slug": "sow",
+          "name": "Sow",
+          "pick_rate": 11,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "WISP",
+          "slug": "wisp",
+          "name": "Wisp",
+          "pick_rate": 11,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DRAIN_POWER",
+          "slug": "drain-power",
+          "name": "Drain Power",
+          "pick_rate": 10,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SACRIFICE",
+          "slug": "sacrifice",
+          "name": "Sacrifice",
+          "pick_rate": 10,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BLIGHT_STRIKE",
+          "slug": "blight-strike",
+          "name": "Blight Strike",
+          "pick_rate": 9,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEATH_MARCH",
+          "slug": "death-march",
+          "name": "Death March",
+          "pick_rate": 8,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GRAVEBLAST",
+          "slug": "graveblast",
+          "name": "Graveblast",
+          "pick_rate": 8,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "EIDOLON",
+          "slug": "eidolon",
+          "name": "Eidolon",
+          "pick_rate": 7,
+          "run_impact": -7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REAVE",
+          "slug": "reave",
+          "name": "Reave",
+          "pick_rate": 7,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SCULPTING_STRIKE",
+          "slug": "sculpting-strike",
+          "name": "Sculpting Strike",
+          "pick_rate": 5,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BODYGUARD",
+          "slug": "bodyguard",
+          "name": "Bodyguard",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFEND_NECROBINDER",
+          "slug": "defend-necrobinder",
+          "name": "Defend",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FORBIDDEN_GRIMOIRE",
+          "slug": "forbidden-grimoire",
+          "name": "Forbidden Grimoire",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PROTECTOR",
+          "slug": "protector",
+          "name": "Protector",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STRIKE_NECROBINDER",
+          "slug": "strike-necrobinder",
+          "name": "Strike",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UNLEASH",
+          "slug": "unleash",
+          "name": "Unleash",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "defect": {
+      "character": "defect",
+      "url": "https://sts2.untapped.gg/en/cards/defect",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "cards": [
+        {
+          "id": "ECHO_FORM",
+          "slug": "echo-form",
+          "name": "Echo Form",
+          "pick_rate": 79,
+          "run_impact": 5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFRAGMENT",
+          "slug": "defragment",
+          "name": "Defragment",
+          "pick_rate": 74,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GLACIER",
+          "slug": "glacier",
+          "name": "Glacier",
+          "pick_rate": 70,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MACHINE_LEARNING",
+          "slug": "machine-learning",
+          "name": "Machine Learning",
+          "pick_rate": 59,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ENERGY_SURGE",
+          "slug": "energy-surge",
+          "name": "Energy Surge",
+          "pick_rate": 58,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MODDED",
+          "slug": "modded",
+          "name": "Modded",
+          "pick_rate": 58,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HIBERNATE",
+          "slug": "hibernate",
+          "name": "Hibernate",
+          "pick_rate": 55,
+          "run_impact": 10,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CHILL",
+          "slug": "chill",
+          "name": "Chill",
+          "pick_rate": 52,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "OVERCLOCK",
+          "slug": "overclock",
+          "name": "Overclock",
+          "pick_rate": 50,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ALL_FOR_ONE",
+          "slug": "all-for-one",
+          "name": "All for One",
+          "pick_rate": 50,
+          "run_impact": 6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "WHITE_NOISE",
+          "slug": "white-noise",
+          "name": "White Noise",
+          "pick_rate": 50,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BOOT_SEQUENCE",
+          "slug": "boot-sequence",
+          "name": "Boot Sequence",
+          "pick_rate": 47,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SUPERCRITICAL",
+          "slug": "supercritical",
+          "name": "Supercritical",
+          "pick_rate": 45,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHADOW_SHIELD",
+          "slug": "shadow-shield",
+          "name": "Shadow Shield",
+          "pick_rate": 43,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HOLOGRAM",
+          "slug": "hologram",
+          "name": "Hologram",
+          "pick_rate": 43,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ICE_LANCE",
+          "slug": "ice-lance",
+          "name": "Ice Lance",
+          "pick_rate": 43,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "IMITATION_LEARNING",
+          "slug": "imitation-learning",
+          "name": "Imitation Learning",
+          "pick_rate": 43,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BUFFER",
+          "slug": "buffer",
+          "name": "Buffer",
+          "pick_rate": 42,
+          "run_impact": 3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FTL",
+          "slug": "ftl",
+          "name": "FTL",
+          "pick_rate": 42,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TRASH_TO_TREASURE",
+          "slug": "trash-to-treasure",
+          "name": "Trash to Treasure",
+          "pick_rate": 41,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FLAK_CANNON",
+          "slug": "flak-cannon",
+          "name": "Flak Cannon",
+          "pick_rate": 41,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REFRACT",
+          "slug": "refract",
+          "name": "Refract",
+          "pick_rate": 39,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GLASSWORK",
+          "slug": "glasswork",
+          "name": "Glasswork",
+          "pick_rate": 39,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SPINNER",
+          "slug": "spinner",
+          "name": "Spinner",
+          "pick_rate": 37,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BULK_UP",
+          "slug": "bulk-up",
+          "name": "Bulk Up",
+          "pick_rate": 37,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "IGNITION",
+          "slug": "ignition",
+          "name": "Ignition",
+          "pick_rate": 36,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CREATIVE_AI",
+          "slug": "creative-ai",
+          "name": "Creative AI",
+          "pick_rate": 36,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CAPACITOR",
+          "slug": "capacitor",
+          "name": "Capacitor",
+          "pick_rate": 36,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GO_FOR_THE_EYES",
+          "slug": "go-for-the-eyes",
+          "name": "Go for the Eyes",
+          "pick_rate": 36,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SHATTER",
+          "slug": "shatter",
+          "name": "Shatter",
+          "pick_rate": 35,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ONE_FOR_ALL",
+          "slug": "one-for-all",
+          "name": "One for All",
+          "pick_rate": 35,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NULL",
+          "slug": "null",
+          "name": "Null",
+          "pick_rate": 34,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CHARGE_BATTERY",
+          "slug": "charge-battery",
+          "name": "Charge Battery",
+          "pick_rate": 33,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ROCKET_PUNCH",
+          "slug": "rocket-punch",
+          "name": "Rocket Punch",
+          "pick_rate": 33,
+          "run_impact": 4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CLAW",
+          "slug": "claw",
+          "name": "Claw",
+          "pick_rate": 33,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BOOST_AWAY",
+          "slug": "boost-away",
+          "name": "Boost Away",
+          "pick_rate": 32,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "THUNDER",
+          "slug": "thunder",
+          "name": "Thunder",
+          "pick_rate": 31,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TURBO",
+          "slug": "turbo",
+          "name": "TURBO",
+          "pick_rate": 31,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FERAL",
+          "slug": "feral",
+          "name": "Feral",
+          "pick_rate": 31,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COOLANT",
+          "slug": "coolant",
+          "name": "Coolant",
+          "pick_rate": 30,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GENETIC_ALGORITHM",
+          "slug": "genetic-algorithm",
+          "name": "Genetic Algorithm",
+          "pick_rate": 30,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COMPACT",
+          "slug": "compact",
+          "name": "Compact",
+          "pick_rate": 30,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SUBROUTINE",
+          "slug": "subroutine",
+          "name": "Subroutine",
+          "pick_rate": 30,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COOLHEADED",
+          "slug": "coolheaded",
+          "name": "Coolheaded",
+          "pick_rate": 30,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SKIM",
+          "slug": "skim",
+          "name": "Skim",
+          "pick_rate": 29,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FIGHT_THROUGH",
+          "slug": "fight-through",
+          "name": "Fight Through",
+          "pick_rate": 28,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COLD_SNAP",
+          "slug": "cold-snap",
+          "name": "Cold Snap",
+          "pick_rate": 28,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REBOOT",
+          "slug": "reboot",
+          "name": "Reboot",
+          "pick_rate": 26,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SIGNAL_BOOST",
+          "slug": "signal-boost",
+          "name": "Signal Boost",
+          "pick_rate": 25,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LIGHTNING_ROD",
+          "slug": "lightning-rod",
+          "name": "Lightning Rod",
+          "pick_rate": 25,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DARKNESS",
+          "slug": "darkness",
+          "name": "Darkness",
+          "pick_rate": 25,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HAILSTORM",
+          "slug": "hailstorm",
+          "name": "Hailstorm",
+          "pick_rate": 24,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BALL_LIGHTNING",
+          "slug": "ball-lightning",
+          "name": "Ball Lightning",
+          "pick_rate": 24,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "VOLTAIC",
+          "slug": "voltaic",
+          "name": "Voltaic",
+          "pick_rate": 23,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ITERATION",
+          "slug": "iteration",
+          "name": "Iteration",
+          "pick_rate": 22,
+          "run_impact": 2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BEAM_CELL",
+          "slug": "beam-cell",
+          "name": "Beam Cell",
+          "pick_rate": 21,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TESLA_COIL",
+          "slug": "tesla-coil",
+          "name": "Tesla Coil",
+          "pick_rate": 21,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SMOKESTACK",
+          "slug": "smokestack",
+          "name": "Smokestack",
+          "pick_rate": 21,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HELIX_DRILL",
+          "slug": "helix-drill",
+          "name": "Helix Drill",
+          "pick_rate": 20,
+          "run_impact": 0,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STORM",
+          "slug": "storm",
+          "name": "Storm",
+          "pick_rate": 20,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ADAPTIVE_STRIKE",
+          "slug": "adaptive-strike",
+          "name": "Adaptive Strike",
+          "pick_rate": 18,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LOOP",
+          "slug": "loop",
+          "name": "Loop",
+          "pick_rate": 17,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SUNDER",
+          "slug": "sunder",
+          "name": "Sunder",
+          "pick_rate": 16,
+          "run_impact": -3,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "COMPILE_DRIVER",
+          "slug": "compile-driver",
+          "name": "Compile Driver",
+          "pick_rate": 16,
+          "run_impact": 1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GUNK_UP",
+          "slug": "gunk-up",
+          "name": "Gunk Up",
+          "pick_rate": 15,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HYPERBEAM",
+          "slug": "hyperbeam",
+          "name": "Hyperbeam",
+          "pick_rate": 14,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BARRAGE",
+          "slug": "barrage",
+          "name": "Barrage",
+          "pick_rate": 14,
+          "run_impact": -1,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TEMPEST",
+          "slug": "tempest",
+          "name": "Tempest",
+          "pick_rate": 13,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SCRAPE",
+          "slug": "scrape",
+          "name": "Scrape",
+          "pick_rate": 13,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SCAVENGE",
+          "slug": "scavenge",
+          "name": "Scavenge",
+          "pick_rate": 12,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SYNCHRONIZE",
+          "slug": "synchronize",
+          "name": "Synchronize",
+          "pick_rate": 12,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RAINBOW",
+          "slug": "rainbow",
+          "name": "Rainbow",
+          "pick_rate": 11,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LEAP",
+          "slug": "leap",
+          "name": "Leap",
+          "pick_rate": 11,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DOUBLE_ENERGY",
+          "slug": "double-energy",
+          "name": "Double Energy",
+          "pick_rate": 11,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FOCUSED_STRIKE",
+          "slug": "focused-strike",
+          "name": "Focused Strike",
+          "pick_rate": 10,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "METEOR_STRIKE",
+          "slug": "meteor-strike",
+          "name": "Meteor Strike",
+          "pick_rate": 10,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FUSION",
+          "slug": "fusion",
+          "name": "Fusion",
+          "pick_rate": 10,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HOTFIX",
+          "slug": "hotfix",
+          "name": "Hotfix",
+          "pick_rate": 10,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MOMENTUM_STRIKE",
+          "slug": "momentum-strike",
+          "name": "Momentum Strike",
+          "pick_rate": 9,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UPROAR",
+          "slug": "uproar",
+          "name": "Uproar",
+          "pick_rate": 9,
+          "run_impact": -2,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MULTI_CAST",
+          "slug": "multi-cast",
+          "name": "Multi-Cast",
+          "pick_rate": 9,
+          "run_impact": -6,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CONSUMING_SHADOW",
+          "slug": "consuming-shadow",
+          "name": "Consuming Shadow",
+          "pick_rate": 8,
+          "run_impact": -8,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SWEEPING_BEAM",
+          "slug": "sweeping-beam",
+          "name": "Sweeping Beam",
+          "pick_rate": 7,
+          "run_impact": -5,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CHAOS",
+          "slug": "chaos",
+          "name": "Chaos",
+          "pick_rate": 6,
+          "run_impact": -7,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SYNTHESIS",
+          "slug": "synthesis",
+          "name": "Synthesis",
+          "pick_rate": 6,
+          "run_impact": -4,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BIASED_COGNITION",
+          "slug": "biased-cognition",
+          "name": "Biased Cognition",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEFEND_DEFECT",
+          "slug": "defend-defect",
+          "name": "Defend",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DUALCAST",
+          "slug": "dualcast",
+          "name": "Dualcast",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HELLO_WORLD",
+          "slug": "hello-world",
+          "name": "Hello World",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "QUADCAST",
+          "slug": "quadcast",
+          "name": "Quadcast",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "REBOUND",
+          "slug": "rebound",
+          "name": "Rebound",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RIP_AND_TEAR",
+          "slug": "rip-and-tear",
+          "name": "Rip and Tear",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STACK",
+          "slug": "stack",
+          "name": "Stack",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "STRIKE_DEFECT",
+          "slug": "strike-defect",
+          "name": "Strike",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ZAP",
+          "slug": "zap",
+          "name": "Zap",
+          "pick_rate": null,
+          "run_impact": null,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    }
+  },
+  "relics_by_character": {
+    "ironclad": {
+      "character": "ironclad",
+      "url": "https://sts2.untapped.gg/en/relics/ironclad",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "relics": [
+        {
+          "id": "SELF_FORMING_CLAY",
+          "name": "Self-Forming Clay",
+          "run_impact": 7,
+          "bought_pct": 19,
+          "offered": 9300,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BRIMSTONE",
+          "name": "Brimstone",
+          "run_impact": 7,
+          "bought_pct": 23,
+          "offered": 15000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RUINED_HELMET",
+          "name": "Ruined Helmet",
+          "run_impact": 4,
+          "bought_pct": 16,
+          "offered": 4000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RED_SKULL",
+          "name": "Red Skull",
+          "run_impact": 4,
+          "bought_pct": 24,
+          "offered": 17000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "DEMON_TONGUE",
+          "name": "Demon Tongue",
+          "run_impact": 3,
+          "bought_pct": 16,
+          "offered": 4000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "CHARON_S_ASHES",
+          "name": "Charon's Ashes",
+          "run_impact": 2,
+          "bought_pct": 12,
+          "offered": 4100,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PAPER_PHROG",
+          "name": "Paper Phrog",
+          "run_impact": 2,
+          "bought_pct": 30,
+          "offered": 9400,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "silent": {
+      "character": "silent",
+      "url": "https://sts2.untapped.gg/en/relics/silent",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "relics": [
+        {
+          "id": "TOUGH_BANDAGES",
+          "name": "Tough Bandages",
+          "run_impact": 12,
+          "bought_pct": 17,
+          "offered": 4200,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "PAPER_KRANE",
+          "name": "Paper Krane",
+          "run_impact": 8,
+          "bought_pct": 22,
+          "offered": 4300,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "HELICAL_DART",
+          "name": "Helical Dart",
+          "run_impact": 6,
+          "bought_pct": 13,
+          "offered": 4100,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TWISTED_FUNNEL",
+          "name": "Twisted Funnel",
+          "run_impact": 5,
+          "bought_pct": 19,
+          "offered": 10000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "NINJA_SCROLL",
+          "name": "Ninja Scroll",
+          "run_impact": 3,
+          "bought_pct": 11,
+          "offered": 17000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SNECKO_SKULL",
+          "name": "Snecko Skull",
+          "run_impact": 3,
+          "bought_pct": 28,
+          "offered": 18000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "TINGSHA",
+          "name": "Tingsha",
+          "run_impact": 2,
+          "bought_pct": 12,
+          "offered": 9800,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "regent": {
+      "character": "regent",
+      "url": "https://sts2.untapped.gg/en/relics/regent",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "relics": [
+        {
+          "id": "REGALITE",
+          "name": "Regalite",
+          "run_impact": 11,
+          "bought_pct": 24,
+          "offered": 6000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "LUNAR_PASTRY",
+          "name": "Lunar Pastry",
+          "run_impact": 11,
+          "bought_pct": 22,
+          "offered": 2400,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "ORANGE_DOUGH",
+          "name": "Orange Dough",
+          "run_impact": 5,
+          "bought_pct": 16,
+          "offered": 2500,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "VITRUVIAN_MINION",
+          "name": "Vitruvian Minion",
+          "run_impact": 4,
+          "bought_pct": 15,
+          "offered": 10000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "MINI_REGENT",
+          "name": "Mini Regent",
+          "run_impact": 3,
+          "bought_pct": 22,
+          "offered": 2500,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GALACTIC_DUST",
+          "name": "Galactic Dust",
+          "run_impact": 0,
+          "bought_pct": 14,
+          "offered": 6000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FENCING_MANUAL",
+          "name": "Fencing Manual",
+          "run_impact": -1,
+          "bought_pct": 16,
+          "offered": 11000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "necrobinder": {
+      "character": "necrobinder",
+      "url": "https://sts2.untapped.gg/en/relics/necrobinder",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "relics": [
+        {
+          "id": "BIG_HAT",
+          "name": "Big Hat",
+          "run_impact": 9,
+          "bought_pct": 14,
+          "offered": 2800,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "IVORY_TILE",
+          "name": "Ivory Tile",
+          "run_impact": 8,
+          "bought_pct": 11,
+          "offered": 2800,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BONE_FLUTE",
+          "name": "Bone Flute",
+          "run_impact": 5,
+          "bought_pct": 18,
+          "offered": 12000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "FUNERARY_MASK",
+          "name": "Funerary Mask",
+          "run_impact": 4,
+          "bought_pct": 16,
+          "offered": 6800,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BOOK_REPAIR_KNIFE",
+          "name": "Book Repair Knife",
+          "run_impact": 1,
+          "bought_pct": 8,
+          "offered": 6500,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "UNDYING_SIGIL",
+          "name": "Undying Sigil",
+          "run_impact": 1,
+          "bought_pct": 11,
+          "offered": 11000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "BOOKMARK",
+          "name": "Bookmark",
+          "run_impact": 0,
+          "bought_pct": 8,
+          "offered": 2900,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    },
+    "defect": {
+      "character": "defect",
+      "url": "https://sts2.untapped.gg/en/relics/defect",
+      "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)",
+      "relics": [
+        {
+          "id": "DATA_DISK",
+          "name": "Data Disk",
+          "run_impact": 7,
+          "bought_pct": 43,
+          "offered": 14000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "RUNIC_CAPACITOR",
+          "name": "Runic Capacitor",
+          "run_impact": 6,
+          "bought_pct": 32,
+          "offered": 13000,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "POWER_CELL",
+          "name": "Power Cell",
+          "run_impact": 5,
+          "bought_pct": 17,
+          "offered": 3400,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "SYMBIOTIC_VIRUS",
+          "name": "Symbiotic Virus",
+          "run_impact": 3,
+          "bought_pct": 14,
+          "offered": 7800,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "METRONOME",
+          "name": "Metronome",
+          "run_impact": 3,
+          "bought_pct": 14,
+          "offered": 3300,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "GOLD_PLATED_CABLES",
+          "name": "Gold-Plated Cables",
+          "run_impact": 3,
+          "bought_pct": 22,
+          "offered": 7800,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        },
+        {
+          "id": "EMOTION_CHIP",
+          "name": "Emotion Chip",
+          "run_impact": 1,
+          "bought_pct": 13,
+          "offered": 3300,
+          "source": "untapped.gg",
+          "scope": "Ascension 7 to 10 (Untapped.gg card rewards scope)"
+        }
+      ]
+    }
+  }
+}
